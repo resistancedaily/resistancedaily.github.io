@@ -1,0 +1,125 @@
+{
+ "cover": [
+  [
+   "Delhi",
+   "Sharjeel Imam: SC notice, no interim bail"
+  ],
+  [
+   "Maharashtra",
+   "Lawyer jailed 8 years despite bail"
+  ],
+  [
+   "Hong Kong",
+   "Europe urges Joshua Wong's release"
+  ],
+  [
+   "Pakistan",
+   "Rights lawyers' appeal hearing falls through"
+  ]
+ ],
+ "stories": [
+  {
+   "label": "Still waiting · India · Due process",
+   "fig": "2,497",
+   "figlab": "days held, no trial",
+   "place": "Delhi",
+   "head": "Sharjeel Imam",
+   "bullets": [
+    "Student activist held since 28 Jan 2020; UAPA and sedition charges.",
+    "On 25 Nov the Supreme Court sought Delhi Police's reply but refused interim bail for now.",
+    "Police call the 2020 riots a pre-planned conspiracy."
+   ],
+   "src": "The Tribune · Nation Press",
+   "n": 101,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, which sought police replies to Sharjeel Imam's bail plea on 25 Nov. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019"
+   }
+  },
+  {
+   "label": "Still waiting · India · Due process",
+   "fig": "3,098",
+   "figlab": "days held",
+   "place": "Maharashtra",
+   "head": "Surendra Gadling",
+   "bullets": [
+    "Lawyer held since 6 Jun 2018 in the Bhima Koregaon UAPA case.",
+    "Granted bail there on 4 May, he stays jailed in a 2016 arson case awaiting the Supreme Court.",
+    "The NIA cites his alleged role in the arson."
+   ],
+   "src": "The Quint · LawChakra",
+   "n": 102,
+   "photo": {
+    "src": "images/2026-11-21/nagpur-district-court.webp",
+    "alt": "A tall pale-yellow office building behind trees and street lamps, with motorbikes and cars on the road in front.",
+    "caption": "The District Court in Nagpur, the city where Surendra Gadling practised law, in 2011. File photo.",
+    "credit": "Kailash Mohankar / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:District_Court_Building,_Nagpur._-_panoramio.jpg",
+    "kind": "file",
+    "year": "2011",
+    "changes": "cropped"
+   }
+  },
+  {
+   "label": "Still waiting · World · Expression",
+   "fig": "2,197",
+   "figlab": "days held",
+   "place": "Hong Kong",
+   "head": "Joshua Wong",
+   "bullets": [
+    "Democracy activist jailed since 23 Nov 2020.",
+    "Given 10 more years on 5 Nov; the European Parliament voted 469–9 for his release on 25 Nov.",
+    "Chief Executive John Lee backed the sentence."
+   ],
+   "src": "Human Rights Watch · Hong Kong Watch",
+   "n": 103,
+   "photo": {
+    "src": "images/2026-11-05/hk-high-court.webp",
+    "alt": "A white concrete court building signed 'The High Court' at the foot of tall glass towers, beside a road.",
+    "caption": "The High Court Building in Admiralty, Hong Kong, in April 2026.",
+    "credit": "LN9267 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_High_Court_14-04-2026.jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   }
+  },
+  {
+   "label": "Still waiting · World · Due process",
+   "fig": "310",
+   "figlab": "days held",
+   "place": "Islamabad, Pakistan",
+   "head": "Imaan Mazari-Hazir and Hadi Ali Chattha",
+   "bullets": [
+    "Rights lawyers jailed since 23 Jan; 10-year anti-terror sentence on 29 Oct.",
+    "Their appeal hearing set for 23 Nov did not take place.",
+    "Law minister says the judiciary is independent."
+   ],
+   "src": "Amnesty International · APP",
+   "n": 104,
+   "photo": {
+    "src": "images/2026-11-01/islamabad.webp",
+    "alt": "Faisal Mosque in Islamabad lit at dusk, with the city's lights spread out behind it.",
+    "caption": "Islamabad at dusk in 2014, with Faisal Mosque in front.",
+    "credit": "Abdul Baqi / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Faisal_Masjid_From_Damn_e_koh.jpg",
+    "kind": "file",
+    "year": "2014",
+    "changes": "resized"
+   }
+  }
+ ]
+}
