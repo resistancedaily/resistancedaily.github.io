@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "An Israeli strike killed a Hamas security official, his wife and two daughters in Shati camp on 25 Nov, as the UN rights chief warned of widening atrocity risk.",
- "updated": "2026-11-26",
+ "dek": "A strike near Shifa Hospital killed two MSF clinic watchmen on 27 Nov; troops killed a man in Madama and police arrested 12 Israelis over village attacks.",
+ "updated": "2026-11-29",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -606,6 +606,42 @@
      "https://news.un.org/en/story/2026/11/1168879"
     ]
    ]
+  },
+  {
+   "date": "2026-11-27",
+   "text": "An Israeli strike near Shifa Hospital in Gaza City on 27 November killed two watchmen who guarded a Doctors Without Borders (MSF) clinic, the charity said, bringing its staff killed in Gaza to 17. Israel's military said both were Hamas members; AP reported it gave no evidence.",
+   "src": [
+    [
+     "AP (via KSAT)",
+     "https://www.ksat.com/news/2026/11/28/houthis-report-airstrikes-in-yemen-israeli-strike-kills-2-near-gaza-clinic-and-other-mideast-news/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders"
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "text": "Israeli troops killed Hikmat Faraj, 57, during a raid on Madama near Nablus; the army said he tried to seize a soldier's weapon, while the village head said troops shot him at home. Israeli police arrested nine suspects over an attack on electrical workers near al-Mughayyir and three Israelis, two of them soldiers, over a shooting in at-Tuwani; no charges were reported.",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog_entry/9-suspects-arrested-over-attack-on-palestinian-israeli-electrical-workers-in-west-bank/"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog_entry/three-israelis-including-2-off-duty-soldiers-arrested-for-entering-palestinian-village-firing-on-residents/"
+    ],
+    [
+     "Annahar (AFP, Arabic)",
+     "https://www.annahar.com/arab-world/arabian-levant/370801/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D8%A7%D9%87%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9"
+    ]
+   ]
   }
  ],
  "official": {
@@ -711,11 +747,12 @@
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
-  "2026-11-26"
+  "2026-11-26",
+  "2026-11-29"
  ],
  "whats_new": {
-  "date": "2026-11-26",
-  "text": "A strike on a Shati camp flat killed a Hamas official, his wife and daughters aged 15 and 13 on 25 Nov; Israel said it 'eliminated' a 'terrorist'. The UN rights chief warned of widening atrocity risk."
+  "date": "2026-11-29",
+  "text": "MSF says a strike killed two of its Gaza clinic watchmen on 27 Nov (17 staff killed); Israel says they were Hamas members. Troops killed a man in Madama; 12 Israelis arrested over attacks."
  },
  "instagram": {
   "hashtags": [

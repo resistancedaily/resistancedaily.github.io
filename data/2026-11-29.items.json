@@ -1,0 +1,76 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.585,
+   "lat": 12.977,
+   "sev": "grey",
+   "label": "Karnataka"
+  },
+  {
+   "n": 2,
+   "lon": 77.58,
+   "lat": 12.981,
+   "sev": "orange",
+   "label": "Karnataka"
+  },
+  {
+   "n": 3,
+   "lon": 74.86,
+   "lat": 32.73,
+   "sev": "orange",
+   "label": "Jammu"
+  },
+  {
+   "n": 4,
+   "lon": 74.99,
+   "lat": 30.97,
+   "sev": "red",
+   "label": "Punjab"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 25.3,
+   "lat": 11.95,
+   "sev": "orange",
+   "label": "Sudan"
+  },
+  {
+   "n": 6,
+   "lon": 34.45,
+   "lat": 31.52,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 7,
+   "lon": 35.25,
+   "lat": 32.17,
+   "sev": "orange",
+   "label": "West Bank"
+  },
+  {
+   "n": 8,
+   "lon": 95.17,
+   "lat": 19.73,
+   "sev": "red",
+   "label": "Myanmar"
+  },
+  {
+   "n": 9,
+   "lon": 19.82,
+   "lat": 41.33,
+   "sev": "orange",
+   "label": "Albania"
+  },
+  {
+   "n": 10,
+   "lon": -84.2,
+   "lat": 9.99,
+   "sev": "grey",
+   "label": "Costa Rica"
+  }
+ ]
+}

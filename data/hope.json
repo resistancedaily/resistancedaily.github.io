@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "id": "sc-bonded-labour-aid",
@@ -1326,6 +1326,49 @@
      "https://observador.cr/oscar-arias-visito-a-francesca-albanese-relatora-pasara-segunda-noche-en-aeropuerto/"
     ]
    ]
+  },
+  {
+   "id": "albanese-costa-rica-court",
+   "date": "2026-11-28",
+   "kind": "Courts",
+   "rights": [
+    "Expression",
+    "Detention"
+   ],
+   "place": "Juan Santamaría airport, Alajuela, Costa Rica",
+   "fig": "50+ hrs",
+   "figcap": "held at airport, then freed",
+   "headline": "Court lets UN rapporteur leave airport for hotel",
+   "text": "Costa Rica's Constitutional Court ordered officials to let UN rapporteur Francesca Albanese leave the airport for a hotel after over 50 hours. She flew to Mexico; the entry ban stands and the case is pending.",
+   "slide_head": "Court ends airport ordeal",
+   "slide": "Costa Rica court lets UN expert leave airport for a hotel",
+   "src": [
+    [
+     "AP (via ABC News)",
+     "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310"
+    ],
+    [
+     "Teletica (Spanish)",
+     "https://www.teletica.com/politica/no-tienen-que-disculparse-conmigo-el-mensaje-de-francesca-albanese-tras-salir-de-costa-rica_422027"
+    ],
+    [
+     "Infobae (Spanish)",
+     "https://www.infobae.com/costa-rica/2026/11/28/costa-rica-sala-constitucional-ordena-alojar-a-francesca-albanese-fuera-del-aeropuerto-hasta-su-vuelo-a-mexico/"
+    ]
+   ],
+   "edition": "2026-11-29#10",
+   "photo": {
+    "src": "images/2026-11-29/sjo-airport.webp",
+    "alt": "Passenger jets parked at gates beside a runway, with low hills and a town behind.",
+    "caption": "Juan Santamaría International Airport, near San José, Costa Rica, in 2015. File photo.",
+    "credit": "Orion2228 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terminal_principal,_aeropuerto_Juan_Santamaria.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   }
   }
  ]
 }

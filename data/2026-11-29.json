@@ -1,0 +1,531 @@
+{
+ "date": "2026-11-29",
+ "date_long": "Sun 29 Nov 2026",
+ "date_short": "Sun 29 Nov",
+ "window": "Sat 09:00 → Sun 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF"
+  ]
+ ],
+ "asof": "2026-11-29",
+ "items": [
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Karnataka",
+   "thread": "asha-karnataka",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "12",
+   "figcap": "Days",
+   "headline": "ASHAs reject Rs 2,000 hike, sit-in continues",
+   "text": "On day 12, the CM announced a Rs 2,000 monthly honorarium rise from 1 January 2027 but ruled out a written assurance. Workers, seeking Rs 15,000, said they will stay until they get one.",
+   "src": [
+    [
+     "Vartha Bharati",
+     "https://english.varthabharati.in/karnataka/asha-workers-refuse-to-call-off-protest-despite-cms-rs-2000-honorarium-hike-demand-written-assurance-2294477"
+    ],
+    [
+     "The Federal",
+     "https://thefederal.com/category/states/south/karnataka/karnataka-dk-shivakumar-no-written-assurance-for-asha-workers-264362"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "Vijayavani",
+     "https://www.vijayavani.net/news/state/cms-mediation-fails-rs-2000-hike-rejected-asha-workers-protest-continues-at-freedom-park"
+    ]
+   ],
+   "lon": 77.585,
+   "lat": 12.977,
+   "photo": {
+    "src": "images/2026-11-22/freedom-park-sign.webp",
+    "alt": "A tall blue wall with the words Freedom Park in green letters in Kannada and English, beside trees.",
+    "caption": "The entrance sign at Freedom Park, Bengaluru, in 2009. File photo.",
+    "credit": "Diham / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park_Entrance.jpeg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Maurya Circle and Vidhana Soudha, Bengaluru, Karnataka",
+   "short": "Karnataka",
+   "rights": [
+    "Assembly"
+   ],
+   "sev": "orange",
+   "fig": "100–120",
+   "figcap": "Detained",
+   "headline": "Police detain marchers seeking protest beyond Freedom Park",
+   "text": "Police detained about 100–120 people marching from Maurya Circle against a 2021 order confining protests to Freedom Park; they were later released. Police said protesters outside Freedom Park will be detained until it is resolved.",
+   "src": [
+    [
+     "Vartha Bharati",
+     "https://english.varthabharati.in/karnataka/campaign-held-in-bengaluru-demanding-right-to-protest-100-120-protesters-detained-by-police-2294322"
+    ],
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/protesters-demand-right-to-protest-in-public-spaces-in-bengaluru-held/3111803/"
+    ],
+    [
+     "Vartha Bharati (Kannada)",
+     "https://www.varthabharati.in/bangalore-city/demand-to-withdraw-police-order-restricting-protests-to-freedom-park-activists-arrested-and-released-2294386"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "Vartha Bharati",
+     "https://www.varthabharati.in/bangalore-city/demand-to-withdraw-police-order-restricting-protests-to-freedom-park-activists-arrested-and-released-2294386"
+    ]
+   ],
+   "lon": 77.58,
+   "lat": 12.981,
+   "photo": {
+    "src": "images/2026-11-23/freedom-park-path.webp",
+    "alt": "A paved path under green trees leading to low white and tiled-roof buildings.",
+    "caption": "A path inside Freedom Park, Bengaluru, a former jail now used as the city's protest site, in 2024. File photo.",
+    "credit": "Gpkp / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_23.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Jammu, Jammu and Kashmir",
+   "short": "Jammu",
+   "rights": [
+    "Assembly",
+    "Detention"
+   ],
+   "sev": "orange",
+   "fig": "16",
+   "figcap": "Detained",
+   "headline": "Job aspirants detained marching to CM's residence",
+   "text": "Police detained a lawyer and about 16 job aspirants on a 27 Nov candle march seeking to delay a police exam over alleged irregularities. The board denies a leak; police made no statement.",
+   "src": [
+    [
+     "The Wire",
+     "https://m.thewire.in/article/rights/students-protesting-against-irregularities-detained-ahead-of-exams-for-jk-police-posts"
+    ],
+    [
+     "Kashmir Observer",
+     "https://kashmirobserver.net/2026/11/28/police-detain-social-activist-protesters-during-psi-exam-stir-in-jammu"
+    ]
+   ],
+   "lon": 74.86,
+   "lat": 32.73,
+   "photo": {
+    "src": "images/2026-11-29/jammu-street.webp",
+    "alt": "A busy market street with multi-storey buildings, shop signs and a crowd of people below.",
+    "caption": "A market street in Jammu city, in 2012. File photo.",
+    "credit": "Vinayaraj / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jammu_street_view.JPG",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Zira, Ferozepur, Punjab",
+   "short": "Punjab",
+   "rights": [
+    "Life & safety",
+    "Detention"
+   ],
+   "sev": "red",
+   "fig": "19",
+   "figcap": "Age",
+   "headline": "Dalit teen dies after police custody; kin protest",
+   "text": "Jashandeep, 19, died on 26 Nov after his family says police beat him in custody; they demand a murder case. Police deny assault, citing a kidney ailment, and await the post-mortem.",
+   "src": [
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/bathinda/kin-allege-custodial-torture-after-dalit-teens-death-hold-protest-in-ferozepurs-zira"
+    ],
+    [
+     "ETV Bharat (Punjabi)",
+     "https://www.etvbharat.com/pa/state/19-year-old-hockey-player-dies-under-mysterious-circumstances-in-ferozepur-family-alleges-police-torture-pbs26112801502"
+    ]
+   ],
+   "local": [
+    [
+     "pa",
+     "ETV Bharat",
+     "https://www.etvbharat.com/pa/state/19-year-old-hockey-player-dies-under-mysterious-circumstances-in-ferozepur-family-alleges-police-torture-pbs26112801502"
+    ],
+    [
+     "hi",
+     "ThePrint Hindi (Bhasha)",
+     "https://hindi.theprint.in/india/punjab-dalit-youths-custodial-death-sparks-protests-in-zira-family-demands-justice/1065485/"
+    ]
+   ],
+   "lon": 74.99,
+   "lat": 30.97,
+   "photo": {
+    "src": "images/2026-11-29/ferozepur-village.webp",
+    "alt": "An aerial view of a compact village of flat-roofed houses surrounded by green fields under haze.",
+    "caption": "Hollanwali, a village in Ferozepur district, Punjab, seen from the air in 2024. File photo of the district.",
+    "credit": "Mnv179 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_Hollanwali,_Ferozepur_2024.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Yassin locality, East Darfur, Sudan",
+   "short": "Sudan",
+   "thread": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "14+",
+   "figcap": "Killed",
+   "headline": "Grazing clashes burn East Darfur villages; 14+ killed",
+   "text": "Herder–farmer clashes in Yassin locality killed at least 14 (Darfur 24) to dozens (Sudan Tribune's sources); villages were burned and hundreds fled. A state security committee deployed troops; no RSF statement was reported.",
+   "src": [
+    [
+     "Sudan Tribune",
+     "https://sudantribune.net/article/321769"
+    ],
+    [
+     "Darfur 24 (Arabic)",
+     "https://darfur24.com/2026/11/27/14-%d9%82%d8%aa%d9%8a%d9%84%d8%a7%d9%8b-%d8%ac%d8%b1%d8%a7%d8%a1-%d8%aa%d9%88%d8%b3%d8%b9-%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%b1%d8%b9%d8%a7%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d8%b2%d8%a7%d8%b1%d8%b9/"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/321743"
+    ],
+    [
+     "ar",
+     "Al Araby",
+     "https://www.alaraby.com/news/%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%88%D8%AD%D8%B1%D9%82-%D9%82%D8%B1%D9%89-%D9%88%D9%85%D8%AD%D8%A7%D8%B5%D9%8A%D9%84-%D9%86%D8%B2%D8%A7%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B4%D8%B9%D9%84-%D8%B4%D8%B1%D9%82-%D8%AF%D8%A7%D8%B1%D9%81%D9%88%D8%B1%C2%A0"
+    ]
+   ],
+   "lon": 25.3,
+   "lat": 11.95,
+   "photo": {
+    "src": "images/2026-10-19/darfur-camp.webp",
+    "alt": "Makeshift shelters of sticks, cloth and plastic on dry red ground under a blue sky.",
+    "caption": "Makeshift shelters at Intifada transit camp near Nyala, South Darfur, in 2005. File photo.",
+    "credit": "USAID / Wikimedia Commons",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg",
+    "kind": "file",
+    "year": "2005",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Gaza City, Gaza",
+   "short": "Gaza",
+   "thread": "palestine",
+   "rights": [
+    "Life & safety",
+    "Humanitarian access"
+   ],
+   "sev": "orange",
+   "fig": "2",
+   "figcap": "MSF staff killed",
+   "headline": "Strike kills two MSF watchmen in Gaza City",
+   "text": "MSF says an Israeli strike near Shifa Hospital on 27 Nov killed two of its clinic watchmen, bringing its staff killed in Gaza to 17. Israel's military says both were Hamas members, citing no evidence.",
+   "src": [
+    [
+     "AP (via KSAT)",
+     "https://www.ksat.com/news/2026/11/28/houthis-report-airstrikes-in-yemen-israeli-strike-kills-2-near-gaza-clinic-and-other-mideast-news/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al-Sharq (QNA)",
+     "https://al-sharq.com/article/28/11/2026/%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D8%AA%D9%84%D9%87-17-%D9%85%D9%86-%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%87%D8%A7-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+    ]
+   ],
+   "lon": 34.45,
+   "lat": 31.52,
+   "photo": {
+    "src": "images/2026-10-23/gaza-sheikh-radwan.webp",
+    "alt": "A dirt road between collapsed and badly damaged multi-storey buildings and piles of rubble.",
+    "caption": "Destroyed buildings in the Sheikh Radwan district of Gaza City, February 2025. File photo.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_5923.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Madama (Nablus), al-Mughayyir and at-Tuwani, West Bank",
+   "short": "West Bank",
+   "thread": "palestine",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "1",
+   "figcap": "Killed",
+   "headline": "Man killed in Madama raid; 12 Israelis arrested",
+   "text": "Troops killed Hikmat Faraj, 57, in a Madama raid; the army says he tried to seize a weapon, the village head says troops shot him at home. Police arrested 12 Israelis over two village attacks.",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog_entry/9-suspects-arrested-over-attack-on-palestinian-israeli-electrical-workers-in-west-bank/"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog_entry/three-israelis-including-2-off-duty-soldiers-arrested-for-entering-palestinian-village-firing-on-residents/"
+    ],
+    [
+     "Annahar (AFP, Arabic)",
+     "https://www.annahar.com/arab-world/arabian-levant/370801/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D8%A7%D9%87%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Annahar",
+     "https://www.annahar.com/arab-world/arabian-levant/370801/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D8%A7%D9%87%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9"
+    ]
+   ],
+   "lon": 35.25,
+   "lat": 32.17,
+   "photo": {
+    "src": "images/2026-11-29/sarra-nablus.webp",
+    "alt": "A paved road with red-and-white kerbs climbing past olive trees and stone houses on a hillside.",
+    "caption": "A road in Sarra, a village near Nablus in the occupied West Bank, in 2020. File photo of the area.",
+    "credit": "أمين / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarra,_Nablus_01.jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Inyone village, Sinbaungwe Township, Magway Region, Myanmar",
+   "short": "Myanmar",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "red",
+   "fig": "18–50",
+   "figcap": "Killed",
+   "headline": "Airstrike on village school kills at least 18",
+   "text": "A military airstrike on a school and monastery in Inyone village on 26 Nov killed at least 18 (Myanmar Now) to about 50 (Than Lwin Times), including children. The military issued no statement.",
+   "src": [
+    [
+     "Myanmar Now",
+     "https://myanmar-now.org/en/news/myanmar-junta-airstrike-kills-at-least-18-including-schoolchildren-in-magway-region/"
+    ],
+    [
+     "Reuters (via ThePrint)",
+     "https://theprint.in/world/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says/3111906/"
+    ]
+   ],
+   "local": [
+    [
+     "my",
+     "Than Lwin Times",
+     "https://burmese.thanlwintimes.com/2026/11/28/%E1%80%86%E1%80%84%E1%80%BA%E1%80%95%E1%80%B1%E1%80%AB%E1%80%84%E1%80%BA%E1%80%9D%E1%80%B2%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7%E1%80%99%E1%80%BE%E1%80%AC-%E1%80%85%E1%80%85%E1%80%BA%E1%80%90/"
+    ]
+   ],
+   "lon": 95.17,
+   "lat": 19.73,
+   "photo": {
+    "src": "images/2026-11-29/magway-sign.webp",
+    "alt": "A roadside welcome signboard in Burmese script on a decorated base, among trees beside a dirt verge.",
+    "caption": "The welcome sign at Magway, capital of Myanmar's Magway Region, in 2016. File photo of the region.",
+    "credit": "Ninjastrikers / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magway.JPG",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Tirana, Albania",
+   "short": "Albania",
+   "rights": [
+    "Assembly",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "30–47",
+   "figcap": "Injured",
+   "headline": "Dozens injured as police clear Tirana protest",
+   "text": "Health ministry counts rose from 30 to 47 injured, including police and journalists, after police used tear gas and water cannon on an anti-government rally; 10–16 were detained. Police say masked protesters attacked officers.",
+   "src": [
+    [
+     "Globe and Mail",
+     "https://www.theglobeandmail.com/world/article-albania-anti-government-protests-tirana/"
+    ],
+    [
+     "Euronews Albania (Albanian)",
+     "https://euronews.al/10-persona-te-shoqeruar-nga-policia-pas-perplasjeve-ne-protesten-e-28-nentorit/"
+    ],
+    [
+     "MaShqip (Albanian)",
+     "https://mashqip.com/ne-foto-9-ore-perplasje-35-te-lenduar-ne-protesten-e-28-nentorit-16-persona-te-shoqeruar/"
+    ]
+   ],
+   "local": [
+    [
+     "sq",
+     "Euronews Albania",
+     "https://euronews.al/bilanci-i-protestes-35-te-lenduar-ne-spitale-mes-tyre-12-protestues-dhe-12-efektive-policie/"
+    ],
+    [
+     "sq",
+     "MaShqip",
+     "https://mashqip.com/ne-foto-9-ore-perplasje-35-te-lenduar-ne-protesten-e-28-nentorit-16-persona-te-shoqeruar/"
+    ]
+   ],
+   "lon": 19.82,
+   "lat": 41.33,
+   "photo": {
+    "src": "images/2026-11-29/tirana-square.webp",
+    "alt": "A wide paved square with young trees and lawns, a tall chequered tower and a minaret behind, people walking.",
+    "caption": "Skanderbeg Square in central Tirana, in 2012. File photo of the city.",
+    "credit": "Albinfo / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Skanderbeg_Square_2012.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized"
+   },
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Juan Santamaría airport, Alajuela, Costa Rica",
+   "short": "Costa Rica",
+   "rights": [
+    "Expression",
+    "Detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "50+ hrs",
+   "figcap": "Held at airport",
+   "headline": "Court frees UN rapporteur from airport; she leaves",
+   "text": "Costa Rica's Constitutional Court let Francesca Albanese leave the airport for a hotel after over 50 hours; she flew to Mexico on 28 Nov. The entry ban stands; the government accused the court of overreach.",
+   "src": [
+    [
+     "AP (via ABC News)",
+     "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310"
+    ],
+    [
+     "Teletica (Spanish)",
+     "https://www.teletica.com/politica/no-tienen-que-disculparse-conmigo-el-mensaje-de-francesca-albanese-tras-salir-de-costa-rica_422027"
+    ]
+   ],
+   "local": [
+    [
+     "es",
+     "Teletica",
+     "https://www.teletica.com/politica/no-tienen-que-disculparse-conmigo-el-mensaje-de-francesca-albanese-tras-salir-de-costa-rica_422027"
+    ],
+    [
+     "es",
+     "La Nación",
+     "https://www.nacion.com/politica/migracion-impide-a-francesca-albanese-salir-del/7MSXVQTT2ZCEZO4N6DZCAHFGPU/story/"
+    ]
+   ],
+   "lon": -84.2,
+   "lat": 9.99,
+   "photo": {
+    "src": "images/2026-11-29/sjo-airport.webp",
+    "alt": "Passenger jets parked at gates beside a runway, with low hills and a town behind.",
+    "caption": "Juan Santamaría International Airport, near San José, Costa Rica, in 2015. File photo.",
+    "credit": "Orion2228 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terminal_principal,_aeropuerto_Juan_Santamaria.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 10
+  }
+ ],
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "A strike near Shifa Hospital killed two MSF clinic watchmen on 27 Nov; troops killed a man in Madama and police arrested 12 Israelis over village attacks.",
+   "src": "images/2026-10-19/gaza-deir-el-balah-tents.webp",
+   "alt": "People in dark clothing stand among plastic-sheet tents in heavy rain on muddy ground.",
+   "photos": 8
+  }
+ ]
+}

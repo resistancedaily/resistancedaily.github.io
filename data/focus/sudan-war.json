@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A drone strike on a passenger truck near Ghubeish, West Kordofan, killed at least 11 on 26 Nov, a medical source said.",
- "updated": "2026-11-27",
+ "dek": "Herder–farmer clashes in East Darfur's Yassin locality killed at least 14 to dozens; villages were burned and hundreds fled.",
+ "updated": "2026-11-29",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -631,6 +631,20 @@
      "https://www.arabnews.com/middle-east/drone-attack-kills-11-in-sudans-west-kordofan-medical-source-3014164"
     ]
    ]
+  },
+  {
+   "date": "2026-11-27",
+   "text": "Clashes between herders and farmers in Yassin locality, East Darfur, killed at least 14 people, Darfur 24 reported on 27 November; Sudan Tribune's sources put the toll at dozens and said villages were burned and hundreds fled. A state security committee deployed troops; no RSF statement was reported.",
+   "src": [
+    [
+     "Sudan Tribune",
+     "https://sudantribune.net/article/321769"
+    ],
+    [
+     "Darfur 24 (Arabic)",
+     "https://darfur24.com/2026/11/27/14-%d9%82%d8%aa%d9%8a%d9%84%d8%a7%d9%8b-%d8%ac%d8%b1%d8%a7%d8%a1-%d8%aa%d9%88%d8%b3%d8%b9-%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%b1%d8%b9%d8%a7%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d8%b2%d8%a7%d8%b1%d8%b9/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -725,7 +739,8 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-29"
  ],
  "instagram": {
   "caption": "",
@@ -742,8 +757,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-11-27",
-  "text": "A drone hit a passenger truck near Ghubeish, West Kordofan, on 26 Nov, killing at least 11, a medical source told AFP. The RSF's political wing blamed the army; no army response reported."
+  "date": "2026-11-29",
+  "text": "Clashes in Yassin, East Darfur, killed at least 14 (Darfur 24) to dozens (Sudan Tribune's sources); villages burned, hundreds fled. Troops deployed; no RSF statement reported."
  },
  "summary": [
   {
