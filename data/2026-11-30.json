@@ -1,0 +1,374 @@
+{
+ "date": "2026-11-30",
+ "date_long": "Mon 30 Nov 2026",
+ "date_short": "Mon 30 Nov",
+ "window": "Sun 09:00 → Mon 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-11-30",
+ "items": [
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Karnataka",
+   "thread": "asha-karnataka",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "₹2,000",
+   "figcap": "Monthly rise",
+   "headline": "ASHAs end 13-day sit-in after written order",
+   "text": "ASHA workers ended their 13-day Freedom Park sit-in after the CM's Office ordered a ₹2,000 monthly honorarium rise from 1 January 2027. Their ₹15,000 demand and retirement benefits remain unmet.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/cities/bangalore/asha-workers-in-karnataka-call-off-13-day-agitation-after-written-assurance-on-honorarium-hike/article71757456.ece"
+    ]
+   ],
+   "lon": 77.585,
+   "lat": 12.977,
+   "photo": {
+    "src": "images/2026-11-26/freedom-park-trees.webp",
+    "alt": "A curved wooden-slat path between low plants and tall trees in a green park.",
+    "caption": "A path among the trees at Freedom Park, Bengaluru, the city's designated protest site, in 2024. File photo.",
+    "credit": "Gpkp / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_31.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Shivaji Park and Dadar, Mumbai, Maharashtra",
+   "short": "Mumbai",
+   "rights": [
+    "Assembly",
+    "Detention"
+   ],
+   "sev": "orange",
+   "fig": "29",
+   "figcap": "Detained",
+   "headline": "29 held at Mumbai protest on delimitation bill",
+   "text": "Police detained 29 people, released at night, over a protest held despite BNSS notices. Organiser Deepak Pawar needed 10 stitches; police say he broke a glass door, activists say officers shoved them.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/cities/mumbai/29-activists-held-over-attempt-to-protest-against-delimitation-bill-in-dadar-marathi-abhyas-kendra-chief-injured/article71758525.ece"
+    ]
+   ],
+   "lon": 72.838,
+   "lat": 19.027,
+   "photo": {
+    "src": "images/2026-11-30/shivaji-park-statue.webp",
+    "alt": "A bronze equestrian statue of a rider with an outstretched arm, against trees and a pale sky.",
+    "caption": "The equestrian statue at Shivaji Park, Dadar, Mumbai, in 2019. The protest was planned opposite the park. File photo.",
+    "credit": "Pratishkhedekar / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shivaji%27s_statue,_Shivaji_Park,_Mumbai_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Bangra village, Thawe, Gopalganj, Bihar",
+   "short": "Bihar",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "red",
+   "fig": "2",
+   "figcap": "Boys dead",
+   "headline": "Two madrasa boys found dead in Gopalganj pond",
+   "text": "Families say a field owner and others beat the two 14-year-olds on 23 Nov for plucking sugarcane; their bodies were found on 25–26 Nov. Police registered a case and say action will follow the inquiry.",
+   "src": [
+    [
+     "Maktoob",
+     "https://maktoobmedia.com/post?id=117051&slug=are-muslim-lives-cheaper-than-a-sugarcane-two-14-year-old-madrasa-students-found-dead-in-bihar-pond-after-alleged-assault"
+    ]
+   ],
+   "lon": 84.41,
+   "lat": 26.46,
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Near Ghubeish and El Khuweirat market, West Kordofan, Sudan",
+   "short": "Sudan",
+   "thread": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "red",
+   "fig": "14",
+   "figcap": "Killed",
+   "headline": "Drone strikes on car and market kill 14",
+   "text": "Drones hit a passenger car heading to Ghubeish and a market restaurant in El Khuweirat on 29 Nov, killing 14, the Kordofan Observatory said, blaming the army. No army response was reported.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+    ],
+    [
+     "Sudan Tribune (Arabic)",
+     "https://sudantribune.net/article/321792"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/321792"
+    ]
+   ],
+   "lon": 27.7,
+   "lat": 12.3,
+   "n": 4,
+   "focus": "sudan-war",
+   "photo": {
+    "src": "images/2026-11-17/west-kordofan-muglad.webp",
+    "alt": "A wide dirt street at sunset with low buildings, trees, a white pickup truck and a few people walking.",
+    "caption": "A street in Muglad, West Kordofan, in 2011. File photo of the state.",
+    "credit": "Julia Joerin / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muglad_in_front_of_ICRC_office_2011.jpg",
+    "kind": "file",
+    "year": "2011",
+    "changes": "resized"
+   }
+  },
+  {
+   "region": "world",
+   "place": "Blue Nile state, Sudan",
+   "short": "Sudan",
+   "thread": "sudan-war",
+   "rights": [
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "257,020",
+   "figcap": "Displaced",
+   "headline": "Blue Nile displacement passes 257,000, IOM says",
+   "text": "IOM counts 257,020 people displaced by insecurity in Blue Nile between 11 January and 25 November; 119,242 fled Qeissan. Most stay inside the state, many in schools and informal sites.",
+   "src": [
+    [
+     "Sudan Tribune (Arabic)",
+     "https://sudantribune.net/article/321794"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/321794"
+    ]
+   ],
+   "lon": 34.39,
+   "lat": 11.79,
+   "photo": {
+    "src": "images/2026-10-23/damazin.webp",
+    "alt": "Rooftops and a tall beige building seen through the branches of a leafy tree under a hazy sky.",
+    "caption": "A street view in Damazin, capital of Blue Nile state, in 2019. File photo.",
+    "credit": "Ola.mahadi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damazin_City.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "cropped"
+   },
+   "n": 5,
+   "focus": "sudan-war"
+  },
+  {
+   "region": "world",
+   "place": "Israeli military courts, occupied West Bank",
+   "short": "West Bank",
+   "thread": "palestine",
+   "rights": [
+    "Due process"
+   ],
+   "sev": "orange",
+   "fig": "1st",
+   "figcap": "Death-penalty case",
+   "headline": "Israel to seek death penalty in first case",
+   "text": "Military prosecutors will seek death for Qadri Samara, accused of killing a settler on 20 Sep, under a law that spares Israelis. The defence minister welcomed it; the UN rights chief calls it 'deeply discriminatory'.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law"
+    ]
+   ],
+   "lon": 35.2,
+   "lat": 31.9,
+   "n": 6,
+   "focus": "palestine",
+   "photo": {
+    "src": "images/2026-10-24/hebron-checkpoint.webp",
+    "alt": "A metal turnstile and fenced checkpoint with a guard tower, between old stone buildings.",
+    "caption": "An Israeli checkpoint at Tel Rumeida in Hebron, in the occupied West Bank, where Palestinians face Israeli military courts, in 2015. File photo.",
+    "credit": "Makbula Nassar / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hebron_checkpoint1.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "cropped"
+   }
+  },
+  {
+   "region": "world",
+   "place": "Hosri area, Kohlu, Balochistan, Pakistan",
+   "short": "Pakistan",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "red",
+   "fig": "11",
+   "figcap": "Miners killed",
+   "headline": "Gunmen stop pickups, kill 11 coal miners",
+   "text": "Armed men stopped two pickups taking Chamalang mine workers to Duki on 29 Nov and killed 11, police said; BBC Urdu reports seven were Afghans. No group claimed it; officials vowed justice.",
+   "src": [
+    [
+     "Dawn",
+     "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police"
+    ],
+    [
+     "BBC Urdu",
+     "https://www.bbc.com/urdu/articles/crpdw9dx0j1qo"
+    ]
+   ],
+   "local": [
+    [
+     "ur",
+     "BBC Urdu",
+     "https://www.bbc.com/urdu/articles/crpdw9dx0j1qo"
+    ]
+   ],
+   "lon": 69.25,
+   "lat": 29.9,
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "La Aurora airport, Guatemala City, Guatemala",
+   "short": "Guatemala",
+   "rights": [
+    "Accountability Watch",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "400+",
+   "figcap": "Ixil deaths alleged",
+   "headline": "Ex-colonel arrested over 1982 Ixil killings",
+   "text": "Police arrested retired colonel Otto Noack Sierra, 73, at Guatemala City's airport on 27 Nov. Victims' groups accuse him over at least 400 Ixil Maya deaths and disappearances in 1982; no defence statement was reported.",
+   "src": [
+    [
+     "Prensa Libre (Spanish)",
+     "https://www.prensalibre.com/guatemala/justicia/pnc-captura-en-el-aeropuerto-la-aurora-a-senalado-de-genocidio-y-desaparicion-forzada-breaking/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war"
+    ]
+   ],
+   "local": [
+    [
+     "es",
+     "Prensa Libre",
+     "https://www.prensalibre.com/guatemala/justicia/pnc-captura-en-el-aeropuerto-la-aurora-a-senalado-de-genocidio-y-desaparicion-forzada-breaking/"
+    ]
+   ],
+   "lon": -90.53,
+   "lat": 14.58,
+   "n": 8,
+   "photo": {
+    "src": "images/2026-11-30/san-juan-cotzal.webp",
+    "alt": "A cobbled street with low painted shops, a woman in a striped skirt walking away, and a white church below green mountains.",
+    "caption": "A street in San Juan Cotzal, the Ixil town where the 1982 killings are alleged, in 2007. File photo.",
+    "credit": "Poldavo (Alex Guerrero) / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Juan_Cotzal_01.jpg",
+    "kind": "file",
+    "year": "2007",
+    "changes": "resized"
+   }
+  },
+  {
+   "region": "world",
+   "place": "Heraklion and Gavdos, Crete, Greece",
+   "short": "Greece",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "~2,000",
+   "figcap": "Arrived",
+   "headline": "About 2,000 migrants reach Crete; two found dead",
+   "text": "About 2,000 people reached Crete by boat from North Africa since 27 Nov; two bodies were found off Gavdos. The migration minister called it the year's hardest influx; hundreds sheltered in a gym.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+    ]
+   ],
+   "lon": 25.14,
+   "lat": 35.34,
+   "n": 9,
+   "photo": {
+    "src": "images/2026-11-30/heraklion-harbour.webp",
+    "alt": "Blue and white fishing boats with life rings moored beside heaps of yellow nets on a quay, with a stone harbour wall behind.",
+    "caption": "Fishing boats in the old harbour of Heraklion, Crete, in 2013. Hundreds of new arrivals were sheltered in the city this weekend. File photo.",
+    "credit": "Moonik / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heraklion_old_harbour_in_Crete,_Greece_002.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   }
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "Drone strikes on a car and a market in West Kordofan killed 14 on 29 Nov, a monitor said; IOM counts 257,020 displaced in Blue Nile.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}

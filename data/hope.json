@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": "sc-bonded-labour-aid",
@@ -1369,6 +1369,72 @@
     "year": "2015",
     "changes": "resized"
    }
+  },
+  {
+   "id": "karnataka-asha-order",
+   "date": "2026-11-29",
+   "kind": "Communities that won",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "fig": "₹2,000",
+   "figcap": "monthly rise, in writing",
+   "headline": "ASHAs win written pay order after 13-day sit-in",
+   "text": "Karnataka's ASHA workers ended a 13-day Freedom Park sit-in after the CM's Office ordered a ₹2,000 monthly honorarium rise from 1 January 2027. Their ₹15,000 demand is still unmet.",
+   "slide_head": "Sit-in ends with pay order",
+   "slide": "Karnataka ASHAs get a ₹2,000 monthly rise in writing",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/cities/bangalore/asha-workers-in-karnataka-call-off-13-day-agitation-after-written-assurance-on-honorarium-hike/article71757456.ece"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-26/freedom-park-trees.webp",
+    "alt": "A curved wooden-slat path between low plants and tall trees in a green park.",
+    "caption": "A path among the trees at Freedom Park, Bengaluru, in 2024. File photo.",
+    "credit": "Gpkp / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_31.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "edition": "2026-11-30#1"
+  },
+  {
+   "id": "guatemala-noack-arrest",
+   "date": "2026-11-27",
+   "kind": "Accountability",
+   "rights": [
+    "Accountability Watch",
+    "Life & safety"
+   ],
+   "place": "Guatemala City, Guatemala",
+   "fig": "400+",
+   "figcap": "Ixil deaths alleged, 1982",
+   "headline": "Ex-colonel arrested in Ixil genocide case",
+   "text": "Guatemalan police arrested retired colonel Otto Noack Sierra, accused by victims' groups over at least 400 Ixil Maya deaths in 1982. He has not yet faced a court; the main genocide trial is suspended.",
+   "slide_head": "Arrest after 44 years",
+   "slide": "Ex-colonel held over 1982 killings of Ixil Maya, Guatemala",
+   "src": [
+    [
+     "Prensa Libre (Spanish)",
+     "https://www.prensalibre.com/guatemala/justicia/pnc-captura-en-el-aeropuerto-la-aurora-a-senalado-de-genocidio-y-desaparicion-forzada-breaking/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ],
+   "edition": "2026-11-30#8"
   }
  ]
 }

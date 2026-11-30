@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "figures": [
   {
    "fig": "170",
@@ -1204,6 +1204,45 @@
     ]
    ],
    "checked": "2026-11-28"
+  },
+  {
+   "id": "guatemala-noack-ixil",
+   "region": "world",
+   "kind": "Killings",
+   "state": "Guatemala",
+   "place": "San Juan Cotzal, Quiché (1982); arrested at La Aurora airport, Guatemala City",
+   "date": "2026-11-27",
+   "power": "Army",
+   "head": "Ex-colonel arrested over 1982 Ixil killings",
+   "text": "Victims' groups accuse retired colonel Otto Noack Sierra, 73, over at least 400 deaths and forced disappearances of Ixil Maya people at a military post near San Juan Cotzal in 1982.",
+   "official": "Police (Interpol division) arrested him on 27 Nov; he was taken to hospital under police custody. No defence statement was reported.",
+   "steps": [
+    {
+     "step": "Arrest",
+     "status": "done",
+     "date": "2026-11-27",
+     "note": "at La Aurora airport, arriving from Nicaragua"
+    },
+    {
+     "step": "First court hearing",
+     "status": "open"
+    },
+    {
+     "step": "Outcome",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "Prensa Libre (Spanish)",
+     "https://www.prensalibre.com/guatemala/justicia/pnc-captura-en-el-aeropuerto-la-aurora-a-senalado-de-genocidio-y-desaparicion-forzada-breaking/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war"
+    ]
+   ],
+   "checked": "2026-11-30"
   }
  ]
 }

@@ -1,0 +1,18 @@
+{
+ "cover": [
+  ["West Kordofan, Sudan", "Drone strikes on car and market kill 14"],
+  ["Balochistan, Pakistan", "Gunmen kill 11 coal miners"],
+  ["Gopalganj, Bihar", "Two madrasa boys found dead in pond"],
+  ["Mumbai", "29 held at protest on delimitation bill"]
+ ],
+ "stories": [
+  {"n": 4, "label": "Sudan's war", "fig": "14", "figlab": "civilians killed, monitor says", "place": "West Kordofan, Sudan", "head": "Drone strikes on car and market kill 14",
+   "bullets": ["Eight died in a car near Ghubeish, six at El Khuweirat market.", "The Kordofan Observatory blames army drones.", "No army response was reported."], "src": "Radio Dabanga · Sudan Tribune"},
+  {"n": 7, "label": "World · Life & safety", "fig": "11", "figlab": "coal miners killed", "place": "Kohlu, Balochistan, Pakistan", "head": "Gunmen stop pickups, kill 11 miners",
+   "bullets": ["Workers were heading from Chamalang mines to Duki.", "BBC Urdu reports seven were Afghan nationals.", "No group claimed it; officials vowed justice."], "src": "Dawn · BBC Urdu"},
+  {"n": 3, "label": "India · Life & safety", "fig": "2", "figlab": "boys, aged 14, found dead", "place": "Gopalganj, Bihar", "head": "Madrasa boys found dead in pond",
+   "bullets": ["Families say they were beaten for plucking sugarcane.", "Bodies were found on 25 and 26 Nov.", "Police registered a case; action awaits the inquiry."], "src": "Maktoob"},
+  {"n": 2, "label": "India · Assembly", "fig": "29", "figlab": "protesters detained", "place": "Dadar, Mumbai", "head": "Held at protest on delimitation bill",
+   "bullets": ["All were released at night.", "Organiser Deepak Pawar needed 10 stitches.", "Police say he broke a glass door; activists say officers shoved them."], "src": "The Hindu"}
+ ]
+}
