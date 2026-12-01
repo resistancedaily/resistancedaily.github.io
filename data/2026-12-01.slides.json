@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Shan and Rakhine, Myanmar",
+   "UN: airstrikes killed about 80 since Thursday"
+  ],
+  [
+   "Khan Younis, Gaza",
+   "Israeli fire kills woman, girl and teenager"
+  ],
+  [
+   "Jashpur, Chhattisgarh",
+   "Five villages bar pastors and nuns"
+  ],
+  [
+   "Ramlila Maidan, Delhi",
+   "Workers' rally allowed, march barred"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 5,
+   "label": "World · Life & safety",
+   "fig": "~80",
+   "figlab": "civilians reportedly killed",
+   "place": "Shan and Rakhine, Myanmar",
+   "head": "Airstrikes hit school, wedding and homes",
+   "bullets": [
+    "Deaths since Thursday 26 Nov, the UN rights chief said.",
+    "Women and children were among the dead.",
+    "No military response was reported."
+   ],
+   "src": "UN News"
+  },
+  {
+   "n": 4,
+   "label": "Palestine",
+   "fig": "3",
+   "figlab": "killed, incl. a girl aged 3",
+   "place": "Khan Younis, Gaza",
+   "head": "Israeli fire kills woman, girl and teenager",
+   "bullets": [
+    "A 14-year-old died in a drone strike in al-Zawayda.",
+    "Gaza civil defence gave the details.",
+    "Israel says it targeted a Hamas member; it is checking the shelling."
+   ],
+   "src": "AFP · WAFA"
+  },
+  {
+   "n": 2,
+   "label": "India · Speech",
+   "fig": "5",
+   "figlab": "villages bar pastors",
+   "place": "Jashpur, Chhattisgarh",
+   "head": "Boards bar pastors, priests and nuns",
+   "bullets": [
+    "Gram sabhas cite PESA; the local MLA backed them.",
+    "A Christian Adivasi body petitioned the collector and SP.",
+    "No police or government action was reported."
+   ],
+   "src": "Scroll"
+  },
+  {
+   "n": 1,
+   "label": "Protest in Delhi",
+   "fig": "1 lakh+",
+   "figlab": "workers expected",
+   "place": "Ramlila Maidan, Delhi",
+   "head": "Workers' rally allowed, march barred",
+   "bullets": [
+    "CITU rally permitted 10 am to 5 pm on 1 Dec.",
+    "No overnight stay on the ground.",
+    "Police barred any march in Central Delhi."
+   ],
+   "src": "The Hindu"
+  }
+ ]
+}
