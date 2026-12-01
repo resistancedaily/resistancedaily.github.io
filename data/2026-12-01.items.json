@@ -1,0 +1,62 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.2335,
+   "lat": 28.6406,
+   "sev": "orange",
+   "label": "Delhi"
+  },
+  {
+   "n": 2,
+   "lon": 84.14,
+   "lat": 22.89,
+   "sev": "orange",
+   "label": "Chhattisgarh"
+  },
+  {
+   "n": 3,
+   "lon": 88.3426,
+   "lat": 22.5689,
+   "sev": "grey",
+   "label": "West Bengal"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 34.3,
+   "lat": 31.34,
+   "sev": "red",
+   "label": "Gaza"
+  },
+  {
+   "n": 5,
+   "lon": 97.04,
+   "lat": 20.78,
+   "sev": "red",
+   "label": "Myanmar"
+  },
+  {
+   "n": 6,
+   "lon": 37.217,
+   "lat": 19.616,
+   "sev": "orange",
+   "label": "Sudan"
+  },
+  {
+   "n": 7,
+   "lon": 35.5018,
+   "lat": 33.8938,
+   "sev": "grey",
+   "label": "Lebanon"
+  },
+  {
+   "n": 8,
+   "lon": -77.0723,
+   "lat": 38.9076,
+   "sev": "orange",
+   "label": "United States"
+  }
+ ]
+}

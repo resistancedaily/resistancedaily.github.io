@@ -1,6 +1,75 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "id": "lebanon-ghouta-general-arrest",
+   "date": "2026-11-30",
+   "kind": "Accountability",
+   "rights": [
+    "Due process",
+    "Life & safety"
+   ],
+   "place": "Beirut, Lebanon",
+   "fig": "2013",
+   "figcap": "Ghouta chemical attacks",
+   "headline": "Ex-Syrian general arrested on French warrant",
+   "text": "Lebanon arrested retired Syrian general Bassam al-Hassan over the 2013 Ghouta chemical attacks, a security source said. Extradition to France is expected but not yet done.",
+   "slide_head": "Ghouta suspect arrested",
+   "slide": "Ex-Syrian general held in Beirut on French warrant",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks"
+    ]
+   ],
+   "edition": "2026-12-01#7",
+   "photo": {
+    "src": "images/2026-12-01/beirut.webp",
+    "alt": "A wide multi-lane road with traffic running between tall city buildings and palm trees.",
+    "caption": "Central Beirut, seen from the port area, in 2008. File photo.",
+    "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "resized"
+   }
+  },
+  {
+   "id": "calcutta-agniveer-domicile",
+   "date": "2026-11-30",
+   "kind": "Courts",
+   "rights": [
+    "Due process"
+   ],
+   "place": "Calcutta High Court, Kolkata",
+   "fig": "5 Dec",
+   "figcap": "recruitment rally",
+   "headline": "Aspirant gets certificate despite mother's roll deletion",
+   "text": "Calcutta High Court ordered a provisional domicile certificate for an Agniveer aspirant whose mother was deleted in the SIR. It is provisional: he must return it if her appeal fails.",
+   "slide_head": "Certificate for aspirant",
+   "slide": "Court lets Agniveer aspirant join 5 Dec recruitment rally",
+   "src": [
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097432/bengal-sir-hc-relief-for-agniveer-aspirant-denied-domicile-certificate-after-mothers-name-deleted"
+    ]
+   ],
+   "edition": "2026-12-01#3",
+   "photo": {
+    "src": "images/2026-11-24/calcutta-high-court.webp",
+    "alt": "A red and cream Gothic-style court building with a central tower, a statue and gardens in front, under a cloudy sky.",
+    "caption": "The Calcutta High Court in Kolkata, in 2018. File photo.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_Calcutta_High_Court_02.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   }
+  },
   {
    "id": "sc-bonded-labour-aid",
    "date": "2026-11-02",
