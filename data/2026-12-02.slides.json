@@ -1,0 +1,22 @@
+{
+ "cover": [
+  ["Nouadhibou, Mauritania", "Migrant boat capsizes; at least 224 dead"],
+  ["West Kordofan, Sudan", "Drone kills six teenagers heading to mines"],
+  ["Chikkamagaluru, Karnataka", "Estate owners held over threats to workers"],
+  ["Kolkata, West Bengal", "Court bars police home checks of voters"]
+ ],
+ "stories": [
+  {"n": 5, "label": "World · Life & safety", "fig": "224+", "figlab": "migrants dead", "place": "Off Nouadhibou, Mauritania",
+   "head": "Boat to Spain capsizes off Mauritania",
+   "bullets": ["395 aboard after leaving Bargny, Senegal; 171 survived.", "A Bargny official gave the toll to the BBC.", "No Mauritanian statement was reported."], "src": "BBC"},
+  {"n": 4, "label": "Sudan's war", "fig": "6", "figlab": "under-18s killed", "place": "West Kordofan, Sudan",
+   "head": "Drone hits teenagers heading to gold mines",
+   "bullets": ["They were going to artisanal mining sites.", "A local monitor blamed the army.", "No army response was reported."], "src": "Rio Times"},
+  {"n": 1, "label": "India · Labour", "fig": "34", "figlab": "workers allegedly threatened", "place": "Chikkamagaluru, Karnataka",
+   "head": "Estate owners held over threats to workers",
+   "bullets": ["Tamil Nadu workers had questioned low wages.", "A gun was allegedly shown; two owners arrested.", "Police Complaints Authority sought a full probe."], "src": "The Hindu · TV9 Kannada"},
+  {"n": 3, "label": "India · Due process", "fig": "7 Dec", "figlab": "stay runs until hearing", "place": "Kolkata, West Bengal",
+   "head": "Court bars police home checks of voters",
+   "bullets": ["Covers people appealing SIR deletions.", "Interim order by Calcutta High Court.", "State says checks covered birth certificates."], "src": "LiveLaw"}
+ ]
+}
