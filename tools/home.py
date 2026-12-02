@@ -12,7 +12,7 @@ All threads, Past editions, Act today, How we report, and "All stories this day"
 sources and anchor #iN: the complete sourced record). Tags are calm words (Lives lost, Right upheld, Assembly...),
 never red. Thread logic lives in tools/threads.py.
 """
-import sys, os, json, math, html, datetime
+import sys, os, re, json, math, html, datetime
 import seo
 import rdsite as S
 import threads as T
@@ -103,11 +103,18 @@ def build(date, out, prefix, canonical, kind="home", og_image=None, noindex=Fals
     if maps.get("india") or maps.get("world"):
         place_line = f"{len(items)} places · {n_in} in India, {n_w} worldwide"
         fix = lambda svg: svg.replace('href="#i', f'href="{sref}#i')
-        # Map key (Nov 2026): every number with its place, so a pin is never ambiguous when pins sit close together.
-        key = lambda reg: (f'<ol class="rd-mapkey" aria-label="Map key">' + "".join(
-            f'<li><a href="{sref}#i{i["n"]}"><b class="{"red" if i["sev"] == "orange" else ""}">{i["n"]}</b>{E(i.get("short", i["place"]))}</a></li>'
-            for i in sorted(items, key=lambda i: i["n"]) if (i["region"] == "india") == (reg == "india")) + '</ol>') if any(
-            (i["region"] == "india") == (reg == "india") for i in items) else ""
+        # Map key (Nov 2026; owner's request 2 Dec 2026): list only the numbers whose place name is not printed on the
+        # map (the layout drops a label when no clear spot exists), so the key never repeats what the map already says.
+        def unlabelled(svg):
+            return {int(m.group(1)) for m in re.finditer(r'<a class="pinl" href="#i(\d+)"[^>]*>(.*?)</a>', svg, re.S)
+                    if 'class="pl"' not in m.group(2)}
+        def key(reg):
+            gone = unlabelled(maps.get(reg, ""))
+            rows = [i for i in sorted(items, key=lambda i: i["n"])
+                    if (i["region"] == "india") == (reg == "india") and i["n"] in gone]
+            return (f'<ol class="rd-mapkey" aria-label="Map key">' + "".join(
+                f'<li><a href="{sref}#i{i["n"]}"><b class="{"red" if i["sev"] == "orange" else ""}">{i["n"]}</b>{E(i.get("short", i["place"]))}</a></li>'
+                for i in rows) + '</ol>') if rows else ""
         # Owner's request (5 Nov 2026): the map is always open on the page, not behind a button.
         map_html = (f'<section class="rd-sec rd-mapsec" aria-label="Today on the map"><div class="rd-hd"><h2 class="rd-h">Today on the map</h2></div>'
                     f'<p class="rd-sub" style="margin:0">{place_line}. Tap a number to read that story.</p>'

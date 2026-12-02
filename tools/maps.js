@@ -14,7 +14,7 @@ const land110 = topo.feature(require('world-atlas/land-110m.json'), 'land');
 // 1. Pins closer than one diameter are pushed apart; a pin moved off its place gets a thin line to a small dot on
 //    the true spot. 2. Each label tries right, left, above, below (the item's "left"/"pos" hint first) and takes the
 //    spot that covers no pin, no other label and stays inside the map; if none is clear, the label is dropped (the
-//    numbered key under the map names every place). "label": "" still hides a label; "dx"/"dy" still nudge a pin.
+//    numbered key under the map names each place whose label was dropped). "label": "" still hides a label; "dx"/"dy" still nudge a pin.
 const FS = 15, CH = 8.6;                                  // label font size and average character width (Figtree 600)
 function layout(pts, r, W, H) {
   const num = pts.filter(p => p.n !== '' && p.n !== undefined);

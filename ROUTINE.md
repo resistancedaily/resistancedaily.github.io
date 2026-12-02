@@ -49,7 +49,7 @@ Detention); never render red. Keep "sev" in the data: it still orders threads an
   named). publish.py builds data/DATE.items.json and data/DATE.maps.json itself (pins open from "Today on the map").
   LAYOUT IS AUTOMATIC (owner's request, 28 Nov 2026): tools/maps.js pushes overlapping pins apart (a thin line runs
   to a small dot on the true spot), puts each label where it covers nothing, drops a label only when no spot is clear,
-  and the home page shows a numbered key (number + place) under each map. Don't add nudges by default; check the map
+  and under each map the home page lists, as a numbered key, only the pins whose place name is not printed on the map (owner's request, 2 Dec 2026). Don't add nudges by default; check the map
   in the screenshots and use "map": {"dx", "dy", "left": true, "pos": "br", "label": ""} only to fix something the
   layout gets wrong. No national flags: several places we cover are disputed, and our maps show land only.
 - STILL WAITING (every Sunday): use data/cases.json. VERIFY every case: open each source and confirm it names the person
