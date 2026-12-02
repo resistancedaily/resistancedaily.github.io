@@ -351,7 +351,19 @@
    ],
    "lon": 105.85,
    "lat": 21.03,
-   "n": 9
+   "n": 9,
+   "photo": {
+    "src": "images/2026-12-02/hanoi-court.webp",
+    "alt": "A yellow colonial-era building with green shutters seen through open iron gates between two yellow pillars, with a black car parked in the courtyard.",
+    "caption": "The Supreme People's Court building in Hanoi, in 2012. File photo of the city; the trial was held at the Hanoi People's Court.",
+    "credit": "Hoangkid / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%B2a_%C3%A1n_Nh%C3%A2n_d%C3%A2n_T%E1%BB%91i_cao.JPG",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized"
+   }
   }
  ],
  "focus": [
