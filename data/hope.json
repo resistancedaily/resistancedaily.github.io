@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
+  {
+   "id": "calcutta-sir-doorstep-stay",
+   "date": "2026-12-01",
+   "kind": "Courts",
+   "rights": [
+    "Due process",
+    "Vote"
+   ],
+   "place": "Calcutta High Court, Kolkata",
+   "fig": "7 Dec",
+   "figcap": "stay until",
+   "headline": "Police barred from home checks on SIR appellants",
+   "text": "Calcutta High Court barred police from visiting homes of people appealing SIR deletions to verify documents. It is an interim order until Monday's hearing; the state says checks covered birth certificates.",
+   "slide_head": "Home checks halted",
+   "slide": "Court bars police visits to voters appealing deletions",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-halts-doorstep-police-verification-of-documents-of-sir-appellants-till-monday-560759"
+    ]
+   ],
+   "edition": "2026-12-02#3"
+  },
+  {
+   "id": "venezuela-protester-pardons",
+   "date": "2026-12-01",
+   "kind": "Releases",
+   "rights": [
+    "Assembly",
+    "Detention"
+   ],
+   "place": "Caracas, Venezuela",
+   "fig": "Pardons",
+   "figcap": "for jailed protesters",
+   "headline": "Venezuela to pardon jailed protesters",
+   "text": "Interim President Delcy Rodríguez said she will pardon people jailed for joining opposition-led protests. She gave no number or timeline; rights groups say past releases were incomplete.",
+   "slide_head": "Pardons for protesters",
+   "slide": "Venezuela to pardon jailed protesters; no date set",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters"
+    ]
+   ]
+  },
   {
    "id": "lebanon-ghouta-general-arrest",
    "date": "2026-11-30",

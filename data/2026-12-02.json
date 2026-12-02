@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-02",
+ "date_long": "Wed 2 Dec 2026",
+ "date_short": "Wed 2 Dec",
+ "window": "Tue 09:00 → Wed 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-02",
+ "items": [
+  {
+   "region": "india",
+   "place": "Chikkamagaluru district, Karnataka",
+   "short": "Karnataka",
+   "rights": [
+    "Labour",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "34",
+   "figcap": "Workers",
+   "headline": "Estate owners held over threats to workers",
+   "text": "Police arrested two coffee estate owners accused of assaulting about 34 Tamil Nadu workers and threatening them with a gun after they questioned low wages. The Police Complaints Authority sought a thorough probe.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/karnataka/police-complaints-authority-flags-migrant-workers-abuse-in-chikkamagaluru/article71764689.ece"
+    ],
+    [
+     "TV9 Kannada (Kannada)",
+     "https://tv9kannada.com/karnataka/chikkamagaluru/assaults-on-migrant-and-women-workers-finally-arrested-chikkamagaluru-coffee-estate-owners-1268403.html"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "TV9 Kannada",
+     "https://tv9kannada.com/karnataka/chikkamagaluru/assaults-on-migrant-and-women-workers-finally-arrested-chikkamagaluru-coffee-estate-owners-1268403.html"
+    ]
+   ],
+   "lon": 75.77,
+   "lat": 13.32,
+   "n": 1,
+   "photo": {
+    "src": "images/2026-12-02/chikmagalur-coffee.webp",
+    "alt": "Rolling green hills covered in shade-grown coffee plantations and trees, with a few clearings and buildings, under a hazy sky.",
+    "caption": "Shade coffee plantations in Chikkamagaluru district, Karnataka, in 2006. File photo of the district.",
+    "credit": "Anand Osuri / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shade_coffee_plantation_landscape_Chikmagalur.jpg",
+    "kind": "file",
+    "year": "2006",
+    "changes": "resized"
+   }
+  },
+  {
+   "region": "india",
+   "place": "Ramlila Maidan to R.S. Flyover, New Delhi",
+   "short": "Delhi",
+   "thread": "jantar-mantar",
+   "rights": [
+    "Assembly",
+    "Labour"
+   ],
+   "sev": "grey",
+   "fig": "~1 lakh",
+   "figcap": "Workers marched",
+   "headline": "Workers march despite police ban on processions",
+   "text": "About one lakh workers marched 2 km from Ramlila Maidan on 1 Dec though police had barred processions. Police removed barricades after talks; the sit-in moved back to the Maidan at their request.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece"
+    ]
+   ],
+   "lon": 77.2262,
+   "lat": 28.6378,
+   "n": 2,
+   "photo": {
+    "src": "images/2026-10-24/barakhamba-road.webp",
+    "alt": "A wide tree-lined road with cars and an auto-rickshaw crossing a zebra crossing.",
+    "caption": "Barakhamba Road in central New Delhi, in 2022. File photo of Central Delhi.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barakhamba_Road_in_New_Delhi_04.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "cropped"
+   }
+  },
+  {
+   "region": "india",
+   "place": "Calcutta High Court, Kolkata, West Bengal",
+   "short": "West Bengal",
+   "rights": [
+    "Due process",
+    "Vote"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "7 Dec",
+   "figcap": "Stay until",
+   "headline": "Court bars police home checks of deleted voters",
+   "text": "Calcutta High Court barred police from visiting the homes of people appealing their SIR deletions to verify documents, until Monday's hearing. The state said checks covered only birth certificates.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-halts-doorstep-police-verification-of-documents-of-sir-appellants-till-monday-560759"
+    ]
+   ],
+   "lon": 88.3426,
+   "lat": 22.5689,
+   "n": 3,
+   "photo": {
+    "src": "images/2026-11-24/calcutta-high-court.webp",
+    "alt": "A red and cream Gothic-style court building with a central tower, a statue and gardens in front, under a cloudy sky.",
+    "caption": "The Calcutta High Court in Kolkata, in 2018. File photo.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_Calcutta_High_Court_02.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   }
+  },
+  {
+   "region": "world",
+   "place": "Sudairat area, West Kordofan, Sudan",
+   "short": "Sudan",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "red",
+   "fig": "6",
+   "figcap": "Under-18s killed",
+   "headline": "Drone kills six teenagers heading to gold mines",
+   "text": "A drone strike in West Kordofan killed six people under 18 travelling to artisanal gold mines, the Kordofan Human Rights Observatory said on 30 Nov, blaming the army. No army response was reported.",
+   "src": [
+    [
+     "Rio Times",
+     "https://www.riotimesonline.com/sudan-monitor-says-drone-killed-six-children-west-kordofan"
+    ]
+   ],
+   "lon": 28.35,
+   "lat": 11.73,
+   "photo": {
+    "src": "images/2026-10-24/bara-north-kordofan.webp",
+    "alt": "A loaded lorry with people sitting on top drives along a road shaded by large trees.",
+    "caption": "A road in Bara, North Kordofan, in 2021. File photo of the Kordofan region.",
+    "credit": "Aziz rudwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86_%D9%88%D9%84%D8%A7%D9%8A%D8%A9_%D8%B4%D9%85%D8%A7%D9%84_%D9%83%D8%B1%D8%AF%D9%81%D8%A7%D9%86.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "cropped"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Off Nouadhibou, Mauritania",
+   "short": "Mauritania",
+   "rights": [
+    "Life & safety",
+    "Migration"
+   ],
+   "sev": "red",
+   "fig": "224+",
+   "figcap": "Dead",
+   "headline": "Migrant boat capsizes off Mauritania; 224 dead",
+   "text": "A boat carrying 395 migrants from Bargny, Senegal, towards Spain capsized near Nouadhibou; at least 224 died and 171 survived, a Bargny official told the BBC. No Mauritanian statement was reported.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+    ]
+   ],
+   "lon": -17.03,
+   "lat": 20.93,
+   "photo": {
+    "src": "images/2026-12-02/nouadhibou.webp",
+    "alt": "Dozens of wooden fishing boats, painted white and blue, moored tightly between posts in a harbour, with a few people working among them and warehouses behind.",
+    "caption": "The artisanal fishing port of Nouadhibou, Mauritania, in 2010. File photo of the city.",
+    "credit": "Bertramz / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nouadhibou,PortArtisanal1.jpg",
+    "kind": "file",
+    "year": "2010",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Taybeh and Aboud, occupied West Bank",
+   "short": "West Bank",
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Civilian harm",
+    "Expression"
+   ],
+   "sev": "orange",
+   "fig": "2",
+   "figcap": "Churches attacked",
+   "headline": "Arsonists attack two West Bank churches",
+   "text": "Attackers set fire to the Melkite church in Taybeh and a car at Aboud's Latin church, leaving Hebrew graffiti, witnesses said. The IDF condemned the acts and said forces were seeking the suspects.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmn907005893o"
+    ]
+   ],
+   "lon": 35.3,
+   "lat": 31.95,
+   "photo": {
+    "src": "images/2026-10-19/taybeh-street.webp",
+    "alt": "A stone house with a red tiled roof on a quiet street corner under a blue sky.",
+    "caption": "A street in Taybeh, in the occupied West Bank, in 2018. File photo of the village.",
+    "credit": "Bukvoed / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tayibe-WB-459.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Southern Lebanon",
+   "short": "Lebanon",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "23,000",
+   "figcap": "Homes destroyed",
+   "headline": "UN: Israeli displacement likely crimes against humanity",
+   "text": "A UN rights office report says Israel's forced displacement of southern Lebanese likely amounts to crimes against humanity, and Hezbollah attacks on Israeli towns to war crimes. No Israeli response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168906"
+    ]
+   ],
+   "lon": 35.2,
+   "lat": 33.27,
+   "n": 7,
+   "photo": {
+    "src": "images/2026-12-01/beirut.webp",
+    "alt": "A wide multi-lane road with traffic running between tall city buildings and palm trees.",
+    "caption": "Central Beirut, seen from the port area, in 2008. File photo of Lebanon's capital.",
+    "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "resized"
+   }
+  },
+  {
+   "region": "world",
+   "place": "Port-au-Prince, Haiti",
+   "short": "Haiti",
+   "rights": [
+    "Life & safety",
+    "Housing"
+   ],
+   "sev": "orange",
+   "fig": "1.5M",
+   "figcap": "Displaced",
+   "headline": "Haiti displacement reaches record 1.5 million",
+   "text": "About 1.5 million Haitians are internally displaced, the most IOM has recorded, and over 283,000 were forcibly returned from neighbouring countries this year, IOM said. No government comment was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168907"
+    ]
+   ],
+   "lon": -72.34,
+   "lat": 18.54,
+   "photo": {
+    "src": "images/2026-11-13/haiti.webp",
+    "alt": "A busy street with crowds walking past stalls of clothes and goods, shop signs and low buildings.",
+    "caption": "A street in Port-au-Prince in 2012. File photo.",
+    "credit": "Alex Proimos / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_Au_Prince,_Haiti_(7664274188).jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized, a face blurred"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Hanoi, Vietnam",
+   "short": "Vietnam",
+   "rights": [
+    "Expression"
+   ],
+   "sev": "orange",
+   "fig": "6 yrs",
+   "figcap": "Author's sentence",
+   "headline": "Five jailed over Ho Chi Minh book",
+   "text": "A Hanoi court jailed five people for 3.5 to 6 years for anti-state propaganda over a book on Ho Chi Minh. The court said it spread false information; HRW urged the convictions be quashed.",
+   "src": [
+    [
+     "HRW",
+     "https://www.hrw.org/news/2026/12/01/vietnam-5-sentenced-for-ho-chi-minh-book-0"
+    ],
+    [
+     "VnExpress (Vietnamese)",
+     "https://vnexpress.net/bi-cao-nguyen-thanh-nam-bi-tuyen-an-so-tham-6-nam-tu-5150552.html"
+    ]
+   ],
+   "local": [
+    [
+     "vi",
+     "VnExpress",
+     "https://vnexpress.net/bi-cao-nguyen-thanh-nam-bi-tuyen-an-so-tham-6-nam-tu-5150552.html"
+    ]
+   ],
+   "lon": 105.85,
+   "lat": 21.03,
+   "n": 9
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "A drone killed six under-18s heading to gold mines in West Kordofan, a monitor said on 30 Nov; IOM counts 257,020 displaced in Blue Nile.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}
