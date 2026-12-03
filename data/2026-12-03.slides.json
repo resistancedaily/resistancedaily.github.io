@@ -1,0 +1,22 @@
+{
+ "cover": [
+  ["Beni, DR Congo", "Armed group killed at least 61 civilians"],
+  ["Gaza", "Winter storm floods 20,000 tents"],
+  ["Blue Nile, Sudan", "Drones hit Ed Damazin; residents told to leave"],
+  ["New Delhi", "About 40 detained at delimitation march"]
+ ],
+ "stories": [
+  {"n": 7, "label": "World · Life & safety", "fig": "61+", "figlab": "civilians killed", "place": "Beni, North Kivu, DR Congo",
+   "head": "ADF fighters killed civilians near Beni",
+   "bullets": ["Attacks from 30 May to 15 July, HRW says.", "HRW calls the killings war crimes.", "Army says it contained one attack."], "src": "HRW · Radio Okapi"},
+  {"n": 5, "label": "Palestine", "fig": "20,000", "figlab": "tents flooded", "place": "Gaza Strip",
+   "head": "Winter storm floods Gaza's tent camps",
+   "bullets": ["Nasser Hospital suspended emergency services.", "UN partners' supplies cover ~1,500 families.", "No Israeli comment was reported."], "src": "Al Jazeera · UN News"},
+  {"n": 6, "label": "Sudan's war", "fig": "137,000", "figlab": "displaced in six weeks", "place": "Ed Damazin, Blue Nile, Sudan",
+   "head": "Drones hit Ed Damazin; residents told to leave",
+   "bullets": ["RSF-aligned Tasees alliance urged people to leave.", "IOM counts the six-week displacement.", "Army says it intercepted the drones."], "src": "Dabanga"},
+  {"n": 1, "label": "Protest in Delhi", "fig": "~40", "figlab": "marchers detained", "place": "Ramlila Maidan, New Delhi",
+   "head": "March against delimitation stopped",
+   "bullets": ["AISA's Neha Bora among those held.", "All were later released.", "Police: no permission was sought."], "src": "The Hindu · Free Press Journal"}
+ ]
+}
