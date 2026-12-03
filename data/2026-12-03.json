@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-03",
+ "date_long": "Thu 3 Dec 2026",
+ "date_short": "Thu 3 Dec",
+ "window": "Wed 09:00 → Thu 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-03",
+ "items": [
+  {
+   "region": "india",
+   "place": "Ramlila Maidan, New Delhi",
+   "short": "Delhi",
+   "rights": [
+    "Assembly",
+    "Detention"
+   ],
+   "sev": "grey",
+   "fig": "~40",
+   "figcap": "Detained",
+   "headline": "About 40 detained at Delhi march on delimitation",
+   "text": "Police detained about 40 marchers, including AISA's Neha Bora, as a Ramlila Maidan–Parliament march against delimitation and SIR was stopped on 2 Dec. Police said no permission was sought; all were later released.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/delimitation-bill-protests-in-delhi-residences-of-dmk-mps-defaced-aisas-neha-among-several-detained/article71770064.ece"
+    ],
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/india/aisa-chief-neha-bora-detained-after-delhi-police-deny-permission-for-delimitation-protest-march"
+    ]
+   ],
+   "thread": "jantar-mantar",
+   "lon": 77.2295,
+   "lat": 28.6406,
+   "photo": {
+    "src": "images/2026-10-20/jantar-mantar.webp",
+    "alt": "A tall red and beige stone instrument with arched openings, on a lawn.",
+    "caption": "The Jantar Mantar observatory in New Delhi, in 2017. File photo of the city.",
+    "credit": "Bibek Raj Pandeya / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jantarmantar_Monument_Delhi.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "cropped"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Suvarna Vidhana Soudha, Belagavi, Karnataka",
+   "short": "Karnataka",
+   "rights": [
+    "Religion & expression"
+   ],
+   "sev": "grey",
+   "fig": "10 yrs",
+   "figcap": "Max jail",
+   "headline": "Karnataka moves to repeal anti-conversion law",
+   "text": "Karnataka's cabinet, meeting in Belagavi on 2 Dec, moved to repeal the 2022 anti-conversion law, which allows up to 10 years in jail; a repeal bill is planned this session, government sources said.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-clears-repeal-of-anti-conversion-act/article71770625.ece"
+    ],
+    [
+     "Prajavani (Kannada)",
+     "https://www.prajavani.net/news/karnataka-news/karnataka-cabinet-repeal-anti-conversion-law-4435898"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "Prajavani",
+     "https://www.prajavani.net/news/karnataka-news/karnataka-cabinet-repeal-anti-conversion-law-4435898"
+    ]
+   ],
+   "lon": 74.5917,
+   "lat": 15.8697,
+   "photo": {
+    "src": "images/2026-12-03/suvarna-soudha.webp",
+    "alt": "A large cream-coloured legislature building with domes and towers stands on a grassy rise under an evening sky, with a fence in front and the moon at upper left.",
+    "caption": "The Suvarna Vidhana Soudha in Belagavi, where the Karnataka legislature holds its winter session, in 2015. File photo.",
+    "credit": "Mohsinkhadri / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suvarna_Soudha.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court of India, New Delhi",
+   "short": "Supreme Court",
+   "rights": [
+    "Due process"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "₹10 lakh",
+   "figcap": "Deposit struck",
+   "headline": "Court: bail can't depend on depositing money",
+   "text": "The Supreme Court struck down a ₹10 lakh deposit condition on a man's anticipatory bail in a Ludhiana cheating case, ruling that bail must be decided on merits, not used to recover money.",
+   "src": [
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/bail-cant-be-made-conditional-on-accused-depositing-money-supreme-court-4239723"
+    ]
+   ],
+   "lon": 77.2398,
+   "lat": 28.6224,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, in 2019. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Allahabad High Court, Prayagraj, Uttar Pradesh",
+   "short": "Uttar Pradesh",
+   "rights": [
+    "Due process"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "18 months",
+   "figcap": "CCTV kept",
+   "headline": "Court quashes case against lawyer, orders CCTV kept",
+   "text": "Allahabad High Court quashed preventive proceedings against a lawyer after CCTV placed him at a Ghaziabad police station, and ordered UP police stations to keep footage 18 months. Police said older footage was not preserved.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-ghaziabad-administration-advocates-preventive-proceedings-560985"
+    ]
+   ],
+   "lon": 81.8247,
+   "lat": 25.4512,
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court in Prayagraj, in 2009. File photo.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Gaza Strip",
+   "short": "Gaza",
+   "rights": [
+    "Life & safety",
+    "Shelter"
+   ],
+   "sev": "grey",
+   "fig": "20,000",
+   "figcap": "Tents flooded",
+   "headline": "Winter storm floods 20,000 tents in Gaza",
+   "text": "A winter storm flooded at least 20,000 tents in Gaza, local authorities said, and Nasser Hospital suspended emergency services. UN partners' supplies cover about 1,500 families. No Israeli comment was reported.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168920"
+    ]
+   ],
+   "thread": "palestine",
+   "focus": "palestine",
+   "lon": 34.35,
+   "lat": 31.42,
+   "photo": {
+    "src": "images/2026-10-19/gaza-deir-el-balah-tents.webp",
+    "alt": "People in dark clothing stand among plastic-sheet tents in heavy rain on muddy ground.",
+    "caption": "Flooded tents of displaced Palestinians after heavy rain in Deir el-Balah, Gaza, in 2025. File photo.",
+    "credit": "Ashraf Amra / UNRWA, via Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2025"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Ed Damazin, Blue Nile, Sudan",
+   "short": "Sudan",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "137,000",
+   "figcap": "Displaced",
+   "headline": "Drones hit Ed Damazin; residents told to leave",
+   "text": "The RSF-aligned Tasees alliance struck Ed Damazin with drones on 2 Dec and told residents to leave; the army said it intercepted the drones. IOM says 137,000 fled Blue Nile fighting in six weeks.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+    ],
+    [
+     "Dabanga (Arabic)",
+     "https://www.dabangasudan.org/ar/all-news/article/%d9%87%d8%ac%d9%88%d9%85-%d8%ac%d8%af%d9%8a%d8%af-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%b2%d9%8a%d9%86-%d9%88%d8%a7%d9%84"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Dabanga",
+     "https://www.dabangasudan.org/ar/all-news/article/%d9%87%d8%ac%d9%88%d9%85-%d8%ac%d8%af%d9%8a%d8%af-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%b2%d9%8a%d9%86-%d9%88%d8%a7%d9%84"
+    ]
+   ],
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "lon": 34.36,
+   "lat": 11.79,
+   "photo": {
+    "src": "images/2026-11-27/roseires-dam.webp",
+    "alt": "A long concrete dam with many spillway gates and construction cranes, beside a brown river and green trees.",
+    "caption": "The Roseires Dam on the Blue Nile at El Roseires, near Ed Damazin, in 2012. File photo of the area.",
+    "credit": "SimonChilly / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roseires_Dam.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Beni territory, North Kivu, DR Congo",
+   "short": "DR Congo",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "red",
+   "fig": "61+",
+   "figcap": "Civilians killed",
+   "headline": "HRW: ADF killed at least 61 near Beni",
+   "text": "ADF fighters killed at least 61 civilians around Beni from 30 May to 15 July, HRW said, calling it war crimes. The army said it contained one attack; HRW said warnings went unheeded.",
+   "src": [
+    [
+     "HRW",
+     "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings"
+    ],
+    [
+     "Radio Okapi (French)",
+     "https://www.radiookapi.net/2026/12/02/actualite/securite/human-rights-watch-denonce-les-massacres-de-civils-et-denfants"
+    ]
+   ],
+   "local": [
+    [
+     "fr",
+     "Radio Okapi",
+     "https://www.radiookapi.net/2026/12/02/actualite/securite/human-rights-watch-denonce-les-massacres-de-civils-et-denfants"
+    ]
+   ],
+   "lon": 29.47,
+   "lat": 0.49,
+   "photo": {
+    "src": "images/2026-11-07/beni-road.webp",
+    "alt": "A wide red-earth main road lined with low shops, power poles and motorbikes; a woman in a patterned dress walks in the foreground.",
+    "caption": "The main road through Beni, North Kivu, in 2007. File photo of the province.",
+    "credit": "Razdagger / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Route_principale_de_Beni.jpg",
+    "kind": "file",
+    "year": "2007",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Kuala Lumpur, Malaysia",
+   "short": "Malaysia",
+   "rights": [
+    "Migration",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "6,803",
+   "figcap": "To be returned",
+   "headline": "Malaysia to send 6,803 back to Myanmar",
+   "text": "Malaysia plans to return 6,803 Myanmar nationals in December, 1,500 by navy ship on 6–7 Dec; HRW says consent given in detention isn't voluntary. The prime minister said Malaysia respects the ICJ genocide ruling.",
+   "src": [
+    [
+     "HRW",
+     "https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar"
+    ]
+   ],
+   "lon": 101.69,
+   "lat": 3.14,
+   "photo": {
+    "src": "images/2026-12-03/kuala-lumpur.webp",
+    "alt": "High-rise office towers and hotels of central Kuala Lumpur rise above low-rise buildings, trees and a cleared plot under a pale sky.",
+    "caption": "Central Kuala Lumpur, Malaysia's capital, in 2010. File photo of the city.",
+    "credit": "CEphoto, Uwe Aranas / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_City-view-from-Imperial-Sheraton-Hotel-01.jpg",
+    "kind": "file",
+    "year": "2010",
+    "changes": "resized"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Beirut, Lebanon, and Paris, France",
+   "short": "France",
+   "rights": [
+    "Accountability"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "1,400+",
+   "figcap": "Killed in 2013, US est.",
+   "headline": "Ex-Assad aide extradited to France over sarin attack",
+   "text": "Lebanon extradited Bassam al-Hassan, a former Assad security adviser, to France on 2 Dec; French judges seek him for alleged complicity in the 2013 Ghouta sarin attack. No statement from him was reported.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks"
+    ]
+   ],
+   "lon": 2.3165,
+   "lat": 48.8944,
+   "photo": {
+    "src": "images/2026-12-03/tribunal-paris.webp",
+    "alt": "A tall stepped glass tower of the Paris courthouse seen from below against a blue sky, with trees at the right edge.",
+    "caption": "The Paris courthouse (Tribunal de Paris) in 2026. File photo; French investigating judges issued the warrant.",
+    "credit": "Coppertarzan / Wikimedia Commons",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tribunal_de_Paris_seen_from_entrance.jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   },
+   "n": 9
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "An RSF-aligned alliance hit Ed Damazin with drones on 2 Dec and told residents to leave; IOM says 137,000 fled Blue Nile fighting in six weeks.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}

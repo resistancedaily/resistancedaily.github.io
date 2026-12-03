@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "figures": [
   {
    "fig": "170",
@@ -244,7 +244,8 @@
     },
     {
      "step": "Arrest",
-     "status": "open"
+     "status": "unknown",
+     "note": "accused found dead before any arrest"
     },
     {
      "step": "Chargesheet",
@@ -259,9 +260,14 @@
     [
      "Indian Express",
      "https://indianexpress.com/article/india/bihar-asi-opens-fire-after-villagers-corner-him-at-womans-house-one-killed-three-injured-10948815/"
+    ],
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/india/body-of-murder-accused-cop-recovered-from-field-in-bihars-madhubani"
     ]
    ],
-   "checked": "2026-11-04"
+   "checked": "2026-12-03",
+   "closed": "The accused officer was found dead in a field in Babubarhi before any arrest, police said on 12 Nov; no cause of death was stated, so no trial will follow."
   },
   {
    "id": "beawar-rti-march",

@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "Arsonists attacked two West Bank churches, in Taybeh and Aboud, on 1 Dec; Israel's military will seek the death penalty under its new law for the first time.",
- "updated": "2026-12-02",
+ "dek": "A winter storm flooded at least 20,000 tents in Gaza on 2 Dec, local authorities said, a day after arsonists attacked two West Bank churches.",
+ "updated": "2026-12-03",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -662,6 +662,20 @@
      "https://www.bbc.co.uk/news/articles/cmn907005893o"
     ]
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "text": "A winter storm flooded at least 20,000 tents in Gaza, local authorities said, and Gaza's health ministry said rainwater forced Nasser Hospital in Khan Younis to suspend its emergency and radiology departments. UN partners' assessment teams said current supplies could support only about 1,500 families, and aid groups called for winter supplies to be let in and more crossings opened. No Israeli comment was reported.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168920"
+    ]
+   ]
   }
  ],
  "official": {
@@ -775,11 +789,12 @@
   "2026-11-26",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "whats_new": {
-  "date": "2026-12-02",
-  "text": "Arsonists set fire to Taybeh's Melkite church and a car at Aboud's Latin church, leaving Hebrew graffiti, witnesses said. The IDF condemned the attacks and said it was seeking the suspects."
+  "date": "2026-12-03",
+  "text": "A winter storm flooded at least 20,000 tents in Gaza on 2 Dec, local authorities said; Nasser Hospital suspended emergency services. UN partners' supplies cover about 1,500 families."
  },
  "instagram": {
   "hashtags": [

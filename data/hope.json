@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1549,6 +1549,72 @@
     "accountability/"
    ],
    "edition": "2026-11-30#8"
+  },
+  {
+   "id": "sc-bail-no-deposit",
+   "date": "2026-12-02",
+   "kind": "Courts",
+   "rights": [
+    "Due process"
+   ],
+   "place": "Supreme Court of India, New Delhi",
+   "fig": "₹10 lakh",
+   "figcap": "Deposit struck",
+   "headline": "Bail can't depend on paying money, court rules",
+   "text": "The Supreme Court removed a ₹10 lakh deposit condition from a man's anticipatory bail, ruling that courts must decide bail on merits, not use it to recover money. His cheating case continues.",
+   "slide_head": "Bail isn't for sale",
+   "slide": "Top court strikes ₹10 lakh deposit condition on bail",
+   "src": [
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/bail-cant-be-made-conditional-on-accused-depositing-money-supreme-court-4239723"
+    ]
+   ],
+   "edition": "2026-12-03#3"
+  },
+  {
+   "id": "allahabad-cctv-18-months",
+   "date": "2026-12-02",
+   "kind": "Courts",
+   "rights": [
+    "Due process"
+   ],
+   "place": "Allahabad High Court, Prayagraj, Uttar Pradesh",
+   "fig": "18 months",
+   "figcap": "CCTV kept",
+   "headline": "Court orders UP police stations to keep CCTV",
+   "text": "Allahabad High Court quashed preventive proceedings against a lawyer after CCTV placed him elsewhere, and ordered UP police stations to keep footage 18 months. Whether stations comply is still to be seen.",
+   "slide_head": "CCTV must be kept",
+   "slide": "UP police stations told to keep footage 18 months",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-ghaziabad-administration-advocates-preventive-proceedings-560985"
+    ]
+   ],
+   "edition": "2026-12-03#4"
+  },
+  {
+   "id": "al-hassan-extradited",
+   "date": "2026-12-02",
+   "kind": "Accountability",
+   "rights": [
+    "Accountability"
+   ],
+   "place": "Beirut, Lebanon, and Paris, France",
+   "fig": "1,400+",
+   "figcap": "Killed in 2013, US est.",
+   "headline": "Ex-Assad aide sent to France over sarin attack",
+   "text": "Lebanon extradited Bassam al-Hassan to France, where judges seek him for alleged complicity in the 2013 Ghouta sarin attack. He has not been tried; the charges are allegations.",
+   "slide_head": "Extradited over sarin",
+   "slide": "Ex-Assad aide sent to France over 2013 Ghouta attack",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks"
+    ]
+   ],
+   "edition": "2026-12-03#9"
   }
  ]
 }

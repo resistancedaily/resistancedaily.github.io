@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A drone killed six under-18s heading to gold mines in West Kordofan, a monitor said on 30 Nov; IOM counts 257,020 displaced in Blue Nile.",
- "updated": "2026-12-02",
+ "dek": "An RSF-aligned alliance hit Ed Damazin with drones on 2 Dec and told residents to leave; IOM says 137,000 fled Blue Nile fighting in six weeks.",
+ "updated": "2026-12-03",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -679,6 +679,16 @@
      "https://www.riotimesonline.com/sudan-monitor-says-drone-killed-six-children-west-kordofan"
     ]
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Forces of the RSF-aligned Tasees alliance launched a drone attack on Ed Damazin, the Blue Nile state capital, on 2 December, and a Tasees leader, Mek Abu Shotal, told residents to leave the city, calling it a theatre of military operations. Residents heard explosions; military sources said the army intercepted the drones. The IOM says fighting displaced more than 137,000 people in Blue Nile over six weeks.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+    ]
+   ]
   }
  ],
  "official": {
@@ -776,7 +786,8 @@
   "2026-11-27",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "instagram": {
   "caption": "",
@@ -793,8 +804,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-02",
-  "text": "A drone killed six under-18s heading to gold mines in West Kordofan, the Kordofan Human Rights Observatory said on 30 Nov, blaming the army. No army response was reported."
+  "date": "2026-12-03",
+  "text": "Tasees, allied to the RSF, struck Ed Damazin with drones on 2 Dec and told residents to leave; the army said it intercepted them. IOM: 137,000 displaced in Blue Nile in six weeks."
  },
  "summary": [
   {
