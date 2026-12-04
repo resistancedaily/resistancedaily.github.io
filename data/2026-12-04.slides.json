@@ -1,0 +1,22 @@
+{
+ "cover": [
+  ["Kyiv, Kharkiv, Zaporizhia", "UN: 33 civilians killed in three days"],
+  ["Khan Younis, Gaza", "Boy, 5, reportedly drowns as storms hit"],
+  ["Sudan", "UN chief: 19M+ face acute hunger"],
+  ["Supreme Court, Delhi", "Man jailed despite bail ordered freed"]
+ ],
+ "stories": [
+  {"n": 7, "label": "World · Life & safety", "fig": "33", "figlab": "civilians killed in 3 days", "place": "Kyiv, Kharkiv, Zaporizhia, Ukraine",
+   "head": "Days of strikes on three cities",
+   "bullets": ["217 injured, the UN monitoring mission says.", "2,957 civilians killed in Jan–Oct 2026.", "No Russian comment was reported."], "src": "Interfax-Ukraine"},
+  {"n": 5, "label": "Palestine", "fig": "2,800+", "figlab": "shelters flooded or damaged", "place": "Khan Younis, Gaza Strip",
+   "head": "Boy, 5, reportedly drowns in floodwater",
+   "bullets": ["UN chief urges Israel to open more crossings.", "About two-thirds of Gaza lives in tents.", "No Israeli comment was reported."], "src": "UN News"},
+  {"n": 8, "label": "Sudan's war", "fig": "19M+", "figlab": "face acute food insecurity", "place": "Sudan",
+   "head": "UN chief warns hunger could become famine",
+   "bullets": ["$2.8bn shortfall for Sudan, South Sudan, Somalia.", "'Every delay is deadly,' Guterres said.", "He urged all parties to let aid through."], "src": "Dabanga"},
+  {"n": 3, "label": "India · Due process", "fig": "28 Sep", "figlab": "bailed, but still jailed", "place": "Supreme Court, New Delhi",
+   "head": "Court frees man kept jailed despite bail",
+   "bullets": ["No lawyer came forward to file his bonds.", "Court suspended his 5-year sentence.", "UP was asked why he should not be compensated."], "src": "Deccan Herald"}
+ ]
+}
