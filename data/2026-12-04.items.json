@@ -1,0 +1,69 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.209,
+   "lat": 28.623,
+   "sev": "grey",
+   "label": "Delhi"
+  },
+  {
+   "n": 2,
+   "lon": 81.8463,
+   "lat": 25.4358,
+   "sev": "grey",
+   "label": "Prayagraj"
+  },
+  {
+   "n": 3,
+   "lon": 77.2397,
+   "lat": 28.6221,
+   "sev": "grey",
+   "label": "Supreme Court"
+  },
+  {
+   "n": 4,
+   "lon": 77.2397,
+   "lat": 28.6221,
+   "sev": "grey",
+   "label": "Supreme Court"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 34.3,
+   "lat": 31.36,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 6,
+   "lon": 35.24,
+   "lat": 32.17,
+   "sev": "orange",
+   "label": "West Bank"
+  },
+  {
+   "n": 7,
+   "lon": 30.5234,
+   "lat": 50.4501,
+   "sev": "orange",
+   "label": "Ukraine"
+  },
+  {
+   "n": 8,
+   "lon": 32.5599,
+   "lat": 15.5007,
+   "sev": "grey",
+   "label": "Sudan"
+  },
+  {
+   "n": 9,
+   "lon": 35.5018,
+   "lat": 33.8938,
+   "sev": "grey",
+   "label": "Beirut"
+  }
+ ]
+}

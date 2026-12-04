@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A winter storm flooded at least 20,000 tents in Gaza on 2 Dec, local authorities said, a day after arsonists attacked two West Bank churches.",
- "updated": "2026-12-03",
+ "dek": "A boy, 5, reportedly drowned as storms flooded 2,800+ Gaza shelters, the UN said on 3 Dec; it also flagged a possible execution in the West Bank.",
+ "updated": "2026-12-04",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -676,6 +676,16 @@
      "https://news.un.org/en/story/2026/12/1168920"
     ]
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "text": "A five-year-old boy reportedly drowned in floodwater just north of Khan Younis, and storms damaged or flooded more than 2,800 shelters, the UN said on 3 December. The Secretary-General urged Israeli authorities to remove obstacles to aid and open more crossings. UN Human Rights raised a possible extrajudicial execution in Madama, in the West Bank, where the family of Hikmat Qot, 62, says soldiers shot him at point-blank range; the Israeli army says he tried to seize a weapon. OHCHR counts 1,088 Palestinians killed by Israeli forces in the West Bank since October 2023.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168928"
+    ]
+   ]
   }
  ],
  "official": {
@@ -790,11 +800,12 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "whats_new": {
-  "date": "2026-12-03",
-  "text": "A winter storm flooded at least 20,000 tents in Gaza on 2 Dec, local authorities said; Nasser Hospital suspended emergency services. UN partners' supplies cover about 1,500 families."
+  "date": "2026-12-04",
+  "text": "A boy, 5, reportedly drowned near Khan Younis as storms hit 2,800+ shelters (UN). UN Human Rights flagged a possible execution in Madama, West Bank; Israel's army says the man tried to seize a weapon."
  },
  "instagram": {
   "hashtags": [

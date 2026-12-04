@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1615,6 +1615,50 @@
     ]
    ],
    "edition": "2026-12-03#9"
+  },
+  {
+   "id": "saddam-bail-release",
+   "date": "2026-12-03",
+   "kind": "Courts",
+   "rights": [
+    "Due process"
+   ],
+   "place": "Supreme Court of India, New Delhi",
+   "fig": "28 Sep",
+   "figcap": "Bailed, still jailed",
+   "headline": "Court frees man kept jailed despite bail",
+   "text": "The Supreme Court suspended Saddam's sentence and ordered his release; he stayed jailed after bail on 28 Sep as no lawyer filed his bonds. His appeal is still open.",
+   "slide_head": "Jailed despite bail: freed",
+   "slide": "Supreme Court orders release, calls case 'quite disturbing'",
+   "src": [
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/quite-disturbing-sc-flags-failure-to-implement-bail-order-suspends-sentence-of-up-man-convicted-in-suicide-case-4241135"
+    ]
+   ],
+   "edition": "2026-12-04#3"
+  },
+  {
+   "id": "no-retrospective-crime",
+   "date": "2026-12-03",
+   "kind": "Courts",
+   "rights": [
+    "Due process"
+   ],
+   "place": "Supreme Court of India, New Delhi",
+   "fig": "Art. 20(1)",
+   "figcap": "No retrospective crime",
+   "headline": "No prosecution for acts legal at the time",
+   "text": "The Supreme Court granted anticipatory bail, holding no one can be prosecuted for an act that was not an offence when done. The case continues; he must cooperate with the probe.",
+   "slide_head": "No retroactive crimes",
+   "slide": "Court: an act legal when done can't be prosecuted later",
+   "src": [
+    [
+     "Deccan Herald",
+     "https://deccanherald.com/india/act-not-an-offence-at-the-time-cant-prosecute-later-says-supreme-court-4241158"
+    ]
+   ],
+   "edition": "2026-12-04#4"
   }
  ]
 }
