@@ -1,0 +1,22 @@
+{
+ "cover": [
+  ["Papua, Indonesia", "Unrest toll reaches 62, police say"],
+  ["Off Mahdia, Tunisia", "Migrant boat sinks; 4 children among dead"],
+  ["Gaza", "WHO: meningitis cases four times last year"],
+  ["Kangpokpi, Manipur", "NIA charges 10 over Naga civilians' killing"]
+ ],
+ "stories": [
+  {"n": 6, "label": "World · Life & safety", "fig": "62", "figlab": "people killed", "place": "Wamena, Papua, Indonesia",
+   "head": "Unrest after anniversary rally",
+   "bullets": ["39 of the dead were in Wamena.", "More than 11,000 people displaced.", "Police blame rumours, sent 1,900 extra officers."], "src": "AP"},
+  {"n": 10, "label": "World · Life & safety", "fig": "23+", "figlab": "migrants dead", "place": "Off Mahdia, Tunisia",
+   "head": "Migrant boat sinks off Tunisia",
+   "bullets": ["Four children among the dead.", "At least 14 people rescued.", "Prosecutor's spokesman: the search continues."], "src": "Al Jazeera"},
+  {"n": 8, "label": "Palestine", "fig": "570+", "figlab": "suspected meningitis cases", "place": "Khan Younis and Gaza City",
+   "head": "Meningitis cases quadruple, WHO says",
+   "bullets": ["Three deaths; 70% of cases are babies.", "WHO: lab-equipment limits hamper diagnosis.", "No Israeli response was reported."], "src": "UN News"},
+  {"n": 1, "label": "Manipur", "fig": "10", "figlab": "accused charged by the NIA", "place": "Kangpokpi, Manipur",
+   "head": "Charges over killing of six Naga civilians",
+   "bullets": ["18 civilians were abducted in May.", "Charged under the UAPA, BNS and Arms Act.", "NIA: probe established each accused's role."], "src": "Deccan Herald (PTI)"}
+ ]
+}
