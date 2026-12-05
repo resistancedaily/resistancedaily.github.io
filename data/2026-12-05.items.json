@@ -1,0 +1,90 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 93.86,
+   "lat": 24.98,
+   "sev": "grey",
+   "label": "Manipur"
+  },
+  {
+   "n": 2,
+   "lon": 77.2397,
+   "lat": 28.6225,
+   "sev": "grey",
+   "label": "Delhi"
+  },
+  {
+   "n": 3,
+   "lon": 91.79,
+   "lat": 26.14,
+   "sev": "grey",
+   "label": "Assam"
+  },
+  {
+   "n": 4,
+   "lon": 74.857,
+   "lat": 32.727,
+   "sev": "grey",
+   "label": "Jammu"
+  },
+  {
+   "n": 5,
+   "lon": 76.864,
+   "lat": 10.278,
+   "sev": "grey",
+   "label": "Kerala"
+  }
+ ],
+ "world": [
+  {
+   "n": 6,
+   "lon": 138.95,
+   "lat": -4.1,
+   "sev": "orange",
+   "label": "Papua"
+  },
+  {
+   "n": 7,
+   "lon": 28.8,
+   "lat": -3.7,
+   "sev": "orange",
+   "label": "South Kivu"
+  },
+  {
+   "n": 8,
+   "lon": 34.4,
+   "lat": 31.45,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 9,
+   "lon": 34.39,
+   "lat": 30.87,
+   "sev": "orange",
+   "label": "Negev"
+  },
+  {
+   "n": 10,
+   "lon": 11.06,
+   "lat": 35.5,
+   "sev": "orange",
+   "label": "Tunisia"
+  },
+  {
+   "n": 11,
+   "lon": 35.5,
+   "lat": 33.896,
+   "sev": "orange",
+   "label": "Beirut"
+  },
+  {
+   "n": 12,
+   "lon": 31.58,
+   "lat": 4.85,
+   "sev": "grey",
+   "label": "Juba"
+  }
+ ]
+}

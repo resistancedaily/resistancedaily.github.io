@@ -1,0 +1,529 @@
+{
+ "date": "2026-12-05",
+ "date_long": "Sat 5 Dec 2026",
+ "date_short": "Sat 5 Dec",
+ "window": "Fri 09:00 → Sat 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-05",
+ "items": [
+  {
+   "region": "india",
+   "place": "Leilon Vaiphei, Kangpokpi district, Manipur",
+   "short": "Manipur",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "10",
+   "figcap": "Accused charged",
+   "headline": "NIA charges 10 over Naga civilians' killing",
+   "text": "The NIA charged 10 accused (four arrested) under the UAPA, BNS and Arms Act over the May abduction of 18 Naga civilians in Kangpokpi; six were killed. It says its probe established their roles.",
+   "src": [
+    [
+     "Deccan Herald (PTI)",
+     "https://www.deccanherald.com/india/manipur/nia-chargesheets-10-accused-involved-in-abduction-of-18-naga-civilians-in-manipur-4242343"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Amar Ujala",
+     "https://amarujala.com/india-news/nia-files-chargesheet-in-manipur-case-involving-abduction-of-18-naga-civilians-six-killings-2026-12-04"
+    ]
+   ],
+   "thread": "manipur",
+   "upheld": true,
+   "lon": 93.86,
+   "lat": 24.98,
+   "photo": {
+    "src": "images/2026-11-11/kangpokpi.webp",
+    "alt": "Green paddy fields below forested hills under a cloudy sky.",
+    "caption": "Paddy fields and hills around Kalapahar, Kangpokpi district, in 2021. File photo of the district.",
+    "credit": "Sunil Chhetry / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_surrounding_hills_of_Kalapahar.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "cropped (watermark removed)"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court of India, New Delhi",
+   "short": "Delhi",
+   "rights": [
+    "Detention",
+    "Due process"
+   ],
+   "sev": "grey",
+   "fig": "~8 months",
+   "figcap": "In jail",
+   "headline": "Jailed student activist allowed to sit law exams",
+   "text": "The Supreme Court told UP police to escort Akriti Chaudhary, jailed for almost eight months over the Noida workers' protest, to her law exams from 7 Dec; she was not released. UP's counsel agreed.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/noida-workers-protest-case-supreme-court-allows-akriti-chaudhary-to-give-law-exams-under-police-escort-561183"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097539/noida-workers-protest-sc-allows-jailed-activist-akriti-chaudhary-to-take-exams-under-police-escort"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Janchowk",
+     "https://www.janchowk.com/noida-workers-protest-akriti-chaudhary-granted-permission-to-take-exam/"
+    ]
+   ],
+   "upheld": true,
+   "lon": 77.2397,
+   "lat": 28.6225,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, in 2019. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Guwahati, Assam (Bangladesh border)",
+   "short": "Assam",
+   "rights": [
+    "Life & safety",
+    "Shelter"
+   ],
+   "sev": "grey",
+   "fig": "260+ km",
+   "figcap": "Border",
+   "headline": "Assam panel proposes shoot-at-sight orders at border",
+   "text": "An Assam Accord sub-committee recommended 'shoot-at-sight' orders against people crossing the Bangladesh border, and regular eviction drives. Minister Atul Bora said it is a proposal, not a directive, for the Union Home Ministry.",
+   "src": [
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/assam-accord-panel-recommends-shoot-at-sight-order-to-prevent-infiltration/3117506/"
+    ],
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/india/assam-panel-proposes-shoot-at-sight-policy-along-bangladesh-border-to-curb-illegal-entry"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Amar Ujala",
+     "https://www.amarujala.com/india-news/assam-accord-recommendation-shoot-on-sight-at-the-border-what-other-security-measures-have-been-suggested-2026-12-04"
+    ]
+   ],
+   "lon": 91.79,
+   "lat": 26.14,
+   "photo": {
+    "src": "images/2026-11-08/karimganj.webp",
+    "alt": "A wet main road with a cycle rickshaw, auto-rickshaw, roadside stalls and billboards under a grey sky.",
+    "caption": "Karimganj–Silchar Road near Karimganj bus station, in the district now called Sribhumi, in 2019.",
+    "credit": "Rohit Goswami / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karimganj_Silchar_Road,_near_Karimganj_Bus_Station.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Jammu, Jammu and Kashmir",
+   "short": "Jammu",
+   "rights": [
+    "Press freedom",
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "5",
+   "figcap": "Videos blocked",
+   "headline": "Kashmir Times says channels blocked in India",
+   "text": "Editor Anuradha Bhasin said YouTube blocked five Kashmir Times videos in India citing a government order, and its WhatsApp channel was suspended. No government statement was reported.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-times-youtube-whatsapp-channels-blocked-in-india-says-editor/article71778428.ece"
+    ],
+    [
+     "Kashmir Times (own statement)",
+     "https://kashmirtimes.com/article/kashmir-times-blocked-but-not-silenced"
+    ]
+   ],
+   "thread": "kashmir",
+   "lon": 74.857,
+   "lat": 32.727,
+   "photo": {
+    "src": "images/2026-11-29/jammu-street.webp",
+    "alt": "A busy market street with multi-storey buildings, shop signs and a crowd of people below.",
+    "caption": "A market street in Jammu city, in 2012. File photo.",
+    "credit": "Vinayaraj / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jammu_street_view.JPG",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "india",
+   "place": "Malakkappara, Athirappilly, Thrissur, Kerala",
+   "short": "Kerala",
+   "rights": [
+    "Land & livelihood",
+    "Shelter"
+   ],
+   "sev": "grey",
+   "fig": "9 months",
+   "figcap": "Deadline",
+   "headline": "Court orders Adivasi families rehabilitated in nine months",
+   "text": "The Kerala High Court ordered Mannan families, living in tarpaulin shelters after leaving a landslide-prone colony, rehabilitated within nine months: 'rehabilitation is not charity'. It noted the administration's difficulties.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/kerala/rehabilitation-is-not-charity-says-kerala-high-court/article71778216.ece"
+    ]
+   ],
+   "local": [
+    [
+     "ml",
+     "Madhyamam",
+     "https://www.madhyamam.com/kerala/rehabilitation-is-a-right-not-a-favour-kerala-high-court-1578685"
+    ],
+    [
+     "ml",
+     "Kerala Kaumudi",
+     "https://www.keralakaumudi.com/kerala/general/highcourt-1833369"
+    ]
+   ],
+   "upheld": true,
+   "lon": 76.864,
+   "lat": 10.278,
+   "photo": {
+    "src": "images/2026-12-05/malakkappara.webp",
+    "alt": "Tea bushes on rolling green hills under a grey, cloudy sky, with a dirt path running between them.",
+    "caption": "Tea estates at Malakkappara, Thrissur district, in 2023. File photo of the area.",
+    "credit": "Athulvis / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malakkappara.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Wamena, Papua, Indonesia",
+   "short": "Papua",
+   "rights": [
+    "Life & safety",
+    "Assembly"
+   ],
+   "sev": "orange",
+   "fig": "62",
+   "figcap": "Killed",
+   "headline": "Papua unrest toll reaches 62, police say",
+   "text": "Unrest after an independence-anniversary rally killed 62 people, 39 in Wamena, police said Friday; over 11,000 were displaced. Police blamed rumours, sent 1,900 extra officers and say the situation is coming under control.",
+   "src": [
+    [
+     "AP via News4Jax",
+     "https://www.news4jax.com/news/world/2026/12/04/death-toll-rises-to-62-in-unrest-in-indonesias-papua-region-after-independence-anniversary/"
+    ]
+   ],
+   "local": [
+    [
+     "id",
+     "Republika",
+     "https://news.republika.co.id/berita/tpibzb393/polri-62-orang-meninggal-dalam-kerusuhan-papua"
+    ]
+   ],
+   "lon": 138.95,
+   "lat": -4.1,
+   "photo": {
+    "src": "images/2026-12-05/wamena.webp",
+    "alt": "A wide town road with a pickup truck, a fenced pavement and shopfronts under a cloudy sky.",
+    "caption": "A main road in Wamena, Papua, in 2019. File photo of the town.",
+    "credit": "Spasimir Pilev / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wamena,_Papua,_Indonesia_2019_09.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Abala, Fizi, South Kivu, DR Congo",
+   "short": "South Kivu",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "12",
+   "figcap": "Civilians killed",
+   "headline": "Drone strikes kill 12 civilians, Congo army says",
+   "text": "Congo's army says drone strikes on Abala on 4 Dec killed 12 civilians, including four children, and blames Rwanda's army and the FRN/M23. The toll is not independently confirmed; no response from them was reported.",
+   "src": [
+    [
+     "Reporter.cd (French)",
+     "https://www.reporter.cd/sud-kivu-12-civils-dont-4-enfants-tues-dans-des-frappes-de-drones-a-abala/"
+    ],
+    [
+     "AFREEQUE",
+     "https://afreeque.com/en/news/drone-strikes-kill-12-civilians-in-abala"
+    ]
+   ],
+   "local": [
+    [
+     "fr",
+     "Reporter.cd",
+     "https://www.reporter.cd/sud-kivu-12-civils-dont-4-enfants-tues-dans-des-frappes-de-drones-a-abala/"
+    ]
+   ],
+   "lon": 28.8,
+   "lat": -3.7,
+   "photo": {
+    "src": "images/2026-12-05/minembwe.webp",
+    "alt": "Green valley with scattered houses and fields below misty hills.",
+    "caption": "The Minembwe highlands, Fizi territory, South Kivu, in 2016. File photo of the area.",
+    "credit": "Sputink / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ariel_view_of_Eben-Ezer_University_of_Minembwe_campus.JPG",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Khan Younis and Gaza City, Gaza",
+   "short": "Gaza",
+   "rights": [
+    "Health"
+   ],
+   "sev": "orange",
+   "fig": "570+",
+   "figcap": "Suspected cases",
+   "headline": "Suspected meningitis cases quadruple in Gaza, WHO says",
+   "text": "WHO reports 570+ suspected meningitis cases since mid-October, four times last year's level, with three deaths; 70% are babies. It says limits on lab equipment hamper diagnosis. No Israeli response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168934"
+    ],
+    [
+     "UN Geneva briefing",
+     "https://transcripts.un.org/en/briefing/geneva/2026-12-04.txt"
+    ]
+   ],
+   "thread": "palestine",
+   "focus": "palestine",
+   "lon": 34.4,
+   "lat": 31.45,
+   "photo": {
+    "src": "images/2026-11-26/beach-camp-aerial.webp",
+    "alt": "Aerial view of a coastal camp reduced to rubble and gutted buildings, with the sea on the right.",
+    "caption": "Destruction in Beach (Shati) refugee camp, Gaza City, seen from the air in July 2024. File photo.",
+    "credit": "Abedallah Alhaj, UNRWA / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_destruction_in_Beach_refugee_camp,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Ketziot (Negev) prison, Israel",
+   "short": "Negev",
+   "rights": [
+    "Detention",
+    "Health"
+   ],
+   "sev": "orange",
+   "fig": "93",
+   "figcap": "Custody deaths",
+   "headline": "Palestinian held without charge dies in prison",
+   "text": "Prisoner groups say Bassem Omeir, 32, held without charge since December 2024, died after being denied treatment for scabies; they count 93 deaths in Israeli custody. No prison service response was reported.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Radio Bethlehem 2000",
+     "https://rb2000.ps/2026/12/04/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D9%8A%D8%B1-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D8%B9%D9%85%D9%8A%D8%B1-%D9%81%D9%8A-%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%86%D9%82%D8%A8/"
+    ]
+   ],
+   "thread": "palestine",
+   "lon": 34.39,
+   "lat": 30.87,
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Off Mahdia, Tunisia",
+   "short": "Tunisia",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "23+",
+   "figcap": "Migrants dead",
+   "headline": "Migrant boat sinks off Tunisia; 23+ dead",
+   "text": "A boat carrying migrants sank off Mahdia; at least 23 died, four of them children, and at least 14 were rescued. The Mahdia prosecutor's spokesman said the search continued.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
+    ]
+   ],
+   "lon": 11.06,
+   "lat": 35.5,
+   "photo": {
+    "src": "images/2026-12-05/mahdia-port.webp",
+    "alt": "Fishing boats moored in a calm harbour under a clear sky.",
+    "caption": "The port of Mahdia, Tunisia, in 2007. File photo of the town.",
+    "credit": "Jaume Ollé / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_de_Mahdia.jpg",
+    "kind": "file",
+    "year": "2007",
+    "changes": "resized"
+   },
+   "n": 10
+  },
+  {
+   "region": "world",
+   "place": "Beirut, Lebanon",
+   "short": "Beirut",
+   "rights": [
+    "Assembly",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "7–13",
+   "figcap": "Arrested",
+   "headline": "Soldier killed as Beirut protests turn violent",
+   "text": "At Hezbollah-called 'Day of Rage' protests, a soldier was run over and killed and three hurt by a grenade and gunfire, the army said. It used tear gas; reported arrests range from 7 to 13.",
+   "src": [
+    [
+     "The Telegraph via Yahoo",
+     "https://www.yahoo.com/news/world/articles/hezbollah-supporters-clash-army-day-153832231.html"
+    ],
+    [
+     "LBCI",
+     "https://www.lbcgroup.tv/news/lebanon-news/971051/protesters-gather-across-lebanon-as-hezbollahs-day-of-rage-protests-un/en"
+    ]
+   ],
+   "lon": 35.5,
+   "lat": 33.896,
+   "photo": {
+    "src": "images/2026-12-05/grand-serail.webp",
+    "alt": "An arcaded sandstone government palace behind palm trees and a railing, under a blue sky.",
+    "caption": "The Grand Serail, Lebanon's government headquarters in Beirut, in 2018. File photo.",
+    "credit": "Middle East Minorities / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Beirut,_2018.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 11
+  },
+  {
+   "region": "world",
+   "place": "Juba, South Sudan",
+   "short": "Juba",
+   "rights": [
+    "Due process",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "133rd",
+   "figcap": "Trial session",
+   "headline": "Machar trial judge warns forces against intimidation",
+   "text": "The judge in Riek Machar's trial ordered army intelligence, NSS and police to stop blocking or intimidating the public at the open court, after the defence alleged threats. No agency response was reported.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/court-warns-security-forces-against-intimidating-machar-trial-attendees"
+    ]
+   ],
+   "upheld": true,
+   "lon": 31.58,
+   "lat": 4.85,
+   "photo": {
+    "src": "images/2026-11-26/juba-aerial.webp",
+    "alt": "A wide view over low-rise buildings and tin roofs of a city stretching to a hazy horizon.",
+    "caption": "Juba, South Sudan's capital, seen from above in 2018. File photo.",
+    "credit": "Umar sheriff habibullah / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_JUBA,_SOUTH_SUDAN.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 12
+  }
+ ],
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "WHO counts 570+ suspected meningitis cases in Gaza since mid-October, mostly babies; a Palestinian held without charge died in an Israeli prison, rights groups say.",
+   "src": "images/focus/palestine/mawasi.webp",
+   "alt": "An aerial view of a vast camp of white and blue tents stretching over sandy ground towards the sea.",
+   "photos": 8
+  }
+ ]
+}

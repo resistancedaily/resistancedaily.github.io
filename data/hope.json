@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1659,6 +1659,101 @@
     ]
    ],
    "edition": "2026-12-04#4"
+  },
+  {
+   "id": "kerala-mannan-rehabilitation",
+   "date": "2026-12-04",
+   "kind": "Courts",
+   "rights": [
+    "Land & livelihood",
+    "Shelter"
+   ],
+   "place": "Malakkappara, Thrissur, Kerala",
+   "fig": "9 months",
+   "figcap": "Deadline",
+   "headline": "Court orders Adivasi families rehabilitated in nine months",
+   "text": "The Kerala High Court ordered Mannan families living in tarpaulin shelters rehabilitated within nine months: 'rehabilitation is not charity'. Land clearances are still pending; the court noted the administration's difficulties.",
+   "slide_head": "Homes in 9 months",
+   "slide": "Kerala court: Adivasi families must be rehabilitated",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/kerala/rehabilitation-is-not-charity-says-kerala-high-court/article71778216.ece"
+    ],
+    [
+     "Kerala Kaumudi (Malayalam)",
+     "https://www.keralakaumudi.com/kerala/general/highcourt-1833369"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-05/malakkappara.webp",
+    "alt": "Tea bushes on rolling green hills under a grey, cloudy sky, with a dirt path running between them.",
+    "caption": "Tea estates at Malakkappara, Thrissur district, in 2023. File photo of the area.",
+    "credit": "Athulvis / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malakkappara.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "resized"
+   },
+   "edition": "2026-12-05#5"
+  },
+  {
+   "id": "nansen-award-lamloum",
+   "date": "2026-12-04",
+   "kind": "People helping people",
+   "rights": [
+    "Detention",
+    "Expression"
+   ],
+   "place": "Benghazi, Libya",
+   "fig": "2026",
+   "figcap": "Nansen Award",
+   "headline": "Libyan refugee-rights defender wins UN Nansen Award",
+   "text": "UNHCR named Tarek Lamloum, who documents detention conditions of refugees in Libya and pushed for detained children's release, its 2026 Nansen laureate. The award is presented in Geneva on 8 December.",
+   "slide_head": "Refugee defender honoured",
+   "slide": "UN award for Libyan who exposed detention abuses",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168931"
+    ]
+   ]
+  },
+  {
+   "id": "juba-trial-intimidation",
+   "date": "2026-12-04",
+   "kind": "Courts",
+   "rights": [
+    "Due process"
+   ],
+   "place": "Juba, South Sudan",
+   "fig": "133rd",
+   "figcap": "Trial session",
+   "headline": "Judge orders forces to stop intimidating trial public",
+   "text": "The judge in Riek Machar's trial ordered security agencies to stop blocking or intimidating members of the public at the open court. No agency response was reported; the trial resumes 7 December.",
+   "slide_head": "Open court kept open",
+   "slide": "Juba judge orders end to intimidation of trial public",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/court-warns-security-forces-against-intimidating-machar-trial-attendees"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-26/juba-aerial.webp",
+    "alt": "A wide view over low-rise buildings and tin roofs of a city stretching to a hazy horizon.",
+    "caption": "Juba, South Sudan's capital, seen from above in 2018. File photo.",
+    "credit": "Umar sheriff habibullah / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_JUBA,_SOUTH_SUDAN.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "edition": "2026-12-05#12"
   }
  ]
 }
