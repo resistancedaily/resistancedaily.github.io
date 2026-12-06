@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-06",
+ "date_long": "Sun 6 Dec 2026",
+ "date_short": "Sun 6 Dec",
+ "window": "Sat 09:00 → Sun 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-06",
+ "items": [
+  {
+   "region": "india",
+   "place": "Aurad, Bidar district (case heard in Bengaluru), Karnataka",
+   "short": "Bidar",
+   "rights": [
+    "Life & safety",
+    "Expression",
+    "Accountability Watch"
+   ],
+   "sev": "orange",
+   "fig": "8 Dec",
+   "figcap": "objections due",
+   "headline": "Court denies MLA arrest protection in activist killing",
+   "text": "A Bengaluru special court on 5 Dec refused interim arrest protection to Aurad's MLA over RTI activist Deepak Patil's 2 Dec shooting; his son is arrested. The MLA's counsel alleges political motives; CID investigates.",
+   "src": [
+    [
+     "Bar & Bench",
+     "https://www.barandbench.com/news/litigation/bengaluru-court-declines-interim-protection-from-arrest-to-bjp-mla-prabhu-chavan-in-rti-activist-murder-case"
+    ],
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/karnataka/bjp-mlas-son-allegedly-shoots-dead-rti-activist-in-front-of-wedding-guests-in-bidar"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "Prajavani",
+     "https://www.prajavani.net/district/bidar/bidar-rti-activist-deepak-patil-murder-case-association-demands-mla-prabhu-chavan-arrest-4443398"
+    ]
+   ],
+   "lon": 77.42,
+   "lat": 18.25,
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Surat, Sabarkantha, Bharuch and other districts, Gujarat",
+   "short": "Gujarat",
+   "rights": [
+    "Due process",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "13-15",
+   "figcap": "shot by police",
+   "headline": "Gujarat police shoot 13 accused in a week",
+   "text": "Police shot at least 13 accused, mostly drug-case suspects, in the leg across Gujarat this week; a Gujarati daily reports two more in Surat. Police say each attacked officers or tried to escape.",
+   "src": [
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/two-more-drug-case-accused-injured-in-gujarat-police-firing-13-shot-in-a-week/3118285/"
+    ],
+    [
+     "Gujarat Samachar (Gujarati)",
+     "https://www.gujaratsamachar.com/news/surat/encounter-in-surat-for-the-third-consecutive-night-firing-on-annu-cassette-in-amroli-and-damru-in-olpad-93780904783"
+    ]
+   ],
+   "local": [
+    [
+     "gu",
+     "Gujarat Samachar",
+     "https://www.gujaratsamachar.com/news/surat/encounter-in-surat-for-the-third-consecutive-night-firing-on-annu-cassette-in-amroli-and-damru-in-olpad-93780904783"
+    ]
+   ],
+   "lon": 72.83,
+   "lat": 21.17,
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Delhi High Court, New Delhi",
+   "short": "Delhi",
+   "rights": [
+    "Due process",
+    "Detention"
+   ],
+   "sev": "grey",
+   "fig": "7 yrs",
+   "figcap": "pre-trial jail",
+   "headline": "Delhi HC bails UAPA accused after seven years",
+   "text": "Delhi High Court bailed Mohd Gufran, jailed since April 2019 in an NIA conspiracy case, noting only 43 of 161 witnesses examined. The NIA opposed bail, alleging an arms-procurement role and witness-influence risk.",
+   "src": [
+    [
+     "LawBeat",
+     "https://lawbeat.in/news-updates/uapa-case-over-7-years-in-jail-only-43-of-161-witnesses-examined-delhi-hc-grants-bail-to-terror-conspiracy-accused-1658003"
+    ],
+    [
+     "LawChakra",
+     "https://lawchakra.in/high-court/delhi-high-court/uapa-bail-mohd-gufran/"
+    ]
+   ],
+   "upheld": true,
+   "lon": 77.24,
+   "lat": 28.62,
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Srinagar, Jammu & Kashmir",
+   "short": "Kashmir",
+   "rights": [
+    "Detention",
+    "Due process"
+   ],
+   "sev": "grey",
+   "fig": "~6 mo",
+   "figcap": "PSA detention",
+   "headline": "High Court quashes Srinagar man's PSA detention",
+   "text": "The J&K High Court quashed Yawar Abass Ganie's June 2026 Public Safety Act detention, finding vague grounds and cited intelligence reports missing from the record, and ordered his release. No official response was reported.",
+   "src": [
+    [
+     "Kashmir Observer",
+     "https://kashmirobserver.net/2026/12/05/jk-hc-quashes-psa-detention-order-2/"
+    ]
+   ],
+   "upheld": true,
+   "thread": "kashmir",
+   "lon": 74.8,
+   "lat": 34.08,
+   "photo": {
+    "src": "images/focus/kashmir/srinagar-old-city-2016.webp",
+    "alt": "A narrow alley between tall brick houses with wooden windows and tangled wires overhead; a woman in a headscarf stands in the shade.",
+    "caption": "An alley in Srinagar's old city in 2016. File photo of the city.",
+    "credit": "Adam Jones / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_City_Alleyway_-_Srinagar_-_Jammu_%26_Kashmir_-_India_(26837611965).jpg",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "india",
+   "place": "Siang and Upper Siang districts (talks in Itanagar), Arunachal Pradesh",
+   "short": "Siang",
+   "rights": [
+    "Assembly",
+    "Detention",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "17 Dec",
+   "figcap": "talks set",
+   "headline": "Arunachal offers talks on arrested Siang dam protesters",
+   "text": "Arunachal's government invited Adi youth and student bodies to 17 Dec talks on freeing students arrested in anti-dam protests and pulling out central forces, subject to the cases' legal status and written peace undertakings.",
+   "src": [
+    [
+     "Northeast Live",
+     "https://northeastlivetv.com/topnews/arunachal-govt-invites-student-bodies-for-talks-on-dec-17-on-release-of-arrested-students-capf-withdrawal/"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "ThePrint Hindi (Bhasha)",
+     "https://hindi.theprint.in/india/siang-dam-project-arunachal-pradesh-government-ready-to-hold-talks-on-release-of-arrested-students-withdrawal-of-central-armed-police-forces/1069236/"
+    ]
+   ],
+   "thread": "siang",
+   "lon": 94.96,
+   "lat": 28.33,
+   "photo": {
+    "src": "images/focus/siang/siang-valley-2023.webp",
+    "alt": "A river valley between steep green hills, seen from a bridge.",
+    "caption": "The Siang valley in Arunachal Pradesh, seen from a bridge, in 2023. File photo.",
+    "credit": "Rashid Jorvee / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SiangRiverArunachal.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Al-Nuhud and Al-Dibbab localities, West Kordofan, Sudan",
+   "short": "W. Kordofan",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "red",
+   "fig": "35",
+   "figcap": "civilians killed",
+   "headline": "Drone strikes kill 35 civilians in West Kordofan",
+   "text": "Local officials say drones hit tea sellers in Al-Nuhud and wedding guests' vehicle near Al-Dibbab, killing at least 35, including women and children. They blamed the army, which could not be reached.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan"
+    ]
+   ],
+   "thread": "sudan-war",
+   "lon": 28.43,
+   "lat": 12.7,
+   "photo": {
+    "src": "images/2026-11-15/al-nuhud.webp",
+    "alt": "A cream building with tall columns and a yellow Arabic sign, with a crowd of men standing outside.",
+    "caption": "The court complex in Al-Nuhud, West Kordofan, one of the towns hit, in 2013. File photo of the town.",
+    "credit": "محسن الفكي / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D9%88%D8%AF.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Ed Damazin, Roseires, Wad al-Mahi and Al-Tadamon localities, Blue Nile, Sudan",
+   "short": "Blue Nile",
+   "rights": [
+    "Shelter",
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "50,000+",
+   "figcap": "families displaced",
+   "headline": "50,000 families flee Blue Nile in eight days",
+   "text": "Emergency Lawyers, a legal monitoring group, says more than 50,000 families fled fighting in Blue Nile between 27 Nov and 4 Dec. They lack food, water and medicine. No official response was reported.",
+   "src": [
+    [
+     "Sudan Tribune (syndicated via MSN)",
+     "https://www.msn.com/en-xl/news/other/over-50000-families-displaced-in-sudan-s-blue-nile-in-eight-days-monitors-say/ar-AA2iWUNJ"
+    ],
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"
+    ]
+   ],
+   "thread": "sudan-war",
+   "lon": 34.36,
+   "lat": 11.79,
+   "photo": {
+    "src": "images/2026-10-23/damazin.webp",
+    "alt": "Rooftops and a tall beige building seen through the branches of a leafy tree under a hazy sky.",
+    "caption": "A street view in Damazin (Ed Damazin), capital of Blue Nile state, in 2019. File photo.",
+    "credit": "Ola.mahadi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damazin_City.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "cropped"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Barkin Ladi LGA (Gashish and Ropp districts), Plateau State, Nigeria",
+   "short": "Plateau",
+   "rights": [
+    "Life & safety",
+    "Shelter",
+    "Land & livelihood"
+   ],
+   "sev": "red",
+   "fig": "5-76",
+   "figcap": "dead, reports differ",
+   "headline": "Plateau village raids burn 1,000+ homes",
+   "text": "Gunmen raided Barkin Ladi villages on 3-4 Dec and burned over 1,000 houses. Police confirmed five deaths; a Berom youth group says 62-76 died. Police deployed tactical teams and opened an investigation.",
+   "src": [
+    [
+     "Premium Times",
+     "https://www.premiumtimesng.com/regional/north-central/930361-plateau-attacks-death-toll-hits-62-as-apc-pdp-suspend-political-activities.html"
+    ],
+    [
+     "Leadership",
+     "https://leadership.ng/how-gunmen-killed-scores-in-2-day-plateau-attacks/"
+    ]
+   ],
+   "lon": 8.9,
+   "lat": 9.53,
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Beit Fajjar, south of Bethlehem, occupied West Bank",
+   "short": "West Bank",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "18",
+   "figcap": "age of youth",
+   "headline": "18-year-old shot dead in Israeli raid near Bethlehem",
+   "text": "Palestinian health ministry says Ahmad Abu Sell, 18, died of live-fire wounds during an Israeli army raid on Beit Fajjar on 5 Dec. No Israeli military response was reported.",
+   "src": [
+    [
+     "WAFA",
+     "https://english.wafa.ps/Pages/Details/177590"
+    ]
+   ],
+   "thread": "palestine",
+   "lon": 35.16,
+   "lat": 31.62,
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Displacement camps across the Gaza Strip",
+   "short": "Gaza",
+   "rights": [
+    "Shelter",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "220,000+",
+   "figcap": "displaced affected",
+   "headline": "Storms damage 103,000 tents in Gaza's displacement camps",
+   "text": "Gaza's government media office says three storms since 7 Nov have flooded or damaged 103,630 tents, affecting over 220,000 displaced people. A child drowned. Officials blame limits on shelter materials. No Israeli response was reported.",
+   "src": [
+    [
+     "Anadolu",
+     "https://www.aa.com.tr/en/middle-east/gaza-storms-affect-more-than-220-000-displaced-palestinians-damage-103-000-tents-media-office/4149246"
+    ],
+    [
+     "WAFA",
+     "https://english.wafa.ps/Pages/Details/177586"
+    ]
+   ],
+   "thread": "palestine",
+   "lon": 34.39,
+   "lat": 31.45,
+   "photo": {
+    "src": "images/focus/palestine/tent.webp",
+    "alt": "A canvas tent with a mattress and plastic chairs in front, pitched among the concrete rubble of collapsed buildings.",
+    "caption": "A tent among the rubble of a destroyed house in Gaza, January 2025. File photo.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_tent_set_up_by_the_homeowner_among_the_rubble_of_his_house_after_an_Israeli_airstrike_in_Gaza_war.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 10
+  },
+  {
+   "region": "world",
+   "place": "Ruzizi plain toward Uvira, South Kivu, DR Congo",
+   "short": "South Kivu",
+   "rights": [
+    "Life & safety",
+    "Civilian harm",
+    "Shelter"
+   ],
+   "sev": "orange",
+   "fig": "54,000+",
+   "figcap": "still in Burundi camps",
+   "headline": "Fighting nears Uvira; South Kivu families flee again",
+   "text": "Western contact-group states urged the FRN armed group to halt its advance on Uvira 'immediately'. UNICEF says new fighting is again pushing families out. No Kinshasa government response was reported.",
+   "src": [
+    [
+     "Actualite.cd",
+     "https://actualite.cd/2026/12/06/sud-kivu-les-usa-la-france-et-les-autres-membres-du-gci-appellent-le-frn-cesser"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168938"
+    ]
+   ],
+   "lon": 29.14,
+   "lat": -3.39,
+   "n": 11
+  },
+  {
+   "region": "world",
+   "place": "Dover / English Channel, UK-France",
+   "short": "Channel",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "dead in 2 days",
+   "headline": "Three die in Channel crossings in two days",
+   "text": "Two men died in a small-boat crossing on 5 Dec, a day after an 11-year-old Turkish girl died. Kent Police are investigating; the UK government cited a coordinated rescue operation.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo"
+    ]
+   ],
+   "lon": 1.31,
+   "lat": 51.12,
+   "n": 12
+  },
+  {
+   "region": "world",
+   "place": "Dubai, United Arab Emirates / UK",
+   "short": "Dubai",
+   "rights": [
+    "Detention",
+    "Due process"
+   ],
+   "sev": "grey",
+   "fig": "18 yrs",
+   "figcap": "detained",
+   "headline": "Briton held 18 years in Dubai freed",
+   "text": "Ryan Cornelius, 72, held in Dubai since 2008, returned to the UK on 5 Dec with business partner Charles Ridley. A UN working group had called his detention arbitrary. No UAE statement was reported.",
+   "src": [
+    [
+     "DPA via Yahoo News",
+     "https://www.yahoo.com/news/world/articles/british-man-ryan-cornelius-freed-020321179.html"
+    ],
+    [
+     "Daily Record",
+     "https://www.dailyrecord.co.uk/news/uk-world-news/british-man-ryan-cornelius-jailed-37949147"
+    ]
+   ],
+   "upheld": true,
+   "lon": 55.27,
+   "lat": 25.2,
+   "n": 13
+  }
+ ],
+ "focus": [
+  {
+   "slug": "siang",
+   "kicker": "Focus · Siang",
+   "title": "The fight over the Siang dam",
+   "dek": "Villages along the Siang oppose a dam that would affect 27 villages. The state has invited Adi student bodies to talks on 17 Dec about arrested students.",
+   "src": "images/focus/siang/siang-valley-2023.webp",
+   "alt": "A river valley between steep green hills, seen from a bridge.",
+   "photos": 4
+  }
+ ]
+}

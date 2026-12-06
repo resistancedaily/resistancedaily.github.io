@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "The UN chief says over 19 million in Sudan face acute food insecurity, days after drones hit Ed Damazin and 137,000 fled Blue Nile fighting.",
- "updated": "2026-12-04",
+ "dek": "Drone strikes killed at least 35 civilians in West Kordofan, local officials say; 50,000+ families fled fighting in Blue Nile in eight days.",
+ "updated": "2026-12-06",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -699,6 +699,26 @@
      "https://www.dabangasudan.org/en/all-news/article/un-secretary-general-antonio-guterres-warns-19m-face-famine-in-sudan"
     ]
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Local officials in West Kordofan said drone strikes hit tea sellers in Al-Nuhud and a vehicle carrying wedding guests near Al-Dibbab, killing at least 35 civilians, including women and children. They blamed the army, which could not be reached for comment.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "text": "The Emergency Lawyers monitoring group said more than 50,000 families fled fighting in Blue Nile between 27 November and 4 December, and lack food, water and medicine. No official response was reported.",
+   "src": [
+    [
+     "Sudan Tribune (syndicated via MSN)",
+     "https://www.msn.com/en-xl/news/other/over-50000-families-displaced-in-sudan-s-blue-nile-in-eight-days-monitors-say/ar-AA2iWUNJ"
+    ]
+   ]
   }
  ],
  "official": {
@@ -798,7 +818,8 @@
   "2026-11-30",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-06"
  ],
  "instagram": {
   "caption": "",
@@ -815,8 +836,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-04",
-  "text": "UN chief Guterres says 19M+ people in Sudan face acute food insecurity and aid plans have a $2.8bn gap. 'Every delay is deadly,' he said."
+  "date": "2026-12-06",
+  "text": "Local officials say drones killed at least 35 civilians in West Kordofan; monitors say 50,000+ families fled Blue Nile in eight days. The army could not be reached."
  },
  "summary": [
   {

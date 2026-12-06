@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "figures": [
   {
    "fig": "170",
@@ -1249,6 +1249,54 @@
     ]
    ],
    "checked": "2026-11-30"
+  },
+  {
+   "id": "bidar-rti-activist-shooting",
+   "kind": "RTI & whistleblowers",
+   "state": "Karnataka",
+   "place": "Aurad, Bidar district, Karnataka",
+   "date": "2026-12-02",
+   "power": "A local MLA and his son (alleged)",
+   "head": "RTI activist shot dead; MLA's son arrested",
+   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and three others are in judicial custody; on 5 Dec a special court refused the MLA interim protection from arrest.",
+   "official": "The case has moved to the CID. The MLA's counsel alleges a political motive and says co-accused statements are inadmissible; the court sought objections by 8 Dec.",
+   "steps": [
+    {
+     "step": "FIR and arrests",
+     "status": "done",
+     "date": "2026-12-04",
+     "note": "son and three others remanded"
+    },
+    {
+     "step": "Court refuses interim protection",
+     "status": "done",
+     "date": "2026-12-05",
+     "note": "Bengaluru special court; objections due 8 Dec"
+    },
+    {
+     "step": "Chargesheet",
+     "status": "open"
+    },
+    {
+     "step": "Verdict",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "Bar & Bench",
+     "https://www.barandbench.com/news/litigation/bengaluru-court-declines-interim-protection-from-arrest-to-bjp-mla-prabhu-chavan-in-rti-activist-murder-case"
+    ],
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/karnataka/bjp-mlas-son-allegedly-shoots-dead-rti-activist-in-front-of-wedding-guests-in-bidar"
+    ],
+    [
+     "Prajavani (Kannada)",
+     "https://www.prajavani.net/district/bidar/bidar-rti-activist-deepak-patil-murder-case-association-demands-mla-prabhu-chavan-arrest-4443398"
+    ]
+   ],
+   "checked": "2026-12-06"
   }
  ]
 }

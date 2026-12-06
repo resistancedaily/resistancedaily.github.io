@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1754,6 +1754,87 @@
     "changes": "resized"
    },
    "edition": "2026-12-05#12"
+  },
+  {
+   "id": "delhi-hc-gufran-bail",
+   "date": "2026-12-04",
+   "kind": "Courts",
+   "rights": [
+    "Due process",
+    "Detention"
+   ],
+   "place": "Delhi High Court, New Delhi",
+   "fig": "7 yrs",
+   "figcap": "jailed before bail",
+   "headline": "Bail after seven years without a verdict",
+   "text": "Delhi High Court bailed Mohd Gufran, held since April 2019 in an NIA UAPA case, noting only 43 of 161 witnesses examined. The NIA opposed bail; his trial continues.",
+   "slide_head": "Bail after 7 years",
+   "slide": "Only 43 of 161 witnesses heard; trial goes on",
+   "src": [
+    [
+     "LawBeat",
+     "https://lawbeat.in/news-updates/uapa-case-over-7-years-in-jail-only-43-of-161-witnesses-examined-delhi-hc-grants-bail-to-terror-conspiracy-accused-1658003"
+    ],
+    [
+     "LawChakra",
+     "https://lawchakra.in/high-court/delhi-high-court/uapa-bail-mohd-gufran/"
+    ]
+   ],
+   "edition": "2026-12-06#3"
+  },
+  {
+   "id": "srinagar-psa-quashed-ganie",
+   "date": "2026-12-05",
+   "kind": "Courts",
+   "rights": [
+    "Detention",
+    "Due process"
+   ],
+   "place": "Srinagar, Jammu and Kashmir",
+   "fig": "~6 months",
+   "figcap": "PSA detention",
+   "headline": "PSA detention quashed over vague grounds",
+   "text": "The J&K High Court quashed Yawar Abass Ganie's June Public Safety Act detention, citing vague grounds and missing intelligence reports, and ordered his release unless he is wanted in another case.",
+   "slide_head": "Detention quashed",
+   "slide": "Court: vague grounds for Srinagar man's PSA detention",
+   "src": [
+    [
+     "Kashmir Observer",
+     "https://kashmirobserver.net/2026/12/05/jk-hc-quashes-psa-detention-order-2/"
+    ]
+   ],
+   "link": [
+    "Kashmir Focus",
+    "focus/kashmir.html"
+   ],
+   "edition": "2026-12-06#4"
+  },
+  {
+   "id": "dubai-cornelius-freed",
+   "date": "2026-12-05",
+   "kind": "Releases",
+   "rights": [
+    "Detention",
+    "Due process"
+   ],
+   "place": "Dubai, United Arab Emirates",
+   "fig": "18 yrs",
+   "figcap": "detained",
+   "headline": "Briton held 18 years in Dubai freed",
+   "text": "Ryan Cornelius, 72, held in Dubai since 2008, returned to the UK on 5 Dec. A UN working group had called his detention arbitrary. No UAE statement was reported.",
+   "slide_head": "Home after 18 years",
+   "slide": "Briton held in Dubai since 2008 freed",
+   "src": [
+    [
+     "DPA via Yahoo News",
+     "https://www.yahoo.com/news/world/articles/british-man-ryan-cornelius-freed-020321179.html"
+    ],
+    [
+     "Daily Record",
+     "https://www.dailyrecord.co.uk/news/uk-world-news/british-man-ryan-cornelius-jailed-37949147"
+    ]
+   ],
+   "edition": "2026-12-06#13"
   }
  ]
 }

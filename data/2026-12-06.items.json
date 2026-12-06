@@ -1,0 +1,97 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.42,
+   "lat": 18.25,
+   "sev": "orange",
+   "label": "Bidar"
+  },
+  {
+   "n": 2,
+   "lon": 72.83,
+   "lat": 21.17,
+   "sev": "orange",
+   "label": "Gujarat"
+  },
+  {
+   "n": 3,
+   "lon": 77.24,
+   "lat": 28.62,
+   "sev": "grey",
+   "label": "Delhi"
+  },
+  {
+   "n": 4,
+   "lon": 74.8,
+   "lat": 34.08,
+   "sev": "grey",
+   "label": "Kashmir"
+  },
+  {
+   "n": 5,
+   "lon": 94.96,
+   "lat": 28.33,
+   "sev": "grey",
+   "label": "Siang"
+  }
+ ],
+ "world": [
+  {
+   "n": 6,
+   "lon": 28.43,
+   "lat": 12.7,
+   "sev": "red",
+   "label": "W. Kordofan"
+  },
+  {
+   "n": 7,
+   "lon": 34.36,
+   "lat": 11.79,
+   "sev": "orange",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 8,
+   "lon": 8.9,
+   "lat": 9.53,
+   "sev": "red",
+   "label": "Plateau"
+  },
+  {
+   "n": 9,
+   "lon": 35.16,
+   "lat": 31.62,
+   "sev": "orange",
+   "label": "West Bank"
+  },
+  {
+   "n": 10,
+   "lon": 34.39,
+   "lat": 31.45,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 11,
+   "lon": 29.14,
+   "lat": -3.39,
+   "sev": "orange",
+   "label": "South Kivu"
+  },
+  {
+   "n": 12,
+   "lon": 1.31,
+   "lat": 51.12,
+   "sev": "orange",
+   "label": "Channel"
+  },
+  {
+   "n": 13,
+   "lon": 55.27,
+   "lat": 25.2,
+   "sev": "grey",
+   "label": "Dubai"
+  }
+ ]
+}

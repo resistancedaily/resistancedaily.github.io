@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "WHO counts 570+ suspected meningitis cases in Gaza since mid-October, mostly babies; a Palestinian held without charge died in an Israeli prison, rights groups say.",
- "updated": "2026-12-05",
+ "dek": "Storms since 7 Nov have damaged 103,630 tents in Gaza, its media office says; an 18-year-old was killed by live fire in Beit Fajjar.",
+ "updated": "2026-12-06",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -704,6 +704,20 @@
      "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say"
     ]
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Gaza's government media office said three storms since 7 November have flooded or damaged 103,630 tents, affecting more than 220,000 displaced people. On 5 December the Palestinian health ministry said Ahmad Abu Sell, 18, died of live-fire wounds during an Israeli army raid on Beit Fajjar, south of Bethlehem. No Israeli response was reported to either.",
+   "src": [
+    [
+     "Anadolu",
+     "https://www.aa.com.tr/en/middle-east/gaza-storms-affect-more-than-220-000-displaced-palestinians-damage-103-000-tents-media-office/4149246"
+    ],
+    [
+     "WAFA",
+     "https://english.wafa.ps/Pages/Details/177590"
+    ]
+   ]
   }
  ],
  "official": {
@@ -821,11 +835,12 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "whats_new": {
-  "date": "2026-12-05",
-  "text": "WHO: 570+ suspected meningitis cases in Gaza since mid-October, 3 deaths, 70% babies. Prisoner groups say a detainee held without charge died in the Negev prison. No Israeli response reported."
+  "date": "2026-12-06",
+  "text": "Gaza's media office says storms since 7 Nov damaged 103,630 tents; an 18-year-old was shot dead in an Israeli raid on Beit Fajjar. No Israeli response reported."
  },
  "instagram": {
   "hashtags": [

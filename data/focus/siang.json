@@ -2,8 +2,8 @@
  "slug": "siang",
  "kicker": "Focus · Upper Siang, Arunachal Pradesh",
  "title": "The fight over the Siang dam",
- "dek": "Villages along the Siang oppose a dam that would affect 27 villages. Geku and Komkar boycotted official meetings; students marched in six districts on 27 Nov.",
- "updated": "2026-11-28",
+ "dek": "Villages along the Siang oppose a dam that would affect 27 villages. The state has invited Adi student bodies to talks on 17 Dec about arrested students.",
+ "updated": "2026-12-06",
  "rights": [
   "Land",
   "Assembly",
@@ -385,6 +385,20 @@
      "https://arunachaltimes.in/article/fresh-effort-to-allay-public-fear-over-sump-meets-stiff-opposition"
     ]
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "text": "On 5 December the state government invited the Adi Bane Kebang youth wing and the Adi Students' Union to talks on 17 December about releasing students arrested over the dam protests and withdrawing central armed police. It set conditions: the legal status of each case, and written undertakings to keep the peace. The government says the central forces were needed because of law-and-order problems.",
+   "src": [
+    [
+     "Northeast Live",
+     "https://northeastlivetv.com/topnews/arunachal-govt-invites-student-bodies-for-talks-on-dec-17-on-release-of-arrested-students-capf-withdrawal/"
+    ],
+    [
+     "ThePrint Hindi (Bhasha, Hindi)",
+     "https://hindi.theprint.in/india/siang-dam-project-arunachal-pradesh-government-ready-to-hold-talks-on-release-of-arrested-students-withdrawal-of-central-armed-police-forces/1069236/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -483,7 +497,8 @@
   "2026-11-22",
   "2026-11-24",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-12-06"
  ],
  "instagram": {
   "caption": "Focus · The Siang dam · Update 27 Nov\nA Pasighat judge bailed anti-dam activists Ebo Mili and Otul Jerang on 26 Nov after about a month in jail, finding at most a bailable 'mischief' case. A day earlier, Geku villagers boycotted a government consultation on the dam, which would affect 27 villages.\nOfficial position: the government says the dam is essential for national security.\nFull story, with a source for every fact: link in bio.\nSources: Indian Express · The Arunachal Times · The Wire · Mongabay India\n#Siang #ArunachalPradesh #LandRights #RightToProtest #DueProcess",
@@ -510,8 +525,8 @@
  },
  "seo_title": "Siang dam protests, Arunachal: detentions, releases, talks offer",
  "whats_new": {
-  "date": "2026-11-28",
-  "text": "Geku and Komkar villagers declined officials' dam meetings, and the Adi Students' Union marched in six districts on 27 Nov for arrested students' release. Officials say the meetings covered a survey and a development package."
+  "date": "2026-12-06",
+  "text": "Arunachal's government invited Adi youth and student bodies to 17 Dec talks on freeing arrested students and withdrawing central forces, subject to each case's legal status and written peace undertakings."
  },
  "summary": [
   {
@@ -544,11 +559,11 @@
   },
   {
    "label": "What's next",
-   "text": "The state invited the farmers' forum to talks with the chief minister; a foot march heads for Itanagar.",
+   "text": "Talks with Adi youth and student bodies on 17 Dec on arrested students and central forces.",
    "src": [
     [
-     "ThePrint (PTI)",
-     "https://theprint.in/india/four-siang-dam-protesters-released-in-arunachal-after-nearly-month-in-detention/3093201/"
+     "Northeast Live",
+     "https://northeastlivetv.com/topnews/arunachal-govt-invites-student-bodies-for-talks-on-dec-17-on-release-of-arrested-students-capf-withdrawal/"
     ]
    ]
   }
