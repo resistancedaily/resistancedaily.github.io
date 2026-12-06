@@ -1,0 +1,100 @@
+{
+ "cover": [
+  [
+   "Delhi",
+   "Umar Khalid: bail plea listed for 14 Dec"
+  ],
+  [
+   "Odisha",
+   "4 anti-mining leaders held on 48+ FIRs"
+  ],
+  [
+   "Mali",
+   "Lawyer held 7 months, no judge"
+  ],
+  [
+   "Cuba",
+   "Newspaper editor held since 16 Sep"
+  ]
+ ],
+ "stories": [
+  {
+   "label": "Still waiting · India · Due process",
+   "fig": "2,275",
+   "figlab": "days held, trial not begun",
+   "place": "Delhi",
+   "head": "Umar Khalid",
+   "bullets": [
+    "Student activist held since 13 Sep 2020 under the UAPA.",
+    "His bail plea is listed for 14 Dec before a three-judge Supreme Court bench.",
+    "No Indian government response reported to new calls for his release."
+   ],
+   "src": "NE Now · Supreme Court Observer",
+   "n": 101,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, which lists Umar Khalid's bail plea for 14 Dec. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019"
+   }
+  },
+  {
+   "label": "Still waiting · India · Detention",
+   "fig": "48+",
+   "figlab": "FIRs against four leaders",
+   "place": "Rayagada, Odisha",
+   "head": "Lingaraj Azad and three others",
+   "bullets": [
+    "Anti-bauxite-mining leaders held since March–October 2026.",
+    "Each bail brings remand in another, often years-old, FIR, Article 14 reports.",
+    "Police say release would hamper investigation and deny keeping them jailed on purpose."
+   ],
+   "src": "Article 14 · Newslaundry",
+   "n": 102,
+   "photo": {
+    "src": "images/2026-10-19/rayagada-hills.webp",
+    "alt": "A road curving under a long steel bridge through green hills, under a cloudy sky.",
+    "caption": "A road through the hills of Rayagada district, Odisha, in 2013. File photo of the district.",
+    "credit": "Rkkumundan / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greenary_Rayagada.jpg",
+    "kind": "file",
+    "year": "2013"
+   }
+  },
+  {
+   "label": "Still waiting · World · Detention",
+   "fig": "218",
+   "figlab": "days since he was taken",
+   "place": "Bamako, Mali",
+   "head": "Mountaga Tall",
+   "bullets": [
+    "Lawyer, 69, reportedly held at State Security headquarters with no judicial process.",
+    "His son, also held, is reportedly malnourished (RFI, 2 Dec).",
+    "Mali's authorities have never commented on either detention."
+   ],
+   "src": "Human Rights Watch · Koaci",
+   "n": 103
+  },
+  {
+   "label": "Still waiting · World · Press freedom",
+   "fig": "81",
+   "figlab": "days held",
+   "place": "Camagüey, Cuba",
+   "head": "Henry Constantín",
+   "bullets": [
+    "La Hora de Cuba editor held since 16 Sep for alleged 'disobedience'.",
+    "His partner says he spent 15 days in isolation; visits barred for three months.",
+    "No official Cuban response reported."
+   ],
+   "src": "Human Rights Watch · CPJ",
+   "n": 104
+  }
+ ]
+}
