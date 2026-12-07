@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Odisha",
+   "Spurious liquor kills 35–41"
+  ],
+  [
+   "Gaza City",
+   "Strike on a home kills two"
+  ],
+  [
+   "DR Congo",
+   "Ebola supply workers killed in attack"
+  ],
+  [
+   "Bengaluru",
+   "Police complaints body stalled"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "India · Life & safety",
+   "fig": "35–41",
+   "figlab": "deaths from spurious liquor",
+   "place": "Baleshwar & Bhadrak, Odisha",
+   "head": "Spurious liquor deaths rise",
+   "bullets": [
+    "Police count 41 deaths; the state's official toll is 35.",
+    "The main accused is absconding; Crime Branch arrested five more.",
+    "The Chief Minister ordered a judicial probe by a retired High Court judge."
+   ],
+   "src": "OdishaBytes · National Herald · Sambad English"
+  },
+  {
+   "n": 5,
+   "label": "Palestine",
+   "fig": "1,746",
+   "figlab": "killed since the 2025 ceasefire",
+   "place": "Sheikh Radwan, Gaza City",
+   "head": "Strike on a home kills two",
+   "bullets": [
+    "Al-Shifa hospital says two Palestinians were killed, several wounded, on 6 Dec.",
+    "The 1,746 toll is the Gaza media office's count.",
+    "Israel's KAN says the army targeted a Hamas commander."
+   ],
+   "src": "TRT World · Al Jazeera"
+  },
+  {
+   "n": 6,
+   "label": "World · Life & safety",
+   "fig": "6,000+",
+   "figlab": "Ebola deaths in eastern Congo",
+   "place": "Ituri & North Kivu, DR Congo",
+   "head": "Ebola supply workers killed",
+   "bullets": [
+    "Two men carrying Ebola supplies were killed in an armed attack.",
+    "WHO's Tedros: violence could make the outbreak \"nearly impossible\" to contain.",
+    "No government response was reported."
+   ],
+   "src": "AP"
+  },
+  {
+   "n": 3,
+   "label": "India · Due process",
+   "fig": "~1,000",
+   "figlab": "complaints filed this year",
+   "place": "Bengaluru, Karnataka",
+   "head": "Police complaints body stalled",
+   "bullets": [
+    "It examines custodial deaths and serious police misconduct.",
+    "Its chair has been vacant since August, so it cannot pass orders.",
+    "No government response was reported."
+   ],
+   "src": "The New Indian Express"
+  }
+ ]
+}
