@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "Drone strikes killed at least 35 civilians in West Kordofan, local officials say; 50,000+ families fled fighting in Blue Nile in eight days.",
- "updated": "2026-12-06",
+ "dek": "UN chief Guterres says about 10 countries are involved in Sudan's war, making mediation \"extremely difficult\"; 50,000+ families fled Blue Nile in eight days.",
+ "updated": "2026-12-07",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -719,6 +719,16 @@
      "https://www.msn.com/en-xl/news/other/over-50000-families-displaced-in-sudan-s-blue-nile-in-eight-days-monitors-say/ar-AA2iWUNJ"
     ]
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "text": "At the Doha Forum, UN Secretary-General António Guterres said about 10 countries are involved in Sudan's war and that conditions make any mediation \"extremely difficult\". Former foreign minister Mariam El Sadig El Mahdi warned that the whole country faces the risk of famine for the first time. No response from the warring parties was reported.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/doha-forum-un-s-g-warns-of-10-countries-meddling-in-sudan-war-amid-famine-fears"
+    ]
+   ]
   }
  ],
  "official": {
@@ -819,7 +829,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "instagram": {
   "caption": "",
@@ -836,8 +847,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-06",
-  "text": "Local officials say drones killed at least 35 civilians in West Kordofan; monitors say 50,000+ families fled Blue Nile in eight days. The army could not be reached."
+  "date": "2026-12-07",
+  "text": "UN Secretary-General Guterres told the Doha Forum on 6 Dec that about 10 countries are involved in Sudan's war, making mediation \"extremely difficult\"."
  },
  "summary": [
   {

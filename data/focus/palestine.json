@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "Storms since 7 Nov have damaged 103,630 tents in Gaza, its media office says; an 18-year-old was killed by live fire in Beit Fajjar.",
- "updated": "2026-12-06",
+ "dek": "An Israeli strike on a Gaza City home killed two on 6 Dec; Gaza's media office counts 1,746 killed since the 2025 ceasefire.",
+ "updated": "2026-12-07",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -112,11 +112,11 @@
  ],
  "figs": [
   {
-   "fig": "1,671",
-   "figcap": "killed since the Oct 2025 ceasefire (to 21 Nov)",
+   "fig": "1,746",
+   "figcap": "killed since the Oct 2025 ceasefire (to 6 Dec), Gaza media office",
    "src": [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/11/21/at-least-four-palestinians-killed-in-israeli-attacks-on-gaza"
+    "TRT World",
+    "https://www.trtworld.com/article/53d72612a947"
    ]
   },
   {
@@ -718,6 +718,20 @@
      "https://english.wafa.ps/Pages/Details/177590"
     ]
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "text": "An Israeli strike on a home in Gaza City's Sheikh Radwan neighbourhood killed two Palestinians and wounded several others on 6 December, a source at Al-Shifa hospital said. Israel's public broadcaster KAN reported that the army targeted a deputy Hamas battalion commander. Gaza's government media office says 1,746 Palestinians have been killed since the October 2025 ceasefire.",
+   "src": [
+    [
+     "TRT World",
+     "https://www.trtworld.com/article/53d72612a947"
+    ],
+    [
+     "Al Jazeera (Arabic)",
+     "https://www.ajnet.me/news/2026/12/7/%d9%85%d8%b5%d8%af%d8%b1-%d8%a8%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d9%85%d8%b5%d8%a7%d8%a8%d9%88%d9%86"
+    ]
+   ]
   }
  ],
  "official": {
@@ -836,11 +850,12 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "whats_new": {
-  "date": "2026-12-06",
-  "text": "Gaza's media office says storms since 7 Nov damaged 103,630 tents; an 18-year-old was shot dead in an Israeli raid on Beit Fajjar. No Israeli response reported."
+  "date": "2026-12-07",
+  "text": "An Israeli strike on a Sheikh Radwan home in Gaza City killed two Palestinians on 6 Dec, Al-Shifa hospital said; KAN says a Hamas commander was targeted."
  },
  "instagram": {
   "hashtags": [

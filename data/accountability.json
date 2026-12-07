@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "figures": [
   {
    "fig": "170",
@@ -1258,8 +1258,8 @@
    "date": "2026-12-02",
    "power": "A local MLA and his son (alleged)",
    "head": "RTI activist shot dead; MLA's son arrested",
-   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and three others are in judicial custody; on 5 Dec a special court refused the MLA interim protection from arrest.",
-   "official": "The case has moved to the CID. The MLA's counsel alleges a political motive and says co-accused statements are inadmissible; the court sought objections by 8 Dec.",
+   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and others are in custody; the MLA, named in the FIR, was refused interim protection on 5 Dec and police in Pune and Karnataka are searching for him.",
+   "official": "The case has moved to the CID. The MLA's counsel alleges a political motive; the court sought objections by 8 Dec. Karnataka's Chief Minister says the government had no role in the FIR and will not interfere.",
    "steps": [
     {
      "step": "FIR and arrests",
@@ -1274,6 +1274,12 @@
      "note": "Bengaluru special court; objections due 8 Dec"
     },
     {
+     "step": "Police search for the MLA",
+     "status": "done",
+     "date": "2026-12-06",
+     "note": "Pune and Karnataka police; not traced yet"
+    },
+    {
      "step": "Chargesheet",
      "status": "open"
     },
@@ -1283,6 +1289,10 @@
     }
    ],
    "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece"
+    ],
     [
      "Bar & Bench",
      "https://www.barandbench.com/news/litigation/bengaluru-court-declines-interim-protection-from-arrest-to-bjp-mla-prabhu-chavan-in-rti-activist-murder-case"
@@ -1296,7 +1306,7 @@
      "https://www.prajavani.net/district/bidar/bidar-rti-activist-deepak-patil-murder-case-association-demands-mla-prabhu-chavan-arrest-4443398"
     ]
    ],
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   }
  ]
 }

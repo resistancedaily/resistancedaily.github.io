@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.93,
+   "lat": 21.49,
+   "sev": "orange",
+   "label": "Odisha"
+  },
+  {
+   "n": 2,
+   "lon": 77.42,
+   "lat": 18.25,
+   "sev": "grey",
+   "label": "Bidar"
+  },
+  {
+   "n": 3,
+   "lon": 77.59,
+   "lat": 12.98,
+   "sev": "grey",
+   "label": "Bengaluru"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 32.53,
+   "lat": 15.5,
+   "sev": "grey",
+   "label": "Sudan"
+  },
+  {
+   "n": 5,
+   "lon": 34.46,
+   "lat": 31.53,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 6,
+   "lon": 30.25,
+   "lat": 1.56,
+   "sev": "orange",
+   "label": "DR Congo"
+  },
+  {
+   "n": 7,
+   "lon": 100.63,
+   "lat": 4.23,
+   "sev": "grey",
+   "label": "Malaysia"
+  }
+ ]
+}

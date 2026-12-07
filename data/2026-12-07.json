@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-07",
+ "date_long": "Mon 7 Dec 2026",
+ "date_short": "Mon 7 Dec",
+ "window": "Sun 09:00 → Mon 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-07",
+ "items": [
+  {
+   "region": "india",
+   "place": "Simulia area, Baleshwar (Balasore) and Bhadrak districts, Odisha",
+   "short": "Odisha",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "35–41",
+   "figcap": "deaths",
+   "headline": "Spurious liquor kills 35–41 in Odisha",
+   "text": "Police count 41 deaths from spurious liquor in Baleshwar and Bhadrak; the state's official toll is 35. A retired High Court judge will hold a judicial probe; the main accused is absconding.",
+   "src": [
+    [
+     "OdishaBytes",
+     "https://odishabytes.com/simulia-hooch-tragedy-toll-rises-to-41-as-four-more-succumb-146-under-treatment/"
+    ],
+    [
+     "National Herald",
+     "https://www.nationalheraldindia.com/national/dealth-toll-in-odisha-hooch-tragedy-mounts-to-37-cm-orders-judicial-probe"
+    ],
+    [
+     "Sambad English",
+     "https://sambadenglish.com/latest-news/odisha-5-more-arrested-in-baleshwar-hooch-tragedy-12871225"
+    ]
+   ],
+   "local": [
+    [
+     "or",
+     "ETV Bharat Odia",
+     "https://www.etvbharat.com/or/state/odisha-police-destroyed-one-lakh-litres-of-illicit-liquor-many-people-arrested-statewide-crackdown-ors26120603628"
+    ]
+   ],
+   "lon": 86.93,
+   "lat": 21.49,
+   "photo": {
+    "src": "images/2026-12-07/balasore-street.webp",
+    "alt": "An evening street junction lined with tall trees, with an auto-rickshaw, motorbikes and a cyclist on the road.",
+    "caption": "A street in Azimabad, Balasore (Baleshwar) town, Odisha, in November 2026. File photo of the district town.",
+    "credit": "ᱤᱧ ᱢᱟᱛᱟᱞ / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_scene_at_Azimabad,_Balasore,_Odisha.jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized, a face blurred"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Aurad, Bidar district, Karnataka (search in Pune district, Maharashtra)",
+   "short": "Bidar",
+   "rights": [
+    "Life & safety",
+    "Expression",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "fig": "2 states",
+   "figcap": "police searching",
+   "headline": "Police in two states search for Aurad MLA",
+   "text": "Pune and Karnataka police are searching for Aurad's MLA, named in the FIR over RTI activist Deepak Patil's killing, after a court refused him interim protection. The Chief Minister said the government won't interfere.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece"
+    ]
+   ],
+   "lon": 77.42,
+   "lat": 18.25,
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "rights": [
+    "Due process",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "~1,000",
+   "figcap": "complaints this year",
+   "headline": "Karnataka police complaints body stalled by vacancies",
+   "text": "Karnataka's Police Complaints Authority, which examines custodial deaths and serious misconduct, cannot pass orders: its chair has been vacant since August despite nearly 1,000 complaints this year. No government response was reported.",
+   "src": [
+    [
+     "The New Indian Express",
+     "https://www.newindianexpress.com/states/karnataka/2026/Dec/07/key-posts-vacant-karnataka-police-complaints-authority-in-limbo"
+    ]
+   ],
+   "lon": 77.59,
+   "lat": 12.98,
+   "photo": {
+    "src": "images/2026-11-20/vidhana-soudha.webp",
+    "alt": "A large domed granite government building with columns and an Indian flag, behind a fenced lawn under a cloudy sky.",
+    "caption": "Vidhana Soudha, seat of Karnataka's government in Bengaluru, in 2019. File photo.",
+    "credit": "Moheen Reeyad / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Sudan (remarks at the Doha Forum, Qatar)",
+   "short": "Sudan",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "~10",
+   "figcap": "countries involved",
+   "headline": "UN chief: about 10 countries in Sudan's war",
+   "text": "UN Secretary-General Guterres told the Doha Forum about 10 countries are involved in Sudan's war, making mediation \"extremely difficult\". An ex-foreign minister warned all Sudan risks famine. No warring-party response was reported.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/doha-forum-un-s-g-warns-of-10-countries-meddling-in-sudan-war-amid-famine-fears"
+    ]
+   ],
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "lon": 32.53,
+   "lat": 15.5,
+   "photo": {
+    "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+    "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+    "caption": "Sudanese refugees carry aid supplies in Adré, eastern Chad, on 3 February 2026. The town had 40,000 people before the war and now hosts more than 180,000 refugees, the UK government says.",
+    "credit": "Russell Watkins / FCDO, via Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_Yvette_Cooper_meets_Sudanese_civil_war_refugees_in_Adr%C3%A9,_eastern_Chad_on_3_February_2026_-_6.jpg",
+    "kind": "event",
+    "year": "2026",
+    "changes": "resized, a child's face blurred"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Sheikh Radwan, Gaza City",
+   "short": "Gaza",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "1,746",
+   "figcap": "killed since truce",
+   "headline": "Strike on Gaza City home kills two",
+   "text": "An Israeli strike on a Sheikh Radwan home killed two Palestinians on 6 Dec, Al-Shifa hospital said. Gaza's media office counts 1,746 killed since the 2025 ceasefire. KAN says a Hamas commander was targeted.",
+   "src": [
+    [
+     "TRT World",
+     "https://www.trtworld.com/article/53d72612a947"
+    ],
+    [
+     "Al Jazeera (Arabic)",
+     "https://www.ajnet.me/news/2026/12/7/%d9%85%d8%b5%d8%af%d8%b1-%d8%a8%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d9%85%d8%b5%d8%a7%d8%a8%d9%88%d9%86"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al Jazeera",
+     "https://www.ajnet.me/news/2026/12/7/%d9%85%d8%b5%d8%af%d8%b1-%d8%a8%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d9%85%d8%b5%d8%a7%d8%a8%d9%88%d9%86"
+    ]
+   ],
+   "thread": "palestine",
+   "focus": "palestine",
+   "lon": 34.46,
+   "lat": 31.53,
+   "photo": {
+    "src": "images/2026-10-23/gaza-sheikh-radwan.webp",
+    "alt": "A dirt road between collapsed and badly damaged multi-storey buildings and piles of rubble.",
+    "caption": "Destroyed buildings in the Sheikh Radwan district of Gaza City, February 2025. File photo.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_5923.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Ituri, Haut-Uele and North Kivu, DR Congo",
+   "short": "DR Congo",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "6,000+",
+   "figcap": "Ebola deaths",
+   "headline": "Two Ebola supply workers killed in DR Congo",
+   "text": "Two men transporting Ebola supplies were killed in an armed attack, WHO chief Tedros said, warning violence could make the outbreak, with over 6,000 deaths, \"nearly impossible\" to contain. No government response was reported.",
+   "src": [
+    [
+     "AP via Hartford Courant",
+     "https://www.courant.com/2026/12/06/ebola-relief-supply-workers-killed-in-congo-armed-attack-who-chief-says/"
+    ]
+   ],
+   "lon": 30.25,
+   "lat": 1.56,
+   "photo": {
+    "src": "images/2026-11-15/irumu.webp",
+    "alt": "Red-roofed houses, fields and dirt roads seen from a small plane over green hills.",
+    "caption": "Houses in Irumu territory, Ituri, seen from the air in 2023. File photo of the territory.",
+    "credit": "Alfani Franck / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_A%C3%A9rienne_du_Territoire_d%27Irumu_(Ituri)_01.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Lumut naval base, Perak, Malaysia",
+   "short": "Malaysia",
+   "rights": [
+    "Detention",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "1,450",
+   "figcap": "to be deported",
+   "headline": "Malaysia to deport 1,450 more to Myanmar",
+   "text": "Malaysia planned to ship 1,450 Myanmar detainees home from Lumut on 7 Dec; HRW warns of torture and forced conscription. The Home Ministry says refugees and asylum seekers are excluded.",
+   "src": [
+    [
+     "Anadolu",
+     "https://www.aa.com.tr/en/asia-pacific/malaysia-expected-to-repatriate-another-1-450-burmese-nationals-to-myanmar/4149379"
+    ],
+    [
+     "Daily Excelsior",
+     "https://www.dailyexcelsior.com/malaysia-to-repatriate-1450-more-myanmar-nationals-amid-rights-concerns/"
+    ]
+   ],
+   "lon": 100.63,
+   "lat": 4.23,
+   "photo": {
+    "src": "images/2026-12-03/kuala-lumpur.webp",
+    "alt": "High-rise office towers and hotels of central Kuala Lumpur rise above low-rise buildings, trees and a cleared plot under a pale sky.",
+    "caption": "Central Kuala Lumpur, Malaysia's capital, in 2010. File photo of the city.",
+    "credit": "CEphoto, Uwe Aranas / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_City-view-from-Imperial-Sheraton-Hotel-01.jpg",
+    "kind": "file",
+    "year": "2010",
+    "changes": "resized"
+   },
+   "n": 7
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "UN chief Guterres says about 10 countries are involved in Sudan's war, making mediation \"extremely difficult\"; 50,000+ families fled Blue Nile in eight days.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}
