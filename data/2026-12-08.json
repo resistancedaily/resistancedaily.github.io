@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-08",
+ "date_long": "Tue 8 Dec 2026",
+ "date_short": "Tue 8 Dec",
+ "window": "Mon 09:00 → Tue 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-08",
+ "items": [
+  {
+   "region": "india",
+   "place": "Lucknow District Jail and KGMU hospital, Lucknow, Uttar Pradesh",
+   "short": "Lucknow",
+   "rights": [
+    "Due process & detention",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "17+",
+   "figcap": "months untried",
+   "headline": "Filmmaker held under UAPA dies in custody",
+   "text": "Documentary filmmaker Vishal Singh, 35, held under UAPA without trial since June 2025, died in custody on 7 Dec. The jailer says he had kidney disease and was on dialysis; rights groups allege inadequate care.",
+   "src": [
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097594/documentary-filmmaker-dies-in-lucknow-jail-after-over-a-year-in-detention-under-uapa"
+    ],
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/state/lucknow-jail-undertrial-documentary-filmmaker-vishal-singh-dies-at-kgmu-enn26120708139"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Aaj Tak",
+     "https://www.aajtak.in/uttar-pradesh/story/documentary-maker-vishal-singh-dies-in-lucknow-jail-arrested-by-nia-under-uapa-ntc-apdy-rptc-2716683-2026-12-07"
+    ]
+   ],
+   "lon": 80.92,
+   "lat": 26.87,
+   "photo": {
+    "src": "images/2026-12-08/kgmu-lucknow.webp",
+    "alt": "A large white domed hospital building behind palm trees, with a red car and people walking on the road in front.",
+    "caption": "A building of King George's Medical University (KGMU) in Lucknow, where Vishal Singh was being treated, in 2018. File photo.",
+    "credit": "Hopeoflight / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KGMU_BUILDING.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Satna airport land, Satna, Madhya Pradesh",
+   "short": "Satna",
+   "rights": [
+    "Land & livelihood",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "49",
+   "figcap": "houses razed",
+   "headline": "Houses razed on Satna airport land",
+   "text": "Authorities razed houses on Satna airport land on 7 Dec; Dainik Jagran counts 49. A protesting MLA was reportedly detained. The Chief Minister said no MLA was arrested and court orders will be followed.",
+   "src": [
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/cong-mla-climbs-onto-bulldozer-during-protest-party-stages-walkout-in-mp-house-over-his-detention/3120220/"
+    ],
+    [
+     "Dainik Jagran MPCG",
+     "https://english.dainikjagranmpcg.com/states/madhya-pradesh/satna-airport-land-encroachment-bulldozers-demolish-49-houses-congress-mla/article-49457"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "ETV Bharat (Hindi)",
+     "https://www.etvbharat.com/hi/state/satna-airport-land-encroachment-dispute-police-detained-congress-mla-demolished-homes-mps26120704490"
+    ]
+   ],
+   "lon": 80.83,
+   "lat": 24.57,
+   "photo": {
+    "src": "images/2026-12-08/satna-civil-lines.webp",
+    "alt": "A busy road junction seen from above, with cars, motorbikes and auto-rickshaws around a roundabout and low buildings behind.",
+    "caption": "Civil Line Square in Satna in 2020. File photo of the city.",
+    "credit": "The Banjara Man / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Satna_-_Civil_Line_Square_.jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Simulia area, Baleshwar (Balasore) and Bhadrak districts, Odisha",
+   "short": "Odisha",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "42",
+   "figcap": "deaths",
+   "headline": "Odisha spurious liquor toll rises to 42",
+   "text": "Deaths from spurious liquor in Baleshwar and Bhadrak rose to 42 on 7 Dec, official sources said; 76 people are still in hospital. The state has ordered a judicial probe.",
+   "src": [
+    [
+     "OrissaPOST (PTI)",
+     "https://www.orissapost.com/odisha-hooch-tragedy-toll-rises-to-42-as-bjds-baleshwar-bandh-disrupts-normal-life/"
+    ],
+    [
+     "National Herald",
+     "https://www.nationalheraldindia.com/national/dealth-toll-in-odisha-hooch-tragedy-mounts-to-37-cm-orders-judicial-probe"
+    ]
+   ],
+   "lon": 86.93,
+   "lat": 21.49,
+   "photo": {
+    "src": "images/2026-12-07/baleshwar-station.webp",
+    "alt": "A yellow station sign reading Baleshwar in Odia, Hindi and English on a platform, with travellers walking past and palm trees behind.",
+    "caption": "The name board at Balasore (Baleshwar) railway station, Odisha, in 2024. File photo of the district town.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Balasore_railway_station_in_Baleshwar,_Odisha_01.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized, faces blurred"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Aurad, Bidar district, Karnataka (search in Mumbai)",
+   "short": "Bidar",
+   "rights": [
+    "Life & safety",
+    "Expression",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "fig": "No. 3",
+   "figcap": "accused",
+   "headline": "CID issues lookout notice for Aurad MLA",
+   "text": "Karnataka's CID issued a lookout notice for MLA Prabhu Chavan, third accused in RTI activist Deepak Patil's killing; he is reportedly untraceable. No statement from him was reported.",
+   "src": [
+    [
+     "Vartha Bharati",
+     "https://english.varthabharati.in/karnataka/cid-issues-lookout-notice-against-bjp-mla-prabhu-chavan-in-deepak-patil-murder-case-2296828"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece"
+    ]
+   ],
+   "lon": 77.42,
+   "lat": 18.25,
+   "n": 4,
+   "photo": {
+    "src": "images/2026-12-08/aurad-town-panchayat.webp",
+    "alt": "A cream single-storey office building with a Kannada name board over its entrance, motorbikes parked in front and a few people standing outside.",
+    "caption": "The town panchayat office in Aurad, Bidar district, in 2021. File photo of the town.",
+    "credit": "Vishnu Panchal Aurad / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Town_Panchayat_office,_Aurad.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "cropped, faces blurred"
+   }
+  },
+  {
+   "region": "india",
+   "place": "Chennai, Tamil Nadu",
+   "short": "Chennai",
+   "rights": [
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "7",
+   "figcap": "days to reply",
+   "headline": "Panel asks censor board why \"Ambedkar\" was muted",
+   "text": "Tamil Nadu's SC/ST Commission gave the censor board seven days to explain why the name \"Ambedkar\" was muted in the film Makkal Kaavalan. Board sources say the makers accepted the cuts without seeking review.",
+   "src": [
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/tamil-nadu/tamil-nadu-scst-commission-asks-cbfc-to-explain-muting-of-ambedkar-in-makkal-kaavalan"
+    ],
+    [
+     "South First",
+     "https://thesouthfirst.com/tamilnadu/tn-sc-st-commission-issues-notice-to-cbfc-for-muting-ambedkar-in-makkal-kaavalan/"
+    ],
+    [
+     "Daily Thanthi",
+     "https://www.dailythanthi.com/cinema/cinemanews/makkal-kaavalan-film-did-not-avail-of-the-opportunity-to-seek-review-censor-board"
+    ]
+   ],
+   "local": [
+    [
+     "ta",
+     "Maalaimalar",
+     "https://www.maalaimalar.com/news/tamilnadu/makkal-kaavalan-film-issue-tamil-nadu-scst-commission-issues-notice-to-the-censor-board"
+    ]
+   ],
+   "lon": 80.27,
+   "lat": 13.08,
+   "n": 5
+  },
+  {
+   "region": "india",
+   "place": "Kohima Bench, Gauhati High Court, Nagaland (detention ordered in Mokokchung)",
+   "short": "Nagaland",
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "3 months",
+   "figcap": "detained",
+   "headline": "Court quashes NSA detention over language of grounds",
+   "text": "The High Court's Kohima bench quashed a National Security Act detention on 7 Dec: the grounds were in English, which the detainee doesn't understand. The state said it explained them orally in Nagamese.",
+   "src": [
+    [
+     "Morung Express",
+     "https://www.morungexpress.com/nagaland-hc-quashes-detention-order-over-procedural-violations"
+    ]
+   ],
+   "lon": 94.11,
+   "lat": 25.67,
+   "photo": {
+    "src": "images/2026-12-08/kohima-bench.webp",
+    "alt": "A white two-storey building with a red roof and red trim, a flagpole in front and forested hills behind.",
+    "caption": "The new building of the Gauhati High Court's Kohima Bench, Nagaland, in 2026. File photo.",
+    "credit": "Unknown author (Government of India) / Wikimedia Commons",
+    "licence": "GODL-India",
+    "licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Kohima_Bench,_Gauhati_High_Court.jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Bau locality, Blue Nile State, Sudan",
+   "short": "Blue Nile",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "fig": "257,000+",
+   "figcap": "displaced",
+   "headline": "Blue Nile displacement more than doubles",
+   "text": "IOM says 3,500–4,000 households fled Bau locality on 30 Nov; Blue Nile's displaced rose from about 120,000 in mid-October to over 257,000. The state's aid commissioner calls conditions \"extremely dire\".",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/idps-from-blue-niles-bau-living-in-dire-conditions"
+    ]
+   ],
+   "lon": 33.95,
+   "lat": 11.35,
+   "photo": {
+    "src": "images/2026-11-27/roseires-dam.webp",
+    "alt": "A long concrete dam with many spillway gates and construction cranes, beside a brown river and green trees.",
+    "caption": "The Roseires Dam on the Blue Nile at El Roseires, near Ed Damazin, in 2012. File photo of the area.",
+    "credit": "SimonChilly / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roseires_Dam.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "cropped"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Myanmar (UN Security Council briefing, New York)",
+   "short": "Myanmar",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "114",
+   "figcap": "airstrikes",
+   "headline": "UN: 114 airstrikes reportedly killed 80 in Myanmar",
+   "text": "The UN told the Security Council on 7 Dec it had reports of some 114 airstrikes across Myanmar from 20 to 28 Nov that reportedly killed 80 people. No military response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168947"
+    ]
+   ],
+   "lon": 96.13,
+   "lat": 19.76,
+   "photo": {
+    "src": "images/2026-11-03/mrauk-u.webp",
+    "alt": "Old stone temples and stupas among green trees and grass, with a few people and cows on a dirt path, under grey clouds.",
+    "caption": "Temples at Mrauk-U, Rakhine State, in 2017. File photo of the state.",
+    "credit": "Arezarni / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mrauk_U_Landscape.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Lumut naval base, Perak, Malaysia",
+   "short": "Malaysia",
+   "rights": [
+    "Due process & detention",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "1,450",
+   "figcap": "deported",
+   "headline": "Malaysia deports 1,450 detainees to Myanmar",
+   "text": "Malaysia sent 1,450 Myanmar detainees, including 33 children, home on Myanmar navy ships on 7 Dec. The ministry says consent was verified; the UN refugee agency and rights groups say returnees face persecution.",
+   "src": [
+    [
+     "AP via OPB",
+     "https://www.opb.org/article/2026/12/07/000001a2-50c3-de59-a7fa-7bcff5350000/"
+    ],
+    [
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2026/12/03/malaysia-thousands-face-deportation-to-myanmar"
+    ]
+   ],
+   "local": [
+    [
+     "ms",
+     "Free Malaysia Today",
+     "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/07/1-450-tahanan-myanmar-dihantar-pulang-dengan-kapal-dari-lumut"
+    ]
+   ],
+   "lon": 100.63,
+   "lat": 4.23,
+   "photo": {
+    "src": "images/2026-12-08/lumut-waterfront.webp",
+    "alt": "A wooden gazebo on a paved waterfront with trees, a railing and a red tanker ship on the water behind.",
+    "caption": "The waterfront at Lumut, Perak, in 2011. File photo of the town.",
+    "credit": "Marufish / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lumut_(6066042381).jpg",
+    "kind": "file",
+    "year": "2011",
+    "changes": "resized"
+   },
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "South Kivu and Rutshuru territory, North Kivu, DR Congo",
+   "short": "DR Congo",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "1,000s",
+   "figcap": "fled homes",
+   "headline": "UN inquiry warns of rising Kivu violence",
+   "text": "The UN Commission of Inquiry warned on 7 Dec of escalating violence in South Kivu and Rutshuru, citing killings, abductions and forced recruitment; thousands have fled. No government response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168945"
+    ]
+   ],
+   "lon": 29.45,
+   "lat": -1.18,
+   "photo": {
+    "src": "images/2026-11-27/lake-edward-shore.webp",
+    "alt": "An aerial view of wooden fishing boats pulled up on a sandy lake shore lined with green bushes.",
+    "caption": "Fishing boats on the shore of Lake Edward, North Kivu, in 2015. File photo of the area.",
+    "credit": "MONUSCO Photos / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fishermen_on_shores_of_lake_Edouard_-_North_Kivu_(20875758169).jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 10
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "Displacement in Blue Nile has more than doubled to over 257,000, IOM figures show; UN chief Guterres says about 10 countries are involved in the war.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}

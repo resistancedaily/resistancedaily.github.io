@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1835,6 +1835,54 @@
     ]
    ],
    "edition": "2026-12-06#13"
+  },
+  {
+   "id": "kohima-nsa-language",
+   "date": "2026-12-07",
+   "kind": "Courts",
+   "rights": [
+    "Detention",
+    "Due process"
+   ],
+   "place": "Kohima, Nagaland",
+   "fig": "3 months",
+   "figcap": "detained",
+   "headline": "Court quashes NSA detention over language",
+   "text": "The Gauhati High Court's Kohima bench quashed a National Security Act detention: grounds were given in English, which the detainee doesn't understand. It ordered his release unless he is needed in another case.",
+   "slide_head": "Detainee ordered freed",
+   "slide": "Court: grounds must be in a language he understands",
+   "src": [
+    [
+     "Morung Express",
+     "https://www.morungexpress.com/nagaland-hc-quashes-detention-order-over-procedural-violations"
+    ]
+   ],
+   "edition": "2026-12-08#6"
+  },
+  {
+   "id": "south-darfur-nutrition-screening",
+   "date": "2026-12-07",
+   "kind": "People helping people",
+   "rights": [
+    "Life & safety"
+   ],
+   "place": "South Darfur, Sudan",
+   "fig": "25,000",
+   "figcap": "children to screen",
+   "headline": "South Darfur screens children for malnutrition",
+   "text": "South Darfur's health ministry, with training help from the aid group Alight, began a five-day campaign to screen about 25,000 children for malnutrition and refer new cases for treatment.",
+   "slide_head": "Darfur screens children",
+   "slide": "Campaign aims to reach 25,000 children with care",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/south-darfur-launches-comprehensive-nutrition-screening-campaign"
+    ]
+   ],
+   "link": [
+    "Sudan Focus",
+    "focus/sudan-war.html"
+   ]
   }
  ]
 }

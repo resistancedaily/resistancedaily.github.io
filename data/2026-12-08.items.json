@@ -1,0 +1,76 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 80.92,
+   "lat": 26.87,
+   "sev": "orange",
+   "label": "Lucknow"
+  },
+  {
+   "n": 2,
+   "lon": 80.83,
+   "lat": 24.57,
+   "sev": "grey",
+   "label": "Satna"
+  },
+  {
+   "n": 3,
+   "lon": 86.93,
+   "lat": 21.49,
+   "sev": "orange",
+   "label": "Odisha"
+  },
+  {
+   "n": 4,
+   "lon": 77.42,
+   "lat": 18.25,
+   "sev": "grey",
+   "label": "Bidar"
+  },
+  {
+   "n": 5,
+   "lon": 80.27,
+   "lat": 13.08,
+   "sev": "grey",
+   "label": "Chennai"
+  },
+  {
+   "n": 6,
+   "lon": 94.11,
+   "lat": 25.67,
+   "sev": "grey",
+   "label": "Nagaland"
+  }
+ ],
+ "world": [
+  {
+   "n": 7,
+   "lon": 33.95,
+   "lat": 11.35,
+   "sev": "grey",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 8,
+   "lon": 96.13,
+   "lat": 19.76,
+   "sev": "orange",
+   "label": "Myanmar"
+  },
+  {
+   "n": 9,
+   "lon": 100.63,
+   "lat": 4.23,
+   "sev": "grey",
+   "label": "Malaysia"
+  },
+  {
+   "n": 10,
+   "lon": 29.45,
+   "lat": -1.18,
+   "sev": "grey",
+   "label": "DR Congo"
+  }
+ ]
+}

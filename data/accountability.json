@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "figures": [
   {
    "fig": "170",
@@ -1258,7 +1258,7 @@
    "date": "2026-12-02",
    "power": "A local MLA and his son (alleged)",
    "head": "RTI activist shot dead; MLA's son arrested",
-   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and others are in custody; the MLA, named in the FIR, was refused interim protection on 5 Dec and police in Pune and Karnataka are searching for him.",
+   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and others are in custody; the MLA, named in the FIR, was refused interim protection on 5 Dec, and the CID has issued a lookout notice for him.",
    "official": "The case has moved to the CID. The MLA's counsel alleges a political motive; the court sought objections by 8 Dec. Karnataka's Chief Minister says the government had no role in the FIR and will not interfere.",
    "steps": [
     {
@@ -1280,6 +1280,11 @@
      "note": "Pune and Karnataka police; not traced yet"
     },
     {
+     "step": "CID lookout notice",
+     "status": "done",
+     "note": "reported 8 Dec; MLA untraceable, suspected in Mumbai"
+    },
+    {
      "step": "Chargesheet",
      "status": "open"
     },
@@ -1289,6 +1294,10 @@
     }
    ],
    "src": [
+    [
+     "Vartha Bharati",
+     "https://english.varthabharati.in/karnataka/cid-issues-lookout-notice-against-bjp-mla-prabhu-chavan-in-deepak-patil-murder-case-2296828"
+    ],
     [
      "The Hindu",
      "https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece"
@@ -1306,7 +1315,7 @@
      "https://www.prajavani.net/district/bidar/bidar-rti-activist-deepak-patil-murder-case-association-demands-mla-prabhu-chavan-arrest-4443398"
     ]
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   }
  ]
 }
