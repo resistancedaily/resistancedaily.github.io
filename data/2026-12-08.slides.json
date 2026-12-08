@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Lucknow",
+   "Filmmaker held under UAPA dies in custody"
+  ],
+  [
+   "Odisha",
+   "Spurious liquor toll rises to 42"
+  ],
+  [
+   "Blue Nile, Sudan",
+   "Displacement more than doubles"
+  ],
+  [
+   "Myanmar",
+   "UN: 114 airstrikes in nine days"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "India · Due process",
+   "fig": "17+",
+   "figlab": "months held without trial",
+   "place": "Lucknow, Uttar Pradesh",
+   "head": "Filmmaker dies in custody",
+   "bullets": [
+    "Vishal Singh, 35, was held under UAPA since June 2025.",
+    "Rights groups allege he did not get adequate medical care.",
+    "The jailer says he had kidney disease and was on dialysis."
+   ],
+   "src": "Scroll · ETV Bharat"
+  },
+  {
+   "n": 3,
+   "label": "India · Life & safety",
+   "fig": "42",
+   "figlab": "deaths from spurious liquor",
+   "place": "Baleshwar & Bhadrak, Odisha",
+   "head": "Liquor toll rises to 42",
+   "bullets": [
+    "The toll rose to 42 on 7 Dec, official sources said.",
+    "76 people are still in hospital.",
+    "The state has ordered a judicial probe."
+   ],
+   "src": "OrissaPOST (PTI) · National Herald"
+  },
+  {
+   "n": 7,
+   "label": "Sudan's war",
+   "fig": "257,000+",
+   "figlab": "displaced in Blue Nile",
+   "place": "Bau, Blue Nile State, Sudan",
+   "head": "Displacement more than doubles",
+   "bullets": [
+    "IOM: 3,500–4,000 households fled Bau on 30 Nov.",
+    "Up from about 120,000 displaced in mid-October.",
+    "The state aid commissioner calls conditions \"extremely dire\"."
+   ],
+   "src": "Radio Tamazuj"
+  },
+  {
+   "n": 8,
+   "label": "World · Civilian harm",
+   "fig": "114",
+   "figlab": "airstrikes in nine days",
+   "place": "Myanmar",
+   "head": "UN: airstrikes reportedly killed 80",
+   "bullets": [
+    "The UN had reports of some 114 airstrikes from 20 to 28 Nov.",
+    "They reportedly killed 80 people across the country.",
+    "No military response was reported."
+   ],
+   "src": "UN News"
+  }
+ ]
+}
