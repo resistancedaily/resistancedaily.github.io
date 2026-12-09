@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Delhi", "Man held untried for 13 years seeks bail"],
+  ["South Kordofan, Sudan", "Village raids kill at least 14"],
+  ["DR Congo", "Ebola teams work under gunfire"],
+  ["Gaza City", "Wall falls on tents, killing a woman"]
+ ],
+ "stories": [
+  {"n": 1, "label": "India · Due process", "fig": "13 yrs 9 mo", "figlab": "held without trial", "place": "Supreme Court, New Delhi",
+   "head": "Undertrial seeks bail",
+   "bullets": ["A murder accused says he has been held 13 years and 9 months untried.", "The Chief Justice asked how that can be.", "Bail plea listed for Friday; no state response reported."],
+   "src": "LiveLaw"},
+  {"n": 4, "label": "Sudan's war", "fig": "14", "figlab": "civilians killed", "place": "West of Al-Abbasiya, South Kordofan",
+   "head": "Village raids kill 14",
+   "bullets": ["Raids on 7 Dec came a day after the army withdrew, local sources say.", "IOM: about 1,400 people fled.", "The RSF and SPLM-N have not responded."],
+   "src": "Darfur24"},
+  {"n": 6, "label": "World · Life & safety", "fig": "6,000+", "figlab": "Ebola deaths since May", "place": "Ituri & North Kivu, DR Congo",
+   "head": "Ebola care under gunfire",
+   "bullets": ["WHO: staff treat and bury patients \"sometimes under gunfire\".", "Two supply workers were killed near Biakato on 5–6 Dec.", "No government response was reported."],
+   "src": "UN News"},
+  {"n": 8, "label": "Palestine", "fig": "1.5M", "figlab": "in makeshift shelter", "place": "Eastern Gaza City",
+   "head": "Wall falls on tents",
+   "bullets": ["A wall collapsed onto tents of displaced people on 7 Dec.", "A woman was killed and five injured, medical sources said.", "About 1.5 million people in Gaza have only makeshift shelter."],
+   "src": "Times of Israel"}
+ ]
+}
