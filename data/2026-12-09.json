@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-09",
+ "date_long": "Wed 9 Dec 2026",
+ "date_short": "Wed 9 Dec",
+ "window": "Tue 09:00 → Wed 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-09",
+ "items": [
+  {
+   "region": "india",
+   "place": "Supreme Court of India, New Delhi",
+   "short": "Delhi",
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "13 yrs",
+   "figcap": "held untried",
+   "headline": "Man held untried for 13 years seeks bail",
+   "text": "A murder accused told the Supreme Court on 8 Dec he has been held untried for 13 years and 9 months. The Chief Justice listed his bail plea for Friday; no state response was reported.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/supreme-court-undertrial-murder-accused-moves-sc-seeking-bail-custody-of-over-13-years-9-months-cji-asks-how-can-that-be-561698"
+    ]
+   ],
+   "lon": 77.24,
+   "lat": 28.62,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, in 2019. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Lucknow, Uttar Pradesh (Supreme Court ruling, New Delhi)",
+   "short": "Lucknow",
+   "rights": [
+    "Expression",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "50+",
+   "figcap": "named on hoardings",
+   "headline": "Supreme Court questions \"banner culture\" naming protesters",
+   "text": "Closing UP's appeal on 8 Dec, the Supreme Court said hoardings naming 50+ people accused over 2019 anti-CAA protests affected their right to reputation. UP said it removed them under a 2020 High Court order.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/whats-this-banner-culture-supreme-court-disapproves-up-govts-posters-naming-caa-protesters-accused-of-rioting-561648"
+    ]
+   ],
+   "lon": 80.95,
+   "lat": 26.85,
+   "photo": {
+    "src": "images/2026-11-13/lucknow.webp",
+    "alt": "A red sandstone court building with domed towers, white trim and a sign in Hindi, behind trees.",
+    "caption": "The Allahabad High Court's Lucknow bench in 2013.",
+    "credit": "Ramesh Lalwani / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Court_Lucknow.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Thiruparankundram hill, Madurai, Tamil Nadu",
+   "short": "Madurai",
+   "rights": [
+    "Expression",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "10 Dec",
+   "figcap": "festival begins",
+   "headline": "Dargah says CRPF blocks festival preparations",
+   "text": "The Thiruparankundram hill dargah's committee told the Supreme Court the CRPF is blocking preparations for festivals that begin on 10 Dec, breaching the court's 27 Nov order. No CRPF response was reported.",
+   "src": [
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097616/tamil-nadu-amid-temple-lamp-row-dargah-committee-moves-sc-alleging-obstruction-by-crpf"
+    ]
+   ],
+   "lon": 78.07,
+   "lat": 9.88,
+   "photo": {
+    "src": "images/2026-11-15/madurai.webp",
+    "alt": "A city of low buildings and trees with four tall carved temple towers rising above the rooftops.",
+    "caption": "Madurai, with the towers of the Meenakshi temple, in 2006. File photo of the city.",
+    "credit": "Bernard Gagnon / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madurai,_India.jpg",
+    "kind": "file",
+    "year": "2006",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Villages west of Al-Abbasiya, South Kordofan, Sudan",
+   "short": "S. Kordofan",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "fig": "14",
+   "figcap": "civilians killed",
+   "headline": "Village raids in South Kordofan kill 14",
+   "text": "Raids attributed to the RSF and SPLM-N killed at least 14 civilians west of Al-Abbasiya on 7 Dec, local sources say; IOM says 1,400 people fled. Neither group has responded.",
+   "src": [
+    [
+     "Darfur24",
+     "https://darfur24.com/en/2026/12/08/rsf-splm-north-attack-kills-14-civilians-in-south-kordofan"
+    ]
+   ],
+   "lon": 31.33,
+   "lat": 12.17,
+   "photo": {
+    "src": "images/2026-11-21/kadugli.webp",
+    "alt": "An open dirt yard with storage containers, a truck and low buildings under a hazy sky.",
+    "caption": "A yard with storage buildings in Kadugli, capital of South Kordofan, in 2009. File photo of the state.",
+    "credit": "Michael Walsh / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ES-KO_WH,_Kadulgi,Sudan_-_panoramio.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "cropped"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Buram, South Darfur, Sudan",
+   "short": "Darfur",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "3",
+   "figcap": "women killed in Buram",
+   "headline": "Alarm over killings of women in Darfur",
+   "text": "Three women were killed by their husbands in one Buram neighbourhood, Radio Tamazuj reports, amid rising so-called honour killings across Darfur. No police or official response was reported.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/alarm-over-rising-honour-killings-of-females-in-darfur"
+    ]
+   ],
+   "lon": 25.16,
+   "lat": 10.82,
+   "photo": {
+    "src": "images/2026-10-28/nyala-market.webp",
+    "alt": "A street with a Sudapost sign over a gateway, small shops, parked cars and a few people walking on a sandy road.",
+    "caption": "A market street in Nyala, South Darfur, in 2012, before the war. File photo of the city.",
+    "credit": "Leovdvxxx / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nyala_market_street_and_post_office_2012_P1010331_608_kb.jpg",
+    "kind": "file",
+    "year": "2012"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Ituri and North Kivu (Nizi, Biakato, Beni), DR Congo",
+   "short": "DR Congo",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "6,000+",
+   "figcap": "Ebola deaths",
+   "headline": "Ebola teams work under gunfire in DR Congo",
+   "text": "WHO says Ebola staff in Ituri and North Kivu care for and bury patients \"sometimes under gunfire\"; two supply workers were killed near Biakato on 5–6 Dec. No government response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168959"
+    ]
+   ],
+   "lon": 29.47,
+   "lat": 0.49,
+   "photo": {
+    "src": "images/2026-10-19/mambasa-road.webp",
+    "alt": "Men push bicycles loaded with large sacks along a red dirt road through thick forest.",
+    "caption": "Traders push loaded bicycles on the forest road between Epulu and Mambasa, Ituri.",
+    "credit": "Radio Okapi / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Des_marchands_tolekistes_entre_Epulu_et_Mambasa,_2005.jpg",
+    "kind": "file",
+    "year": "2005",
+    "changes": ""
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Zaporizhzhia, Ukraine",
+   "short": "Ukraine",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "50,000",
+   "figcap": "children learn underground",
+   "headline": "Zaporizhzhia's children learn underground, UNICEF says",
+   "text": "UNICEF says 50,000 children in Zaporizhzhia learn underground as drone attacks have nearly doubled from last year; some communities lose power up to 20 hours a day. No government response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168957"
+    ]
+   ],
+   "lon": 35.14,
+   "lat": 47.84,
+   "photo": {
+    "src": "images/2026-11-04/komyshuvakha.webp",
+    "alt": "A single-storey public building with a red roof and flags, behind a fence and a road.",
+    "caption": "The public services centre in Komyshuvakha, Zaporizhzhia region, in 2025; the UN report cites the 2 Nov bombing of a school in the village. File photo.",
+    "credit": "Вадим Балачук / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:ЦНАП,_селище_Комишуваха.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Eastern Gaza City, Gaza",
+   "short": "Gaza",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "thread": "palestine",
+   "focus": "palestine",
+   "fig": "1.5M",
+   "figcap": "in makeshift shelter",
+   "headline": "Wall falls on Gaza tents, killing a woman",
+   "text": "A wall collapsed onto tents of displaced people in eastern Gaza City on 7 Dec, killing a woman and injuring five, medical sources said. About 1.5 million people in Gaza have only makeshift shelter.",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-08-2026/"
+    ]
+   ],
+   "lon": 34.47,
+   "lat": 31.51,
+   "photo": {
+    "src": "images/2026-10-19/gaza-deir-el-balah-tents.webp",
+    "alt": "People in dark clothing stand among plastic-sheet tents in heavy rain on muddy ground.",
+    "caption": "Flooded tents of displaced Palestinians after heavy rain in Deir el-Balah, Gaza, in 2025. File photo.",
+    "credit": "Ashraf Amra / UNRWA, via Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2025"
+   },
+   "n": 8
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "Raids on South Kordofan villages killed at least 14 civilians on 7 Dec; displacement in Blue Nile has more than doubled to over 257,000, IOM says.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}

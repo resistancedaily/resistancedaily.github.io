@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1882,6 +1882,50 @@
    "link": [
     "Sudan Focus",
     "focus/sudan-war.html"
+   ]
+  },
+  {
+   "id": "sc-up-banners-reputation",
+   "date": "2026-12-08",
+   "kind": "Courts",
+   "rights": [
+    "Expression",
+    "Due process & detention"
+   ],
+   "place": "Lucknow, Uttar Pradesh",
+   "fig": "50+",
+   "figcap": "named on hoardings",
+   "headline": "Court: naming protesters on hoardings hurts reputation",
+   "text": "The Supreme Court closed UP's appeal against a 2020 order to remove hoardings naming over 50 people accused over anti-CAA protests, saying they affected their right to reputation. UP says the banners are gone.",
+   "slide_head": "Protesters' names come down",
+   "slide": "Supreme Court: hoardings hurt the right to reputation",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/whats-this-banner-culture-supreme-court-disapproves-up-govts-posters-naming-caa-protesters-accused-of-rioting-561648"
+    ]
+   ],
+   "edition": "2026-12-09#2"
+  },
+  {
+   "id": "sc-bail-non-disclosure",
+   "date": "2026-12-08",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Ahmedabad, Gujarat",
+   "fig": "11 months",
+   "figcap": "in custody",
+   "headline": "Undisclosed past cases no rigid bar to bail",
+   "text": "The Supreme Court granted bail to a man held 11 months in an Ahmedabad cyber-fraud case, ruling non-disclosure of past cases is not a rigid ground for denial. His trial continues.",
+   "slide_head": "Bailed after 11 months",
+   "slide": "Not disclosing past cases is no rigid bar to bail",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687"
+    ]
    ]
   }
  ]

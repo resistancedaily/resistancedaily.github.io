@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "Displacement in Blue Nile has more than doubled to over 257,000, IOM figures show; UN chief Guterres says about 10 countries are involved in the war.",
- "updated": "2026-12-08",
+ "dek": "Raids on South Kordofan villages killed at least 14 civilians on 7 Dec; displacement in Blue Nile has more than doubled to over 257,000, IOM says.",
+ "updated": "2026-12-09",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -739,6 +739,16 @@
      "https://www.radiotamazuj.org/en/news/article/idps-from-blue-niles-bau-living-in-dire-conditions"
     ]
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Raids on Al-Qardard, Al-Labana and other villages west of Al-Abbasiya in South Kordofan killed at least 14 civilians on 7 December, local sources told Darfur24, a day after the army withdrew from the villages. Darfur24 attributed the attack to the RSF and SPLM-North; homes were burned and livestock looted. IOM's Displacement Tracking Matrix said about 1,400 people were displaced that day. Neither group has commented.",
+   "src": [
+    [
+     "Darfur24",
+     "https://darfur24.com/en/2026/12/08/rsf-splm-north-attack-kills-14-civilians-in-south-kordofan"
+    ]
+   ]
   }
  ],
  "official": {
@@ -841,7 +851,8 @@
   "2026-12-04",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "instagram": {
   "caption": "",
@@ -858,8 +869,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-08",
-  "text": "IOM: 3,500–4,000 households fled Bau, Blue Nile, on 30 Nov; the state's displaced rose to over 257,000. The aid commissioner calls conditions \"extremely dire\"."
+  "date": "2026-12-09",
+  "text": "Raids on villages west of Al-Abbasiya, South Kordofan, killed at least 14 civilians on 7 Dec, local sources say; IOM says 1,400 fled. The RSF and SPLM-N have not commented."
  },
  "summary": [
   {

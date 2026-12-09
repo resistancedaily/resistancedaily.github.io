@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "An Israeli strike on a Gaza City home killed two on 6 Dec; Gaza's media office counts 1,746 killed since the 2025 ceasefire.",
- "updated": "2026-12-07",
+ "dek": "A wall fell onto displacement tents in Gaza City on 7 Dec, killing a woman; OCHA says tens of thousands of families still need tents.",
+ "updated": "2026-12-09",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -732,6 +732,20 @@
      "https://www.ajnet.me/news/2026/12/7/%d9%85%d8%b5%d8%af%d8%b1-%d8%a8%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d9%85%d8%b5%d8%a7%d8%a8%d9%88%d9%86"
     ]
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "text": "A wall collapsed onto tents housing displaced people in eastern Gaza City on 7 December, killing a woman and injuring five people, Palestinian media reported, citing medical sources. About 1.5 million people in Gaza have only makeshift shelter. OCHA said tens of thousands of families still need tents and that over half the funding needed for winter shelter is missing.",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-08-2026/"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168951"
+    ]
+   ]
   }
  ],
  "official": {
@@ -851,11 +865,12 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-09"
  ],
  "whats_new": {
-  "date": "2026-12-07",
-  "text": "An Israeli strike on a Sheikh Radwan home in Gaza City killed two Palestinians on 6 Dec, Al-Shifa hospital said; KAN says a Hamas commander was targeted."
+  "date": "2026-12-09",
+  "text": "A wall fell onto tents of displaced people in eastern Gaza City on 7 Dec, killing a woman and injuring five, medical sources said. OCHA says tens of thousands of families still need tents."
  },
  "instagram": {
   "hashtags": [
