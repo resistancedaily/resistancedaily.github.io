@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["North Darfur, Sudan", "Drone strike on road kills 20"],
+  ["Jabalia, Gaza", "Drone strike on tents kills girl, man"],
+  ["Ukraine", "UN: civilian deaths up 76%"],
+  ["Malda, West Bengal", "Accused killed in police shooting"]
+ ],
+ "stories": [
+  {"n": 5, "label": "Sudan's war", "fig": "20", "figlab": "civilians killed", "place": "Kutum–Mellit road, North Darfur",
+   "head": "Drone hits civilian vehicles",
+   "bullets": ["Three vehicles carrying civilians and food were hit, a victims' group said.", "Women and children were among the dead.", "No side commented; the UN says drones endanger civilians."],
+   "src": "Radio Dabanga"},
+  {"n": 7, "label": "Palestine", "fig": "120,000+", "figlab": "tents flooded in a week", "place": "Halawa camp, Jabalia",
+   "head": "Drone strike on tents",
+   "bullets": ["A strike on 9 Dec killed a girl and a man, medics said.", "Storms flooded or damaged 120,000+ tents in a week.", "Israel's army said it was unaware of the incident."],
+   "src": "Al Jazeera · Times of Israel"},
+  {"n": 8, "label": "World · Civilian harm", "fig": "2,087", "figlab": "civilians killed, Jun–Nov", "place": "Government-held Ukraine",
+   "head": "Civilian deaths up 76%",
+   "bullets": ["UN rights office counts at least 2,087 killed in six months.", "Russian authorities report 427 killed in Russia (unverified).", "Neither government responded to the report."],
+   "src": "UN News"},
+  {"n": 1, "label": "India · Life & safety", "fig": "6th", "figlab": "such death since May", "place": "Sujapur, Malda",
+   "head": "Accused killed by police",
+   "bullets": ["Murder accused Noman Sheikh was shot during a weapons search on 9 Dec.", "Scroll counts six such deaths in Bengal since May.", "Police say he fired first; no inquiry was reported."],
+   "src": "Scroll"}
+ ]
+}
