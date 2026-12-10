@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "Raids on South Kordofan villages killed at least 14 civilians on 7 Dec; displacement in Blue Nile has more than doubled to over 257,000, IOM says.",
- "updated": "2026-12-09",
+ "dek": "A drone strike on a North Darfur road killed 20 civilians, a victims' group says; the US called on 9 Dec for an immediate 90-day ceasefire.",
+ "updated": "2026-12-10",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -749,6 +749,26 @@
      "https://darfur24.com/en/2026/12/08/rsf-splm-north-attack-kills-14-civilians-in-south-kordofan"
     ]
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "text": "A drone struck three commercial vehicles carrying civilians and food on the road from Kutum to Mellit in North Darfur, killing 20 people including women and children, the Darfur Victims Advocacy Organisation said. Radio Dabanga could not establish who carried out the attack. In East Darfur's Yassin locality, clashes between Birgid and Rizeigat communities killed at least 27 people and burned eight villages, a civil administration delegation said.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "text": "US Secretary of State Marco Rubio called on 9 December for an immediate 90-day ceasefire in Sudan, calling the war a \"proxy war\" and saying the parties \"walk away\" whenever talks advance. No response from the army or the RSF was reported. Between June and November 2026, 840 civilians were killed, nearly 520 of them by drones, according to UN figures cited by Al Jazeera.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+    ]
+   ]
   }
  ],
  "official": {
@@ -797,6 +817,10 @@
    [
     "Dabanga",
     "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+   ],
+   [
+    "Radio Dabanga",
+    "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
    ]
   ],
   "points": [
@@ -807,7 +831,8 @@
    "On the 15 November Abu Qalb strike, a spokesman for army-allied Special Operations Forces said his troops \"eliminated\" RSF positions in West Kordofan; the army made no statement on civilian deaths in the reports.",
    "Replying to Amnesty on 24 October, the RSF denied carrying out the El Obeid drone strikes, blamed the army and said it was considering an investigative committee.",
    "On the 22 November Khartoum strikes, an army source said the drones came from Ethiopia, which denies it; no RSF comment was reported.",
-   "On the 24 November Blue Nile drone strikes, the regional government and a civil society group blamed the RSF and SPLM-N; no response from either was reported."
+   "On the 24 November Blue Nile drone strikes, the regional government and a civil society group blamed the RSF and SPLM-N; no response from either was reported.",
+   "On the Kutum–Mellit drone strike and the US call for a 90-day ceasefire, no response from the army or the RSF was reported."
   ]
  },
  "editions": [
@@ -852,7 +877,8 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "instagram": {
   "caption": "",
@@ -869,8 +895,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-09",
-  "text": "Raids on villages west of Al-Abbasiya, South Kordofan, killed at least 14 civilians on 7 Dec, local sources say; IOM says 1,400 fled. The RSF and SPLM-N have not commented."
+  "date": "2026-12-10",
+  "text": "A drone strike on North Darfur's Kutum–Mellit road killed 20 civilians, a victims' group said; the US called for a 90-day ceasefire on 9 Dec. Neither the army nor the RSF responded."
  },
  "summary": [
   {

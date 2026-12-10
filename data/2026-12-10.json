@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-10",
+ "date_long": "Thu 10 Dec 2026",
+ "date_short": "Thu 10 Dec",
+ "window": "Wed 09:00 → Thu 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-10",
+ "items": [
+  {
+   "region": "india",
+   "place": "Sujapur, Malda district, West Bengal",
+   "short": "Malda",
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "orange",
+   "fig": "6th",
+   "figcap": "such death since May",
+   "headline": "Murder accused killed in Malda police shooting",
+   "text": "Police say murder accused Noman Sheikh fired at officers during a weapons search in Malda on 9 Dec and was shot in self-defence. Scroll counts six such deaths in Bengal since May; no inquiry reported.",
+   "src": [
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097634/bengal-man-accused-of-murder-killed-in-gunfight-with-police-sixth-case-since-bjp-came-to-power"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "Bartaman Patrika",
+     "https://bartamanpatrika.com/news/another-encounter-in-west-bengal-nowman-sk-dies-in-clash-with-police-in-malda-double-murder-case"
+    ]
+   ],
+   "lon": 88.07,
+   "lat": 24.93,
+   "photo": {
+    "src": "images/2026-11-27/malda-aerial.webp",
+    "alt": "An aerial view of a dense town of low and mid-rise buildings, trees and a few roads under a hazy sky.",
+    "caption": "An aerial view of Malda town, West Bengal, in 2018. File photo.",
+    "credit": "Chiranjit Halder / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malda_City_Skyline.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Hyderabad, Telangana",
+   "short": "Hyderabad",
+   "rights": [
+    "Expression",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "14 days",
+   "figcap": "judicial custody",
+   "headline": "Held over \"circus\" post; terror charge dropped",
+   "text": "Hyderabad police arrested BRS social media aide Konatham Dileep over posts calling an Army display \"a circus\"; he is in 14-day custody. Police dropped a cyber-terrorism charge as \"invoked by mistake\" but sought other charges.",
+   "src": [
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/telangana/telangana-cyber-terrorism-charges-against-kontham-dileep-others-dropped-in-circus-comment"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097639/telangana-brs-leader-held-for-allegedly-calling-army-performance-at-government-summit-a-circus"
+    ]
+   ],
+   "local": [
+    [
+     "te",
+     "Andhra Jyothy",
+     "https://www.andhrajyothy.com/2026/telangana/hyderabad/konatham-dileep-14-day-remand-indian-army-social-media-posts-hyderabad-1583883.html"
+    ]
+   ],
+   "lon": 78.47,
+   "lat": 17.38,
+   "photo": {
+    "src": "images/2026-11-17/hyderabad-old-city.webp",
+    "alt": "An old stone fountain at a junction, with a tall arched gateway and shopfronts on a street behind.",
+    "caption": "A street in Hyderabad's Old City leading to Charminar, in 2020. File photo of the area.",
+    "credit": "Ashok Vootla / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Road_leading_to_Charminar.jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Thiruparankundram hill, Madurai, Tamil Nadu (Supreme Court, New Delhi)",
+   "short": "Madurai",
+   "rights": [
+    "Expression",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "26 Dec",
+   "figcap": "sandalwood procession",
+   "headline": "Court to allow dargah's Urs; flag ruling pending",
+   "text": "The Supreme Court said on 9 Dec it will allow the Thiruparankundram dargah's annual Urs but barred renovation. Orders on the disputed flag site, which Hindu petitioners oppose, are due 10 Dec.",
+   "src": [
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/tamil-nadu/thiruparankundram-dargah-sc-allows-urs-reserves-verdict-on-flag-hoisting"
+    ],
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/tamil-nadu/supreme-court-indicates-it-will-allow-urs-at-sikandar-badushah-dargah-will-pass-orders-on-december-10-4247637"
+    ]
+   ],
+   "local": [
+    [
+     "ta",
+     "Dinamalar",
+     "https://www.dinamalar.com/news/latest-tamil-news/santhanakoodu-allowed-at-sikandar-dargah-important-order-today-regarding-the-hoisting-of-the-flag/4399290"
+    ]
+   ],
+   "lon": 78.07,
+   "lat": 9.88,
+   "photo": {
+    "src": "images/2026-11-16/madurai-temple.webp",
+    "alt": "A painted temple ceiling in red, blue and gold above carved stone pillars with lion figures.",
+    "caption": "A temple ceiling and carved pillars in Madurai, in 2011. File photo of the city.",
+    "credit": "Emmanuel DYAN / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madurai,_Tamil_Nadu,_India_(8198824909).jpg",
+    "kind": "file",
+    "year": "2011",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Aurad, Bidar district (special court, Bengaluru), Karnataka",
+   "short": "Bidar",
+   "rights": [
+    "Life & safety",
+    "Expression",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "thread": "accountability",
+   "fig": "11 Dec",
+   "figcap": "bail order due",
+   "headline": "Accused MLA still untraced; bail order Friday",
+   "text": "The CID told a Bengaluru court that Aurad MLA Prabhu Chauhan, accused in RTI activist Deepak Patil's killing, is absconding. His counsel calls cited letters fabricated; the bail order is due 11 Dec.",
+   "src": [
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/state/karnataka-rti-activist-deepak-patil-murder-cid-opposes-anticipatory-bail-as-bjp-mla-prabhu-chauhan-remains-untraced-enn26120901111"
+    ]
+   ],
+   "lon": 77.42,
+   "lat": 18.25,
+   "photo": {
+    "src": "images/2026-12-08/aurad-town-panchayat.webp",
+    "alt": "A cream single-storey office building with a Kannada name board over its entrance, motorbikes parked in front and a few people standing outside.",
+    "caption": "The town panchayat office in Aurad, Bidar district, in 2021. File photo of the town.",
+    "credit": "Vishnu Panchal Aurad / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Town_Panchayat_office,_Aurad.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "cropped, faces blurred"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Kutum–Mellit road, North Darfur, Sudan",
+   "short": "N. Darfur",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "fig": "20",
+   "figcap": "civilians killed",
+   "headline": "Drone strike on Darfur road kills 20",
+   "text": "A drone hit three vehicles carrying civilians and food on North Darfur's Kutum–Mellit road, killing 20, including women and children, a victims' group said. No side commented; the UN says drone attacks endanger civilians.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/ar/news/article/%D9%85%D9%82%D8%AA%D9%84-%D9%86%D8%AD%D9%88-20-%D9%85%D8%AF%D9%86%D9%8A%D8%A7%D9%8B-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AB%D9%84%D8%A7%D8%AB-%D8%B9%D8%B1%D8%A8%D8%A7%D8%AA"
+    ]
+   ],
+   "lon": 25.1,
+   "lat": 14.15,
+   "photo": {
+    "src": "images/2026-10-27/el-fasher-aerial.webp",
+    "alt": "Rows of low houses and walled compounds on sandy ground, seen from the air.",
+    "caption": "El Fasher, capital of North Darfur, seen from the air in 2010. File photo of the state.",
+    "credit": "Fraktion DIE LINKE. im Bundestag / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Fasher_in_Darfur_(5412964762).jpg",
+    "kind": "file",
+    "year": "2010"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Yassin locality, East Darfur, Sudan",
+   "short": "E. Darfur",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "thread": "sudan-war",
+   "fig": "27",
+   "figcap": "killed in clashes",
+   "headline": "Clashes in East Darfur kill 27",
+   "text": "Fighting between Birgid and Rizeigat communities in Yassin killed at least 27 and burned eight villages, a civil administration delegation said; no aid had reached the displaced. Local leaders say the area has calmed.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+    ]
+   ],
+   "lon": 25.06,
+   "lat": 11.28,
+   "photo": {
+    "src": "images/2026-10-19/darfur-camp.webp",
+    "alt": "Makeshift shelters of sticks, cloth and plastic on dry red ground under a blue sky.",
+    "caption": "Makeshift shelters at a transit camp near Nyala, South Darfur, in 2005. File photo of Darfur.",
+    "credit": "USAID / Wikimedia Commons",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg",
+    "kind": "file",
+    "year": "2005",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Halawa camp, Jabalia, northern Gaza",
+   "short": "Gaza",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "thread": "palestine",
+   "focus": "palestine",
+   "fig": "120,000+",
+   "figcap": "tents flooded in a week",
+   "headline": "Drone strike on Jabalia tents kills girl, man",
+   "text": "An Israeli drone strike on Jabalia's Halawa tent camp killed a girl and a man on 9 Dec, medics said; 120,000+ tents flooded in a week. Israel's army said it was unaware of the incident.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-09-2026/"
+    ]
+   ],
+   "lon": 34.49,
+   "lat": 31.53,
+   "photo": {
+    "src": "images/2026-11-15/jabalia.webp",
+    "alt": "Flattened concrete buildings and heaps of rubble under a blue sky, with damaged tower blocks behind.",
+    "caption": "Destroyed buildings in Jabaliya camp, northern Gaza, in October 2024. File photo.",
+    "credit": "Hussein Jaber / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:Destruction_caused_by_Israeli_bombing_of_Jabalia_camp,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Ukraine (UN human rights report, Geneva)",
+   "short": "Ukraine",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "2,087",
+   "figcap": "civilians killed, Jun–Nov",
+   "headline": "UN: Ukraine civilian deaths up 76%",
+   "text": "The UN rights office says at least 2,087 civilians were killed in government-held Ukraine from June to November, up 76% on 2025. Russian authorities report 427 killed in Russia; neither government responded.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168969"
+    ]
+   ],
+   "lon": 30.52,
+   "lat": 50.45,
+   "photo": {
+    "src": "images/2026-11-04/komyshuvakha.webp",
+    "alt": "A single-storey public building with a red roof and flags, behind a fence and a road.",
+    "caption": "The public services centre in Komyshuvakha, Zaporizhzhia region, in 2025; the UN report cites the 2 Nov bombing of a school in the village. File photo.",
+    "credit": "Вадим Балачук / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:ЦНАП,_селище_Комишуваха.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 8
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "A drone strike on a North Darfur road killed 20 civilians, a victims' group says; the US called on 9 Dec for an immediate 90-day ceasefire.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}

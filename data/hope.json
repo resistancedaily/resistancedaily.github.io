@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1927,6 +1927,29 @@
      "https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687"
     ]
    ]
+  },
+  {
+   "id": "thiruparankundram-urs-allowed",
+   "date": "2026-12-09",
+   "kind": "Courts",
+   "rights": [
+    "Expression",
+    "Assembly"
+   ],
+   "place": "Thiruparankundram, Madurai, Tamil Nadu",
+   "fig": "Urs",
+   "figcap": "to be allowed",
+   "headline": "Court says dargah's Urs can go ahead",
+   "text": "The Supreme Court said it will allow the Thiruparankundram dargah's annual Urs festival. It barred renovation and reserved orders on the disputed flag site; Hindu petitioners object to that site.",
+   "slide_head": "Festival to go ahead",
+   "slide": "Supreme Court says Madurai dargah's Urs will be allowed",
+   "src": [
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/tamil-nadu/thiruparankundram-dargah-sc-allows-urs-reserves-verdict-on-flag-hoisting"
+    ]
+   ],
+   "edition": "2026-12-10#3"
   }
  ]
 }

@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A wall fell onto displacement tents in Gaza City on 7 Dec, killing a woman; OCHA says tens of thousands of families still need tents.",
- "updated": "2026-12-09",
+ "dek": "A drone strike on Jabalia tents killed a girl and a man on 9 Dec; more than 120,000 tents flooded or damaged in a week of storms.",
+ "updated": "2026-12-10",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -746,6 +746,20 @@
      "https://news.un.org/en/story/2026/12/1168951"
     ]
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "text": "An Israeli drone dropped bombs on the Halawa tent camp in Jabalia on 9 December, killing a girl and a 35-year-old man, Wafa and medics reported; Israel's military said it was unaware of the incident. On the storm's eighth day, civil defence said more than 120,000 tents had been flooded or damaged in a week. The health ministry says 1,749 Palestinians have been killed since the ceasefire.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-09-2026/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -815,7 +829,8 @@
    "On the 21 November Gaza City van strike, the military said it hit Islamic Jihad operatives posing as aid workers.",
    "On the 22 November settler arson near Ramallah, the foreign minister condemned a \"handful of extremists\"; police are investigating. No comment on the al-Mawasi strike was reported.",
    "On the 25 November Shati strike, Israel's military said Mohammed Abu al-Ouf was a \"terrorist\" eliminated \"to remove the threat he posed\".",
-   "No Israeli response was reported to WHO's 4 Dec meningitis figures or to the reported death of a detainee in the Negev prison."
+   "No Israeli response was reported to WHO's 4 Dec meningitis figures or to the reported death of a detainee in the Negev prison.",
+   "On the 9 December Jabalia drone strike, Israel's military said it was unaware of the incident."
   ]
  },
  "editions": [
@@ -866,11 +881,12 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "whats_new": {
-  "date": "2026-12-09",
-  "text": "A wall fell onto tents of displaced people in eastern Gaza City on 7 Dec, killing a woman and injuring five, medical sources said. OCHA says tens of thousands of families still need tents."
+  "date": "2026-12-10",
+  "text": "A drone strike on Jabalia's Halawa tent camp killed a girl and a man on 9 Dec, medics said; Israel's army said it was unaware of it. 120,000+ tents flooded in a week."
  },
  "instagram": {
   "hashtags": [

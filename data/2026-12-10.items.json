@@ -1,0 +1,62 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 88.07,
+   "lat": 24.93,
+   "sev": "orange",
+   "label": "Malda"
+  },
+  {
+   "n": 2,
+   "lon": 78.47,
+   "lat": 17.38,
+   "sev": "grey",
+   "label": "Hyderabad"
+  },
+  {
+   "n": 3,
+   "lon": 78.07,
+   "lat": 9.88,
+   "sev": "grey",
+   "label": "Madurai"
+  },
+  {
+   "n": 4,
+   "lon": 77.42,
+   "lat": 18.25,
+   "sev": "grey",
+   "label": "Bidar"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 25.1,
+   "lat": 14.15,
+   "sev": "orange",
+   "label": "N. Darfur"
+  },
+  {
+   "n": 6,
+   "lon": 25.06,
+   "lat": 11.28,
+   "sev": "orange",
+   "label": "E. Darfur"
+  },
+  {
+   "n": 7,
+   "lon": 34.49,
+   "lat": 31.53,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 8,
+   "lon": 30.52,
+   "lat": 50.45,
+   "sev": "orange",
+   "label": "Ukraine"
+  }
+ ]
+}
