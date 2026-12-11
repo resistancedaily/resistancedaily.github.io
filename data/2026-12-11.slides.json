@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["South Sudan", "Record 8.7 million face hunger"],
+  ["Gaza City", "Storm-hit buildings collapse, 4 dead"],
+  ["Amritsar, Punjab", "Jailed MLA found dead in cell"],
+  ["New Delhi", "About 50 detained at rights-day march"]
+ ],
+ "stories": [
+  {"n": 8, "label": "World · Hunger", "fig": "8.7M", "figlab": "face crisis hunger or worse", "place": "South Sudan",
+   "head": "Record hunger forecast",
+   "bullets": ["58% of people analysed, April–July 2027, UN agencies say.", "Eight areas in five counties risk famine.", "No government response was reported."],
+   "src": "UN News"},
+  {"n": 7, "label": "Palestine", "fig": "4", "figlab": "killed in collapses", "place": "Gaza City",
+   "head": "Buildings collapse in rain",
+   "bullets": ["Two women and two children died; 14 were hurt.", "UN says Israeli limits on 65% of Gaza hamper evacuations.", "Israel did not comment."],
+   "src": "UN News"},
+  {"n": 4, "label": "Accountability Watch", "fig": "1", "figlab": "death in jail custody", "place": "Amritsar Central Jail",
+   "head": "Jailed MLA found dead",
+   "bullets": ["Laljit Singh Bhullar, held since March, was found hanging on 10 Dec.", "His wife alleges murder; a judge-led inquiry began.", "Police say the circumstances point to suicide."],
+   "src": "ThePrint (PTI) · ANI"},
+  {"n": 1, "label": "Protest in Delhi", "fig": "~50", "figlab": "detained at a march", "place": "Mandi House, New Delhi",
+   "head": "Human Rights Day march stopped",
+   "bullets": ["Marchers opposed the delimitation bill and voter-roll revision.", "All were released; an FIR names AISA's Neha Bora.", "Police said no permission was sought."],
+   "src": "The Wire · The Tribune"}
+ ]
+}
