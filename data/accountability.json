@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "figures": [
   {
    "fig": "170",
@@ -129,6 +129,14 @@
    "src": [
     "Indian Masterminds",
     "https://indianmasterminds.com/news/mohan-yadav-surpasses-sunderlal-patwa-tenure-record-madhya-pradesh-250715/"
+   ]
+  },
+  "Punjab": {
+   "cm": "Bhagwant Mann",
+   "party": "AAP",
+   "src": [
+    "Indian Masterminds",
+    "https://indianmasterminds.com/news/bhagwant-mann-dedicates-267-aam-aadmi-clinics-punjab-255308/"
    ]
   }
  },
@@ -1326,6 +1334,52 @@
     ]
    ],
    "checked": "2026-12-10"
+  },
+  {
+   "id": "amritsar-jail-mla-death",
+   "kind": "Custody",
+   "state": "Punjab",
+   "place": "Amritsar Central Jail, Punjab",
+   "date": "2026-12-10",
+   "power": "Jail administration",
+   "head": "Jailed MLA found dead; judicial inquiry ordered",
+   "text": "Patti MLA Laljit Singh Bhullar, in custody since March in an abetment-of-suicide case, was found hanging in his cell at Amritsar Central Jail on 10 Dec. His wife alleges he was killed by the jail administration and tortured in jail.",
+   "official": "A senior police officer said the circumstances point to suicide. The Punjab government ordered an inquiry by a sitting judge, which has begun in Amritsar. No jail staff action has been reported.",
+   "steps": [
+    {
+     "step": "Judicial inquiry ordered",
+     "status": "done",
+     "date": "2026-12-10",
+     "note": "sitting judge, Amritsar"
+    },
+    {
+     "step": "Post-mortem report",
+     "status": "open"
+    },
+    {
+     "step": "Inquiry report",
+     "status": "open"
+    },
+    {
+     "step": "Action on staff",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/laljit-bhullars-death-punjab-govt-orders-judicial-inquiry-by-sitting-judge/3123321/"
+    ],
+    [
+     "ANI",
+     "https://www.aninews.in/news/national/general-news/punjab-govt-orders-judicial-inquiry-by-sitting-judge-into-laljit-singh-bhullars-death-by-suicide-case-in-amritsar-jail20261210175420/"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097663/punjab-aap-mla-dies-allegedly-by-suicide-in-prison"
+    ]
+   ],
+   "checked": "2026-12-11"
   }
  ]
 }

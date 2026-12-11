@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A drone strike on Jabalia tents killed a girl and a man on 9 Dec; more than 120,000 tents flooded or damaged in a week of storms.",
- "updated": "2026-12-10",
+ "dek": "Storm-damaged buildings collapsed in Gaza City, killing two women and two children, the UN said; Israeli access limits hamper evacuations.",
+ "updated": "2026-12-11",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -760,6 +760,16 @@
      "https://www.timesofisrael.com/liveblog-december-09-2026/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Six structures, including three war-damaged buildings, collapsed in Gaza City in heavy rain from the night of 9 December, killing two women and two children and injuring 14, the UN said. OCHA warned of more deaths and said Israeli restrictions on access to 65 per cent of Gaza, including higher ground, hamper evacuations. No Israeli comment was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168981"
+    ]
+   ]
   }
  ],
  "official": {
@@ -882,11 +892,12 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "whats_new": {
-  "date": "2026-12-10",
-  "text": "A drone strike on Jabalia's Halawa tent camp killed a girl and a man on 9 Dec, medics said; Israel's army said it was unaware of it. 120,000+ tents flooded in a week."
+  "date": "2026-12-11",
+  "text": "Two women and two children were killed and 14 hurt as storm-damaged buildings collapsed in Gaza City, the UN said on 10 Dec; it says Israeli access limits hamper evacuations. Israel did not comment."
  },
  "instagram": {
   "hashtags": [

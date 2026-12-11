@@ -1,0 +1,69 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.23,
+   "lat": 28.63,
+   "sev": "grey",
+   "label": "Delhi"
+  },
+  {
+   "n": 2,
+   "lon": 77.39,
+   "lat": 28.54,
+   "sev": "grey",
+   "label": "Noida"
+  },
+  {
+   "n": 3,
+   "lon": 78.07,
+   "lat": 9.88,
+   "sev": "grey",
+   "label": "Madurai"
+  },
+  {
+   "n": 4,
+   "lon": 74.87,
+   "lat": 31.63,
+   "sev": "orange",
+   "label": "Amritsar"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 30.22,
+   "lat": 13.18,
+   "sev": "orange",
+   "label": "Sudan"
+  },
+  {
+   "n": 6,
+   "lon": 24.05,
+   "lat": 12.95,
+   "sev": "grey",
+   "label": "Jebel Marra"
+  },
+  {
+   "n": 7,
+   "lon": 34.46,
+   "lat": 31.52,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 8,
+   "lon": 31.58,
+   "lat": 4.85,
+   "sev": "orange",
+   "label": "South Sudan"
+  },
+  {
+   "n": 9,
+   "lon": 35.5,
+   "lat": 33.89,
+   "sev": "grey",
+   "label": "Lebanon / US"
+  }
+ ]
+}

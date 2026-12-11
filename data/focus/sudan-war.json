@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A drone strike on a North Darfur road killed 20 civilians, a victims' group says; the US called on 9 Dec for an immediate 90-day ceasefire.",
- "updated": "2026-12-10",
+ "dek": "A new report says both sides use starvation as a weapon, citing 94 attacks on infrastructure in the El Fasher siege; the US called for a 90-day ceasefire on 9 Dec.",
+ "updated": "2026-12-11",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -769,6 +769,16 @@
      "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
     ]
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "text": "A Centre for Information Resilience report published on 10 December says Sudan's warring parties use siege tactics, attacks on essential infrastructure and aid restrictions to cut civilians off from food, water, fuel and medicine. It documented 94 attacks on critical infrastructure during the RSF siege of El Fasher and found both the army and the RSF attacked, looted or obstructed aid convoys. Neither side's response was reported.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
+    ]
+   ]
   }
  ],
  "official": {
@@ -878,7 +888,8 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "instagram": {
   "caption": "",
@@ -895,8 +906,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-10",
-  "text": "A drone strike on North Darfur's Kutum–Mellit road killed 20 civilians, a victims' group said; the US called for a 90-day ceasefire on 9 Dec. Neither the army nor the RSF responded."
+  "date": "2026-12-11",
+  "text": "A Centre for Information Resilience report documents 94 attacks on infrastructure in the RSF siege of El Fasher and says both the army and the RSF obstructed aid. Neither side responded."
  },
  "summary": [
   {

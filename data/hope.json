@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1950,6 +1950,29 @@
     ]
    ],
    "edition": "2026-12-10#3"
+  },
+  {
+   "id": "satyam-verma-nsa-quashed",
+   "date": "2026-12-10",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention",
+    "Expression"
+   ],
+   "place": "Allahabad High Court, Uttar Pradesh",
+   "fig": "₹10 lakh",
+   "figcap": "compensation ordered",
+   "headline": "Journalist's NSA detention quashed",
+   "text": "The Allahabad High Court quashed journalist Satyam Verma's NSA detention, ordered ₹10 lakh compensation and told the state to withdraw the Noida DM's NSA powers. He remains jailed in other FIRs.",
+   "slide_head": "Detention quashed",
+   "slide": "Court voids journalist's NSA detention, orders ₹10 lakh",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/allahabad-hc-quashes-satyam-verma-nsa-detention-compensation-561970"
+    ]
+   ],
+   "edition": "2026-12-11#2"
   }
  ]
 }

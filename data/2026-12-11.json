@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-11",
+ "date_long": "Fri 11 Dec 2026",
+ "date_short": "Fri 11 Dec",
+ "window": "Thu 09:00 → Fri 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-11",
+ "items": [
+  {
+   "region": "india",
+   "place": "Mandi House and Barakhamba Road, New Delhi",
+   "short": "Delhi",
+   "rights": [
+    "Assembly",
+    "Expression"
+   ],
+   "sev": "grey",
+   "thread": "jantar-mantar",
+   "fig": "~50",
+   "figcap": "detained",
+   "headline": "About 50 detained at Human Rights Day march",
+   "text": "Delhi Police detained about 50 people at a 10 Dec march against the delimitation bill and voter-roll revision; all were released and an FIR names AISA's Neha Bora. Police said no permission was sought.",
+   "src": [
+    [
+     "The Wire",
+     "https://m.thewire.in/article/rights/neha-bora-anjali-bhardwaj-among-scores-of-activists-detained-at-human-rights-day-protest"
+    ],
+    [
+     "The Tribune",
+     "https://tribuneindia.com/news/delhi/protests-on-human-rights-day-nearly-50-detained-aisa-chief-bora-booked"
+    ]
+   ],
+   "lon": 77.23,
+   "lat": 28.63,
+   "photo": {
+    "src": "images/2026-10-24/barakhamba-road.webp",
+    "alt": "A wide tree-lined road with cars and an auto-rickshaw crossing a zebra crossing.",
+    "caption": "Barakhamba Road in central New Delhi, in 2022. File photo of Central Delhi.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barakhamba_Road_in_New_Delhi_04.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "cropped"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Noida (Allahabad High Court, Prayagraj), Uttar Pradesh",
+   "short": "Noida",
+   "rights": [
+    "Due process & detention",
+    "Expression"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "₹10 lakh",
+   "figcap": "compensation",
+   "headline": "Court quashes journalist's NSA detention",
+   "text": "The Allahabad High Court quashed journalist Satyam Verma's NSA detention over Noida's April workers' protest, ordered ₹10 lakh compensation and told the state to withdraw the Noida DM's NSA powers. Other cases keep him jailed.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/allahabad-hc-quashes-satyam-verma-nsa-detention-compensation-561970"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097681/noida-workers-protest-journalists-detention-quashed-hc-tells-up-not-to-let-dm-pass-nsa-orders"
+    ]
+   ],
+   "lon": 77.39,
+   "lat": 28.54,
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court in Prayagraj, in 2009. File photo.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Thiruparankundram hill, Madurai, Tamil Nadu (Supreme Court, New Delhi)",
+   "short": "Madurai",
+   "rights": [
+    "Expression",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "thread": "thiruparankundram",
+   "fig": "38 m",
+   "figcap": "tree to pillar (ASI)",
+   "headline": "Court bars dargah flag at disputed tree",
+   "text": "The Supreme Court allowed the dargah's Urs but barred its flag at the disputed tree, allowing one inside under CRPF. The dargah says faith requires the old site; temple petitioners call the tree temple land.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/supreme-court-bars-thiruparankundram-dargah-from-hoisting-flag-at-tree-for-urs-festival-561947"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097673/supreme-court-bars-madurai-dargah-from-hoisting-flag-at-disputed-site-amid-temple-row"
+    ]
+   ],
+   "lon": 78.07,
+   "lat": 9.88,
+   "photo": {
+    "src": "images/2026-12-11/thiruparankundram.webp",
+    "alt": "A huge bare granite hill rises behind a colourful carved temple tower and rooftops.",
+    "caption": "Thiruparankundram hill and the Murugan temple tower, Madurai, in 2014. File photo.",
+    "credit": "Mani chiral / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thiruparankundram_Murugan_temple_and_rock_hill.jpg",
+    "kind": "file",
+    "year": "2014",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Amritsar Central Jail, Punjab",
+   "short": "Amritsar",
+   "rights": [
+    "Life & safety",
+    "Due process & detention",
+    "Accountability Watch"
+   ],
+   "sev": "orange",
+   "thread": "accountability",
+   "fig": "1",
+   "figcap": "death in jail",
+   "headline": "Jailed Punjab MLA found dead in cell",
+   "text": "Patti MLA Laljit Singh Bhullar, held since March in an abetment-of-suicide case, was found hanging in Amritsar jail on 10 Dec. Police say it points to suicide; his wife alleges murder. A judge-led inquiry began.",
+   "src": [
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/laljit-bhullars-death-punjab-govt-orders-judicial-inquiry-by-sitting-judge/3123321/"
+    ],
+    [
+     "ANI",
+     "https://www.aninews.in/news/national/general-news/punjab-govt-orders-judicial-inquiry-by-sitting-judge-into-laljit-singh-bhullars-death-by-suicide-case-in-amritsar-jail20261210175420/"
+    ]
+   ],
+   "lon": 74.87,
+   "lat": 31.63,
+   "photo": {
+    "src": "images/2026-12-11/amritsar-street.webp",
+    "alt": "A narrow, crowded market lane with shops, hanging wires and signboards; a man in a black turban rides a scooter in front.",
+    "caption": "A market lane in Amritsar, Punjab, in 2014. File photo of the city.",
+    "credit": "Adam Jones / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_Scene_-_Amritsar_-_Punjab_-_India_-_02_(12675287593).jpg",
+    "kind": "file",
+    "year": "2014",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Darfur and Kordofan, Sudan (report by the Centre for Information Resilience)",
+   "short": "Sudan",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "fig": "94",
+   "figcap": "attacks on infrastructure",
+   "headline": "Report: starvation used as weapon in Sudan",
+   "text": "The Centre for Information Resilience documented 94 attacks on infrastructure during the RSF siege of El Fasher and found both the army and RSF obstructed aid. Neither side responded.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
+    ]
+   ],
+   "lon": 30.22,
+   "lat": 13.18,
+   "photo": {
+    "src": "images/2026-11-11/el-obeid.webp",
+    "alt": "A wide view over a busy market with low roofs, vehicles and crowds.",
+    "caption": "The market in El Obeid, North Kordofan, in 2006; Amnesty says a strike hit near the main market in August. File photo.",
+    "credit": "Mohsin Elfaki (محسن الفكي) / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B61.jpg",
+    "kind": "file",
+    "year": "2006",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Nertiti, Jebel Marra, Central Darfur, Sudan",
+   "short": "Jebel Marra",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "thread": "sudan-war",
+   "fig": "6,613",
+   "figcap": "families in one camp",
+   "headline": "Displaced in Jebel Marra short of food, water",
+   "text": "More than 6,613 displaced families in Nertiti's southern camp lack food, safe water and medicine, a displaced people's group said. No official response was reported; the group asks UN agencies for help.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/idps-face-dire-humanitarian-conditions-in-sudans-jebel-marra"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/ar/news/article/%d9%85%d9%86%d8%b3%d9%82%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-6613-%d8%a3%d8%b3%d8%b1%d8%a9-%d8%aa%d8%b9%d9%8a%d8%b4-%d9%81%d9%8a-%d8%b8%d8%b1%d9%88%d9%81-%d8%a5%d9%86%d8%b3"
+    ]
+   ],
+   "lon": 24.05,
+   "lat": 12.95,
+   "photo": {
+    "src": "images/2026-12-11/nertiti.webp",
+    "alt": "A still blue pond reflecting a grassy hill with scattered trees, a dead tree standing in the water.",
+    "caption": "A hill and reservoir at the entrance to Nertiti, Jebel Marra, in 2023. File photo of the area.",
+    "credit": "Wlyeldeen Abkar / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84_%D9%86%D9%8A%D8%B1%D8%AA%D9%8A%D8%AA%D9%8A.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Gaza City, Gaza",
+   "short": "Gaza",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "thread": "palestine",
+   "focus": "palestine",
+   "fig": "4",
+   "figcap": "killed in collapses",
+   "headline": "Storm-hit buildings collapse in Gaza City",
+   "text": "Two women and two children died as six structures collapsed in Gaza City in heavy rain, the UN said, adding that Israeli limits on 65% of Gaza hamper evacuations. Israel did not comment.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168981"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al Jazeera Arabic",
+     "https://www.aljazeera.net/news/2026/12/10/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85"
+    ]
+   ],
+   "lon": 34.46,
+   "lat": 31.52,
+   "photo": {
+    "src": "images/2026-10-23/gaza-sheikh-radwan.webp",
+    "alt": "A dirt road between collapsed and badly damaged multi-storey buildings and piles of rubble.",
+    "caption": "Destroyed buildings in the Sheikh Radwan district of Gaza City, February 2025. File photo.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_5923.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "cropped"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "South Sudan (IPC report, Juba)",
+   "short": "South Sudan",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "8.7M",
+   "figcap": "face severe hunger",
+   "headline": "Record 8.7 million face hunger in South Sudan",
+   "text": "A record 8.7 million people, 58% of those analysed, face crisis hunger or worse from April to July 2027, UN agencies said; five counties risk famine. No government response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168980"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/ar/news/article/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d9%85%d9%85%d9%8a-8-7-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b4%d8%ae%d8%b5-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a"
+    ]
+   ],
+   "lon": 31.58,
+   "lat": 4.85,
+   "photo": {
+    "src": "images/2026-11-26/juba-aerial.webp",
+    "alt": "A wide view over low-rise buildings and tin roofs of a city stretching to a hazy horizon.",
+    "caption": "Juba, South Sudan's capital, seen from above in 2018. File photo.",
+    "credit": "Umar sheriff habibullah / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_JUBA,_SOUTH_SUDAN.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "United States (Lebanese nationals)",
+   "short": "Lebanon / US",
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "~11,000",
+   "figcap": "Lebanese eligible",
+   "headline": "US ends protected status for Lebanese",
+   "text": "The US is ending Temporary Protected Status for Lebanese nationals in 60 days; about 11,000 were eligible. DHS says Lebanon no longer meets the criteria; critics cite Israel's continuing operations in the south.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion"
+    ]
+   ],
+   "lon": 35.5,
+   "lat": 33.89,
+   "photo": {
+    "src": "images/2026-12-01/beirut.webp",
+    "alt": "A wide multi-lane road with traffic running between tall city buildings and palm trees.",
+    "caption": "Central Beirut, seen from the port area, in 2008. File photo of Lebanon's capital.",
+    "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "resized"
+   },
+   "n": 9
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "A new report says both sides use starvation as a weapon, citing 94 attacks on infrastructure in the El Fasher siege; the US called for a 90-day ceasefire on 9 Dec.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}
