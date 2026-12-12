@@ -1,0 +1,76 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.52,
+   "lat": 17.91,
+   "sev": "grey",
+   "label": "Bidar"
+  },
+  {
+   "n": 2,
+   "lon": 74.5,
+   "lat": 15.85,
+   "sev": "grey",
+   "label": "Karnataka"
+  },
+  {
+   "n": 3,
+   "lon": 75.34,
+   "lat": 19.0,
+   "sev": "orange",
+   "label": "Maharashtra"
+  },
+  {
+   "n": 4,
+   "lon": 93.94,
+   "lat": 24.82,
+   "sev": "grey",
+   "label": "Manipur"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 34.46,
+   "lat": 31.5,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 6,
+   "lon": 35.14,
+   "lat": 47.84,
+   "sev": "orange",
+   "label": "Zaporizhzhia"
+  },
+  {
+   "n": 7,
+   "lon": 29.47,
+   "lat": 0.49,
+   "sev": "orange",
+   "label": "DR Congo"
+  },
+  {
+   "n": 8,
+   "lon": -87.95,
+   "lat": 43.08,
+   "sev": "orange",
+   "label": "Milwaukee"
+  },
+  {
+   "n": 9,
+   "lon": 29.65,
+   "lat": 12.05,
+   "sev": "orange",
+   "label": "Dilling"
+  },
+  {
+   "n": 10,
+   "lon": -72.4,
+   "lat": 18.54,
+   "sev": "grey",
+   "label": "Haiti"
+  }
+ ]
+}

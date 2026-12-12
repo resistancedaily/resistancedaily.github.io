@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A new report says both sides use starvation as a weapon, citing 94 attacks on infrastructure in the El Fasher siege; the US called for a 90-day ceasefire on 9 Dec.",
- "updated": "2026-12-11",
+ "dek": "Shelling killed three people in Dilling on 11 Dec, local sources said; the UN Security Council renewed Darfur-only sanctions for two months.",
+ "updated": "2026-12-12",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -779,10 +779,24 @@
      "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
     ]
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Shelling of Dilling, South Kordofan, on 11 December killed three people and wounded three, most of them women and children, local sources told Darfur24; they blamed the RSF, and no response from the RSF, the SPLM-N or the army was reported. The same day the UN Security Council unanimously renewed the Sudan sanctions regime for two months, to 12 February 2027, keeping the arms embargo limited to Darfur after members disagreed on widening it; Sudan's UN envoy welcomed the renewal but opposed any expansion.",
+   "src": [
+    [
+     "Darfur24",
+     "https://darfur24.com/en/2026/12/11/shelling-kills-three-civilians-in-dilling-south-kordofan/"
+    ],
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months"
+    ]
+   ]
   }
  ],
  "official": {
-  "text": "Army chief Abdel Fattah al-Burhan rejects negotiations and says the “military option” will continue until the RSF is removed from Sudan. The RSF has repeatedly denied widespread killings in Darfur; its leader, Mohamed Hamdan Dagalo, has acknowledged abuses by his fighters but disputed their scale, and the RSF and its allies have formed a parallel government in areas they hold. The RSF did not respond to AP's request for comment on the UN's El Fasher findings. Asked about the Centre for Information Resilience's findings on sexual violence, neither the RSF nor the army responded to Al Jazeera; both have previously denied such abuses. Sudan's government accuses Ethiopia of involvement in drone attacks on infrastructure; Ethiopia had no immediate comment, and the RSF generally does not comment. The army did not respond to CPJ about the Article 51 amendment. On the Abu Qalb strike of 15 November, a spokesman for the army-allied Special Operations Forces said his troops had \"eliminated\" RSF positions in West Kordofan. Replying to Amnesty International on 24 October, the RSF denied responsibility for nine drone strikes on El Obeid and blamed the army. On the 22 November Khartoum drone strikes, a Sudanese army source said the drones were launched from Ethiopia; Ethiopia has denied allowing such attacks, and no RSF comment was reported. On the 24 November drone strikes on Ed Damazin and El Roseires, Blue Nile's government blamed the RSF and SPLM-N; no response from them was reported.",
+  "text": "Army chief Abdel Fattah al-Burhan rejects negotiations and says the “military option” will continue until the RSF is removed from Sudan. The RSF has repeatedly denied widespread killings in Darfur; its leader, Mohamed Hamdan Dagalo, has acknowledged abuses by his fighters but disputed their scale, and the RSF and its allies have formed a parallel government in areas they hold. The RSF did not respond to AP's request for comment on the UN's El Fasher findings. Asked about the Centre for Information Resilience's findings on sexual violence, neither the RSF nor the army responded to Al Jazeera; both have previously denied such abuses. Sudan's government accuses Ethiopia of involvement in drone attacks on infrastructure; Ethiopia had no immediate comment, and the RSF generally does not comment. The army did not respond to CPJ about the Article 51 amendment. On the Abu Qalb strike of 15 November, a spokesman for the army-allied Special Operations Forces said his troops had \"eliminated\" RSF positions in West Kordofan. Replying to Amnesty International on 24 October, the RSF denied responsibility for nine drone strikes on El Obeid and blamed the army. On the 22 November Khartoum drone strikes, a Sudanese army source said the drones were launched from Ethiopia; Ethiopia has denied allowing such attacks, and no RSF comment was reported. On the 24 November drone strikes on Ed Damazin and El Roseires, Blue Nile's government blamed the RSF and SPLM-N; no response from them was reported. On the 11 December Dilling shelling, no RSF response was reported; Sudan's UN envoy welcomed the sanctions renewal but opposed widening it beyond Darfur.",
   "src": [
    [
     "Al Jazeera",
@@ -842,7 +856,8 @@
    "Replying to Amnesty on 24 October, the RSF denied carrying out the El Obeid drone strikes, blamed the army and said it was considering an investigative committee.",
    "On the 22 November Khartoum strikes, an army source said the drones came from Ethiopia, which denies it; no RSF comment was reported.",
    "On the 24 November Blue Nile drone strikes, the regional government and a civil society group blamed the RSF and SPLM-N; no response from either was reported.",
-   "On the Kutum–Mellit drone strike and the US call for a 90-day ceasefire, no response from the army or the RSF was reported."
+   "On the Kutum–Mellit drone strike and the US call for a 90-day ceasefire, no response from the army or the RSF was reported.",
+   "On the 11 December Dilling shelling, no RSF, SPLM-N or army response was reported; Sudan's UN envoy welcomed the sanctions renewal but opposed widening the embargo beyond Darfur."
   ]
  },
  "editions": [
@@ -889,7 +904,8 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "instagram": {
   "caption": "",
@@ -906,8 +922,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-11",
-  "text": "A Centre for Information Resilience report documents 94 attacks on infrastructure in the RSF siege of El Fasher and says both the army and the RSF obstructed aid. Neither side responded."
+  "date": "2026-12-12",
+  "text": "Shelling of Dilling, South Kordofan, killed three on 11 Dec; locals blamed the RSF, which did not comment. The UN Security Council renewed Sudan sanctions for two months, embargo still Darfur-only."
  },
  "summary": [
   {

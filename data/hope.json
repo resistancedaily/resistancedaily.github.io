@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -1973,6 +1973,40 @@
     ]
    ],
    "edition": "2026-12-11#2"
+  },
+  {
+   "id": "bidar-mla-bail-rejected",
+   "date": "2026-12-11",
+   "kind": "Accountability",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Special court, Bengaluru, Karnataka",
+   "fig": "Bail",
+   "figcap": "refused to accused MLA",
+   "headline": "Court refuses bail to MLA in activist's murder",
+   "text": "A Bengaluru special court rejected MLA Prabhu Chavan's anticipatory bail in RTI activist Deepak Patil's killing, citing a serious conspiracy allegation. He says he was not at the scene; the trial is yet to begin.",
+   "slide_head": "No bail for accused MLA",
+   "slide": "Court says custodial questioning needed in activist murder",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/news-updates/prabhu-chavan-anticipatory-bail-rti-activist-murder-case-ram-temple-562232"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-12/bidar-city.webp",
+    "alt": "A road winds downhill past an old stone wall towards a wide, flat town under a grey sky.",
+    "caption": "A view over Bidar from near the fort, in 2019. File photo of the district town.",
+    "credit": "MANISHA BASAK1988 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_city_view_of_bidar.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "edition": "2026-12-12#1"
   }
  ]
 }

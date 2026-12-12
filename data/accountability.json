@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "figures": [
   {
    "fig": "170",
@@ -705,7 +705,8 @@
     },
     {
      "step": "FIR registered",
-     "status": "open"
+     "status": "unknown",
+     "note": "not reported by 12 Dec"
     },
     {
      "step": "Next hearing",
@@ -719,7 +720,7 @@
      "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-io-inserted-arrest-reasons-fir-unlawful-arrest-557542"
     ]
    ],
-   "checked": "2026-11-06"
+   "checked": "2026-12-12"
   },
   {
    "id": "shaheen-bagh-domestic-worker",
@@ -1266,8 +1267,8 @@
    "date": "2026-12-02",
    "power": "A local MLA and his son (alleged)",
    "head": "RTI activist shot dead; MLA's son arrested",
-   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and others are in custody; the MLA, named in the FIR, is untraced, and the CID opposes his anticipatory bail plea (order due 11 Dec).",
-   "official": "The case has moved to the CID. The MLA's counsel alleges a political motive; the court sought objections by 8 Dec. Karnataka's Chief Minister says the government had no role in the FIR and will not interfere.",
+   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and three others are in custody; on 11 Dec a special court rejected the MLA's anticipatory bail, saying custodial interrogation is needed.",
+   "official": "The case is with the CID, which opposed bail citing risks to witnesses and evidence. The MLA's counsel says he was at the legislature's winter session, not the scene. Karnataka's Chief Minister says the government had no role in the FIR and will not interfere.",
    "steps": [
     {
      "step": "FIR and arrests",
@@ -1299,6 +1300,12 @@
      "note": "MLA absconding; order reserved to 11 Dec"
     },
     {
+     "step": "Anticipatory bail rejected",
+     "status": "done",
+     "date": "2026-12-11",
+     "note": "special court: custodial interrogation needed"
+    },
+    {
      "step": "Chargesheet",
      "status": "open"
     },
@@ -1308,6 +1315,14 @@
     }
    ],
    "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/news-updates/prabhu-chavan-anticipatory-bail-rti-activist-murder-case-ram-temple-562232"
+    ],
+    [
+     "ETV Bharat Kannada",
+     "https://www.etvbharat.com/kn/state/rti-activist-deepak-patil-murder-mla-prabhu-chavan-anticipatory-bail-plea-dismissed-kas26121103125"
+    ],
     [
      "ETV Bharat",
      "https://www.etvbharat.com/en/state/karnataka-rti-activist-deepak-patil-murder-cid-opposes-anticipatory-bail-as-bjp-mla-prabhu-chauhan-remains-untraced-enn26120901111"
@@ -1333,7 +1348,7 @@
      "https://www.prajavani.net/district/bidar/bidar-rti-activist-deepak-patil-murder-case-association-demands-mla-prabhu-chavan-arrest-4443398"
     ]
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-12"
   },
   {
    "id": "amritsar-jail-mla-death",
