@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Zaporizhzhia, Ukraine", "Strikes on two buses kill 25–26"],
+  ["Maharashtra", "1,216 farmer suicides in six months"],
+  ["Gaza and West Bank", "Ten Palestinians killed in a day"],
+  ["Bidar, Karnataka", "Court denies MLA bail in murder case"]
+ ],
+ "stories": [
+  {"n": 6, "label": "World · Ukraine", "fig": "25–26", "figlab": "killed on two buses", "place": "Zaporizhzhia",
+   "head": "Buses hit in Zaporizhzhia",
+   "bullets": ["A municipal bus and a minibus were struck on 11 Dec, officials said.", "Dozens more were injured.", "No Russian comment on the buses was reported."],
+   "src": "Kyiv Independent · LIGA.net"},
+  {"n": 3, "label": "India · Livelihood", "fig": "1,216", "figlab": "farmer suicides, Jan–Jun", "place": "Maharashtra",
+   "head": "Farm deaths told to legislature",
+   "bullets": ["Reports cite debt and crop failure.", "Drought is declared in 316 of 358 talukas.", "Figure given by the state agriculture minister."],
+   "src": "Scroll"},
+  {"n": 5, "label": "Palestine", "fig": "10", "figlab": "killed in one day", "place": "Gaza and near Ramallah",
+   "head": "Strikes across Gaza",
+   "bullets": ["Nine killed in Gaza, including a couple in a Zeitoun tent.", "A man was shot dead near Ramallah, health sources said.", "No Israeli military comment was reported."],
+   "src": "Al Jazeera · Al-Araby Al-Jadeed"},
+  {"n": 1, "label": "Accountability Watch", "fig": "4", "figlab": "accused in custody", "place": "Bidar, Karnataka",
+   "head": "No bail for accused MLA",
+   "bullets": ["RTI activist Deepak Patil was shot dead on 2 Dec.", "Court says custodial questioning of the MLA is needed.", "His counsel says he was not at the scene."],
+   "src": "LiveLaw · Deccan Chronicle"}
+ ]
+}
