@@ -1,0 +1,111 @@
+{
+ "cover": [
+  [
+   "Delhi",
+   "Umar Khalid: bail hearing set for 16 Dec"
+  ],
+  [
+   "Uttar Pradesh",
+   "Satyam Verma: NSA quashed, still held"
+  ],
+  [
+   "Hong Kong",
+   "Jimmy Lai turns 79 in solitary"
+  ],
+  [
+   "Tunisia",
+   "Zied el-Heni: hunger strike from 10 Dec"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 101,
+   "label": "Still waiting · India · Due process",
+   "fig": "2,282",
+   "figlab": "days held, trial not begun",
+   "place": "Delhi",
+   "head": "Umar Khalid",
+   "bullets": [
+    "Student activist held since 13 Sep 2020 under the UAPA.",
+    "A three-judge Supreme Court bench hears his bail plea on 16 Dec.",
+    "Delhi Police allege he helped plan the 2020 riots."
+   ],
+   "src": "LiveLaw · Siasat",
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, which hears Umar Khalid's bail plea on 16 Dec. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019"
+   }
+  },
+  {
+   "n": 102,
+   "label": "Still waiting · India · Press freedom",
+   "fig": "240",
+   "figlab": "days held",
+   "place": "Noida / Lucknow, UP",
+   "head": "Satyam Verma",
+   "bullets": [
+    "Journalist held since 17 Apr over Noida protest FIRs.",
+    "High Court quashed his NSA detention on 10 Dec, ordering ₹10 lakh compensation.",
+    "UP Police allege a 'significant role' in violence; no release reported."
+   ],
+   "src": "LawChakra · Free Press Journal · The Quint",
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court in Prayagraj, which quashed Satyam Verma's NSA detention on 10 Dec, in 2009. File photo.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009"
+   }
+  },
+  {
+   "n": 103,
+   "label": "Still waiting · World · Press freedom",
+   "fig": "2,173",
+   "figlab": "days held",
+   "place": "Hong Kong",
+   "head": "Jimmy Lai",
+   "bullets": [
+    "Publisher, serving 20 years under the national security law.",
+    "Turned 79 in solitary confinement on 8 Dec, RSF says.",
+    "Hong Kong says there are no complaints about his medical care."
+   ],
+   "src": "RSF · Telegraph · Amnesty",
+   "photo": {
+    "src": "images/2026-11-05/hk-high-court.webp",
+    "alt": "A white concrete court building signed 'The High Court' at the foot of tall glass towers, beside a road.",
+    "caption": "The High Court Building in Admiralty, Hong Kong, in April 2026. File photo.",
+    "credit": "LN9267 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_High_Court_14-04-2026.jpg",
+    "kind": "file",
+    "year": "2026"
+   }
+  },
+  {
+   "n": 104,
+   "label": "Still waiting · World · Press freedom",
+   "fig": "233",
+   "figlab": "days held",
+   "place": "Tunis, Tunisia",
+   "head": "Zied el-Heni",
+   "bullets": [
+    "Journalist serving five years, incl. four on terrorism-related charges.",
+    "He announced a protest hunger strike from 10 Dec in a prison letter.",
+    "No official Tunisian response reported."
+   ],
+   "src": "CPJ · Kapitalis · Al-Araby"
+  }
+ ]
+}
