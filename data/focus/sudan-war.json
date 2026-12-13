@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "Shelling killed three people in Dilling on 11 Dec, local sources said; the UN Security Council renewed Darfur-only sanctions for two months.",
- "updated": "2026-12-12",
+ "dek": "A drone strike on a vehicle in South Darfur killed 14 civilians on 10 Dec, local sources said; the UN Security Council renewed Darfur-only sanctions for two months.",
+ "updated": "2026-12-13",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -793,6 +793,20 @@
      "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months"
     ]
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "text": "On the evening of 10 December a drone struck a commercial vehicle travelling from Kafia towards Buram in Al-Radom locality, South Darfur, killing 14 people and wounding six, local sources told Darfur24. The sources believe the drone belonged to the Sudanese army; this has not been independently confirmed, and no army or RSF response was reported. Communications cuts prevented updates on the wounded.",
+   "src": [
+    [
+     "Darfur24 (Arabic)",
+     "https://darfur24.com/2026/12/12/%d9%85%d9%82%d8%aa%d9%84-14-%d9%85%d8%af%d9%86%d9%8a%d9%8b%d8%a7-%d8%a8%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a9-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%af%d8%a7%d8%b1%d9%81%d9%88%d8%b1/"
+    ],
+    [
+     "AFREEQUE",
+     "https://afreeque.com/en/news/drone-kills-14-civilians-in-south-darfur"
+    ]
+   ]
   }
  ],
  "official": {
@@ -905,7 +919,8 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "instagram": {
   "caption": "",
@@ -922,8 +937,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-12",
-  "text": "Shelling of Dilling, South Kordofan, killed three on 11 Dec; locals blamed the RSF, which did not comment. The UN Security Council renewed Sudan sanctions for two months, embargo still Darfur-only."
+  "date": "2026-12-13",
+  "text": "A drone strike on a commercial vehicle in Al-Radom, South Darfur, killed 14 and wounded six on 10 Dec, local sources said; they blame the army, unconfirmed, and no side commented."
  },
  "summary": [
   {

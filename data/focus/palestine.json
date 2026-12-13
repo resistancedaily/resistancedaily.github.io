@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "Israeli strikes killed nine people in Gaza and troops killed a man near Ramallah on 11 Dec, Palestinian health sources said; Israel did not comment.",
- "updated": "2026-12-12",
+ "dek": "A strike in Khan Younis on 12 Dec killed a couple whose baby was delivered alive; Israel says it struck Hamas operatives. Tolls reported range from 4 to 15.",
+ "updated": "2026-12-13",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -784,6 +784,20 @@
      "https://www.alaraby.co.uk/politics/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
     ]
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "text": "On 12 December a strike west of Khan Younis killed Tawfiq Abu Moussa and his pregnant wife Rawiya, Nasser Hospital said; doctors delivered their baby by emergency caesarean, and he was on a ventilator in very critical condition. Civil defence counted four killed that day; AFP reported at least 15 killed since dawn on 11 December. Israel's military said it had struck four Hamas operatives overnight.",
+   "src": [
+    [
+     "France 24 (AFP)",
+     "https://www.france24.com/en/live-news/20261212-israeli-strikes-kill-four-in-gaza-emergency-workers"
+    ],
+    [
+     "Al-Quds Al-Arabi (Arabic)",
+     "https://www.alquds.co.uk/%D8%BA%D8%B2%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D9%85%D9%86-%D8%B1%D8%AD%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -909,11 +923,12 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "whats_new": {
-  "date": "2026-12-12",
-  "text": "Israeli strikes killed nine Palestinians in Gaza on 11 Dec, including a couple in a Zeitoun tent, and troops killed a man near Ramallah, health sources said. No Israeli comment was reported."
+  "date": "2026-12-13",
+  "text": "A strike west of Khan Younis on 12 Dec killed a couple; doctors delivered their baby, now critical. Israel's military said it struck Hamas operatives. Tolls reported range from 4 to 15."
  },
  "instagram": {
   "hashtags": [

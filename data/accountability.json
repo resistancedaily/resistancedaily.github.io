@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "figures": [
   {
    "fig": "170",
@@ -944,7 +944,7 @@
    "power": "Police",
    "head": "Man dies in police custody; six police suspended",
    "text": "Jitender Rana, 32, died in the custody of Karnal police's CIA-2 unit after officers took him from his home on the night of 13 November for questioning, his family says. The family alleges he was beaten and seeks a CBI probe.",
-   "official": "A DSP said six police, including the CIA-2 in-charge, were suspended and booked for murder and wrongful confinement; the administration accepted the family's demands on the forensic exam and probe. No police account of the death was reported.",
+   "official": "A DSP said six police, including the CIA-2 in-charge, were suspended and booked for murder and wrongful confinement; the administration accepted the family's demands on the forensic exam and probe. No police account of the death was reported. On 25 Nov the SP said police awaited a magistrate's inquiry order before further action; no arrest had been made. Police have said he died of a heart attack.",
    "steps": [
     {
      "step": "Officers suspended",
@@ -960,7 +960,8 @@
     },
     {
      "step": "Arrest",
-     "status": "open"
+     "status": "unknown",
+     "note": "none reported by 13 Dec"
     },
     {
      "step": "Chargesheet",
@@ -983,9 +984,13 @@
     [
      "Amar Ujala (Hindi)",
      "https://www.amarujala.com/haryana/rohtak/death-of-a-youth-in-police-custody-in-karnal-family-members-remain-firm-on-their-demand-for-an-fir-2026-11-15"
+    ],
+    [
+     "Amar Ujala (Hindi, 25 Nov)",
+     "https://www.amarujala.com/haryana/karnal/even-on-the-thirteenth-day-the-family-is-still-waiting-for-justice-karnal-news-c-18-knl1018-1038006-2026-11-25"
     ]
    ],
-   "checked": "2026-11-17"
+   "checked": "2026-12-13"
   },
   {
    "id": "dhekiajuli-custody",
@@ -1359,7 +1364,7 @@
    "power": "Jail administration",
    "head": "Jailed MLA found dead; judicial inquiry ordered",
    "text": "Patti MLA Laljit Singh Bhullar, in custody since March in an abetment-of-suicide case, was found hanging in his cell at Amritsar Central Jail on 10 Dec. His wife alleges he was killed by the jail administration and tortured in jail.",
-   "official": "A senior police officer said the circumstances point to suicide. The Punjab government ordered an inquiry by a sitting judge, which has begun in Amritsar. No jail staff action has been reported.",
+   "official": "A senior police officer said the circumstances point to suicide; a preliminary autopsy suggests hanging. The Punjab government ordered an inquiry by a sitting judge; its report is expected within a week. No FIR or staff action reported.",
    "steps": [
     {
      "step": "Judicial inquiry ordered",
@@ -1368,8 +1373,15 @@
      "note": "sitting judge, Amritsar"
     },
     {
+     "step": "FIR",
+     "status": "open",
+     "note": "family's demand; none registered as of 12 Dec"
+    },
+    {
      "step": "Post-mortem report",
-     "status": "open"
+     "status": "done",
+     "date": "2026-12-11",
+     "note": "preliminary: hanging; viscera sent for tests"
     },
     {
      "step": "Inquiry report",
@@ -1392,9 +1404,17 @@
     [
      "Scroll",
      "https://scroll.in/latest/1097663/punjab-aap-mla-dies-allegedly-by-suicide-in-prison"
+    ],
+    [
+     "The Tribune (12 Dec)",
+     "https://www.tribuneindia.com/news/india/prelim-autopsy-of-ex-punjab-minister-laljit-bhullar-report-suggests-death-by-hanging-no-last-rites-yet/"
+    ],
+    [
+     "The Tribune (13 Dec)",
+     "https://www.tribuneindia.com/news/punjab/two-aap-mlas-meet-bhullars-family-again/"
     ]
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   }
  ]
 }

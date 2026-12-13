@@ -1,0 +1,530 @@
+{
+ "date": "2026-12-13",
+ "date_long": "Sun 13 Dec 2026",
+ "date_short": "Sun 13 Dec",
+ "window": "Sat 09:00 → Sun 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Verify, then share",
+   "Check the date and the source first"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-13",
+ "items": [
+  {
+   "region": "india",
+   "place": "Chikalthana MIDC, Chhatrapati Sambhajinagar, Maharashtra",
+   "short": "Sambhajinagar",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "5",
+   "figcap": "workers killed",
+   "headline": "Five workers die in pharma plant acid leak",
+   "text": "A nitric acid leak at Harman Finochem's plant killed five workers on 12 Dec; 8–11 were hospitalised. Police say a case against the company is being processed; officials await an industries inspector's report.",
+   "src": [
+    [
+     "Free Press Journal",
+     "https://freepressjournal.in/pune/5-workers-die-after-nitric-acid-pipeline-leak-at-harman-finochem-plant-in-maharashtras-chhatrapati-sambhajinagar"
+    ],
+    [
+     "National Herald",
+     "https://www.nationalheraldindia.com/national/maharashtra-harman-finochem-nitric-acid-gas-leak-5-workers-killed"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097714/maharashtra-five-workers-killed-11-injured-in-acid-leak-at-chhatrapati-sambhajinagar-pharma-plant"
+    ],
+    [
+     "FPJ Marathi (Marathi)",
+     "https://marathi.freepressjournal.in/maharashtra/chhatrapati-sambhajinagar-chikalthana-midc-harman-finochem-nitric-acid-gas-leak-five-workers-dead-mpcb-safety-audit"
+    ]
+   ],
+   "local": [
+    [
+     "mr",
+     "Free Press Journal Marathi",
+     "https://marathi.freepressjournal.in/maharashtra/chhatrapati-sambhajinagar-chikalthana-midc-harman-finochem-nitric-acid-gas-leak-five-workers-dead-mpcb-safety-audit"
+    ]
+   ],
+   "lon": 75.38,
+   "lat": 19.876,
+   "photo": {
+    "src": "images/2026-12-13/aurangabad-view.webp",
+    "alt": "A hazy view from a scrubby hillside over a wide, flat city spreading to the horizon.",
+    "caption": "Chhatrapati Sambhajinagar (then Aurangabad) seen from a hill, in 2017. File photo of the city.",
+    "credit": "Yourusernamewillbepublic2 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Aurangabad_View_From_Distant_Hill.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Patti, Tarn Taran district (death in Amritsar Central Jail), Punjab",
+   "short": "Punjab",
+   "rights": [
+    "Due process & detention",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "thread": "accountability",
+   "fig": "1 week",
+   "figcap": "to inquiry report",
+   "headline": "Family withholds last rites after jail death",
+   "text": "The family of MLA Laljit Bhullar, found dead in Amritsar jail on 10 Dec, refuses cremation until an FIR and arrests. Police cite a preliminary hanging finding; a judicial inquiry is due within a week.",
+   "src": [
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/punjab/two-aap-mlas-meet-bhullars-family-again/"
+    ],
+    [
+     "The Tribune (autopsy)",
+     "https://www.tribuneindia.com/news/india/prelim-autopsy-of-ex-punjab-minister-laljit-bhullar-report-suggests-death-by-hanging-no-last-rites-yet/"
+    ]
+   ],
+   "local": [
+    [
+     "pa",
+     "Punjabi Tribune",
+     "https://www.punjabitribuneonline.com/news/punjab/mlas-dhun-and-lalpura-arrived-to-meet-laljit-bhullars-family-again"
+    ]
+   ],
+   "lon": 74.92,
+   "lat": 31.45,
+   "photo": {
+    "src": "images/2026-12-13/tarn-taran-market.webp",
+    "alt": "A busy market street with shop signs, umbrellas over stalls, motorbikes and a man walking away from the camera.",
+    "caption": "A market street in Tarn Taran, Punjab, in 2022. File photo of the district.",
+    "credit": "Gjjhshjj / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tarn_Taran_Market.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court of India, New Delhi",
+   "short": "Delhi",
+   "rights": [
+    "Due process & detention",
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "~6 yrs",
+   "figcap": "held without trial",
+   "headline": "Larger bench to hear Khalid, Imam bail pleas",
+   "text": "Umar Khalid and Sharjeel Imam, held nearly six years under the UAPA without trial, get a three-judge bench hearing on their bail pleas on 16 Dec. Police allege a riots conspiracy; Imam denies it.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-sent-to-justice-sundreshs-3-judge-bench-562332"
+    ],
+    [
+     "Siasat (PTI)",
+     "https://www.siasat.com/sc-bench-to-hear-sharjeel-imam-umar-khalid-bail-plea-on-dec-16-3599374/"
+    ]
+   ],
+   "lon": 77.2395,
+   "lat": 28.6223,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, where the bail pleas will be heard, in 2019. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court of India, New Delhi (journalist from Uttar Pradesh)",
+   "short": "UP journalist",
+   "rights": [
+    "Press freedom",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "11",
+   "figcap": "cases questioned",
+   "headline": "Top court shields UP journalist facing 11 cases",
+   "text": "The Supreme Court barred coercive action against Uttar Pradesh investigative journalist Satyendra Kumar, asked why he faces 11 cases and sought a full state report. The allegations are untested; next hearing 12 Jan.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/why-11-cases-against-him-supreme-court-grants-protection-to-up-journalist-562262"
+    ],
+    [
+     "LiveLaw Hindi (Hindi)",
+     "https://hindi.livelaw.in/category/news-updates/supreme-court-stays-arrest-of-up-investigative-journalist-satyendra-kumar-562272"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "LiveLaw Hindi",
+     "https://hindi.livelaw.in/category/news-updates/supreme-court-stays-arrest-of-up-investigative-journalist-satyendra-kumar-562272"
+    ]
+   ],
+   "lon": 77.24,
+   "lat": 28.62,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, which heard the journalist's plea, in 2019. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Saada, northern Yemen",
+   "short": "Yemen",
+   "rights": [
+    "Civilian harm",
+    "Due process & detention",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "28–57",
+   "figcap": "killed, claims vary",
+   "headline": "Strike on Saada prison kills dozens",
+   "text": "A strike on 11 Dec hit a Houthi-run prison in Saada. Houthi health officials say at least 57 died and blame Saudi Arabia, which did not comment; a rival account gives 28. Unverified independently.",
+   "src": [
+    [
+     "AP (via WSLS)",
+     "https://www.wsls.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+    ],
+    [
+     "Khlaasa (Arabic, citing Aden Al-Ghad)",
+     "https://www.khlaasa.net/1551616"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Noon News (citing Reuters)",
+     "https://www.nononline.net/%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%B3%D8%A8%D8%A3-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%85%D9%82%D8%AA%D9%84-55-%D8%B4%D8%AE%D8%B5%D9%8B/"
+    ]
+   ],
+   "lon": 43.76,
+   "lat": 16.94,
+   "photo": {
+    "src": "images/2026-12-13/saada-village.webp",
+    "alt": "A wide, flat stretch of bare earth in front of a long mud-brick wall, with trees and a building behind it and mountains on the horizon.",
+    "caption": "A walled village in Saada governorate, Yemen, in 1987. File photo of the area.",
+    "credit": "LBM1948 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sa%27dah_(Governorate)_1987_01.jpg",
+    "kind": "file",
+    "year": "1987",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Al-Radom locality, South Darfur, Sudan",
+   "short": "S. Darfur",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "fig": "14",
+   "figcap": "civilians killed",
+   "headline": "Drone strike on lorry kills 14 in Darfur",
+   "text": "A drone hit a commercial vehicle travelling towards Buram on 10 Dec, killing 14 and wounding six, local sources said. They believe the army operated it; unconfirmed, and neither side commented.",
+   "src": [
+    [
+     "Darfur24 (Arabic)",
+     "https://darfur24.com/2026/12/12/%d9%85%d9%82%d8%aa%d9%84-14-%d9%85%d8%af%d9%86%d9%8a%d9%8b%d8%a7-%d8%a8%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a9-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%af%d8%a7%d8%b1%d9%81%d9%88%d8%b1/"
+    ],
+    [
+     "AFREEQUE",
+     "https://afreeque.com/en/news/drone-kills-14-civilians-in-south-darfur"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Darfur24",
+     "https://darfur24.com/2026/12/12/%d9%85%d9%82%d8%aa%d9%84-14-%d9%85%d8%af%d9%86%d9%8a%d9%8b%d8%a7-%d8%a8%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a9-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%af%d8%a7%d8%b1%d9%81%d9%88%d8%b1/"
+    ]
+   ],
+   "lon": 24.9,
+   "lat": 10.2,
+   "photo": {
+    "src": "images/2026-10-28/nyala-market.webp",
+    "alt": "A street with a Sudapost sign over a gateway, small shops, parked cars and a few people walking on a sandy road.",
+    "caption": "A market street in Nyala, South Darfur's capital, in 2012, before the war. File photo of the state.",
+    "credit": "Leovdvxxx / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nyala_market_street_and_post_office_2012_P1010331_608_kb.jpg",
+    "kind": "file",
+    "year": "2012"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Al-Mawasi, west of Khan Younis, Gaza",
+   "short": "Gaza",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "thread": "palestine",
+   "focus": "palestine",
+   "fig": "4–15",
+   "figcap": "killed, counts vary",
+   "headline": "Baby delivered alive after strike kills parents",
+   "text": "A strike west of Khan Younis killed Tawfiq and Rawiya Abu Moussa; doctors delivered their baby, now critical. Israel's military said it struck Hamas operatives. Reported tolls range from 4 to 15.",
+   "src": [
+    [
+     "France 24 (AFP)",
+     "https://www.france24.com/en/live-news/20261212-israeli-strikes-kill-four-in-gaza-emergency-workers"
+    ],
+    [
+     "Al-Quds Al-Arabi (Arabic)",
+     "https://www.alquds.co.uk/%D8%BA%D8%B2%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D9%85%D9%86-%D8%B1%D8%AD%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87/"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al-Quds Al-Arabi",
+     "https://www.alquds.co.uk/%D8%BA%D8%B2%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D9%85%D9%86-%D8%B1%D8%AD%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87/"
+    ]
+   ],
+   "lon": 34.27,
+   "lat": 31.35,
+   "photo": {
+    "src": "images/focus/palestine/mawasi.webp",
+    "alt": "An aerial view of a vast camp of white and blue tents stretching over sandy ground towards the sea.",
+    "caption": "Al-Mawasi near Khan Younis, where displaced Palestinians live in tents, seen from the air in January 2025. File photo.",
+    "credit": "Ashraf Amra / UNRWA, via Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Al-Mawasi_area_where_displaced_Palestinians_live_in_tents,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Uror County, Jonglei State, South Sudan",
+   "short": "Jonglei",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "16",
+   "figcap": "killed in raids",
+   "headline": "Village raids in Uror kill 16, children abducted",
+   "text": "Attacks on five Uror villages on 10 Dec killed 16 and wounded five, and children were abducted. The county commissioner blamed armed youths from Greater Pibor, whose officials were unavailable for comment.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/at-least-16-killed-in-attacks-in-uror"
+    ]
+   ],
+   "lon": 31.9,
+   "lat": 8.0,
+   "photo": {
+    "src": "images/2026-12-13/bor-market.webp",
+    "alt": "People walk across a wide, sandy open space at the edge of a market, with poles, power lines and shop stalls behind.",
+    "caption": "Merol Market in Bor, capital of Jonglei State, photographed in 2009–10. File photo of the state.",
+    "credit": "Mr leroy playpus (Tuttle) / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Merol_Market,_Bor_Town,_Jonglei_State,_South_Sudan.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized, children blurred"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Minembwe, Fizi territory, South Kivu, DR Congo",
+   "short": "South Kivu",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "9 Dec",
+   "figcap": "fighting since",
+   "headline": "Fighting spreads around Minembwe highlands",
+   "text": "Fighting between the army and allied Wazalendo militias and the Twirwaheno/FRN coalition has spread around Minembwe since 9 Dec, with reports of mass displacement. No casualty figures or statements from any side were reported.",
+   "src": [
+    [
+     "Actualite.cd (French)",
+     "https://actualite.cd/2026/12/12/fizi-intensification-des-combats-entre-fardcwazalendo-contre-twirwahenofrn-pres-de"
+    ]
+   ],
+   "local": [
+    [
+     "fr",
+     "Actualite.cd",
+     "https://actualite.cd/2026/12/12/fizi-intensification-des-combats-entre-fardcwazalendo-contre-twirwahenofrn-pres-de"
+    ]
+   ],
+   "lon": 28.83,
+   "lat": -3.92,
+   "photo": {
+    "src": "images/2026-12-05/minembwe.webp",
+    "alt": "Green valley with scattered houses and fields below misty hills.",
+    "caption": "The Minembwe highlands, Fizi territory, South Kivu, in 2016. File photo of the area.",
+    "credit": "Sputink / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ariel_view_of_Eben-Ezer_University_of_Minembwe_campus.JPG",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Ayalon Highway, Tel Aviv, Israel",
+   "short": "Tel Aviv",
+   "rights": [
+    "Assembly",
+    "Press freedom",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "30",
+   "figcap": "arrested",
+   "headline": "Water cannon clears Tel Aviv highway blockade",
+   "text": "Police used water cannon and stun grenades to end a protest blockade of the Ayalon highway on 12 Dec; 30 were arrested, five officers hurt. Protesters smashed a car carrying Arabs and shoved a reporter.",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
+    ],
+    [
+     "AP (via WSLS)",
+     "https://www.wsls.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+    ]
+   ],
+   "lon": 34.79,
+   "lat": 32.07,
+   "photo": {
+    "src": "images/2026-12-13/ayalon-highway.webp",
+    "alt": "Cars drive on a multi-lane highway past roadworks barriers, with a bridge and pylons under a clear sky.",
+    "caption": "The Ayalon Highway in Tel Aviv in May 2024. File photo.",
+    "credit": "Chenspec / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway,_May_2024_04.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 10
+  },
+  {
+   "region": "world",
+   "place": "Rome, Italy",
+   "short": "Rome",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "1,000s–100k",
+   "figcap": "marchers",
+   "headline": "Water cannon used at Rome cost-of-living march",
+   "text": "A union march against living costs and rearmament drew thousands; organisers claimed 100,000, police gave no count. Police used water cannon after objects were thrown; eight officers hurt, two detained.",
+   "src": [
+    [
+     "Quotidiano Nazionale (Italian)",
+     "https://www.quotidiano.net/cronaca/scontri-corteo-roma-oggi-d6gendx7"
+    ],
+    [
+     "Il Politico Web (Italian)",
+     "https://www.ilpoliticoweb.it/corteo-roma-usb-carovita-riarmo-scontri/"
+    ]
+   ],
+   "local": [
+    [
+     "it",
+     "Radio Colonna",
+     "https://www.radiocolonna.it/cronaca/roma-scontri-durante-corteo-usb-contro-caro-vita-22-manifestanti-fermati-e-8-agenti-feriti/"
+    ]
+   ],
+   "lon": 12.49,
+   "lat": 41.89,
+   "photo": {
+    "src": "images/2026-12-13/rome-repubblica.webp",
+    "alt": "A large curved arcaded building on a square, with a tall lamp post, a small yellow car and people walking.",
+    "caption": "Piazza della Repubblica in central Rome, in 2013. File photo of the city.",
+    "credit": "Luca Aless / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Piazza_della_repubblica.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 11
+  }
+ ],
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "A drone strike on a vehicle in South Darfur killed 14 civilians on 10 Dec, local sources said; the UN Security Council renewed Darfur-only sanctions for two months.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ]
+}

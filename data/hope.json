@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -2007,6 +2007,50 @@
     "changes": "resized"
    },
    "edition": "2026-12-12#1"
+  },
+  {
+   "id": "sc-satyendra-kumar-protection",
+   "date": "2026-12-12",
+   "kind": "Courts",
+   "rights": [
+    "Press freedom",
+    "Due process & detention"
+   ],
+   "place": "Supreme Court, New Delhi (Uttar Pradesh journalist)",
+   "fig": "11",
+   "figcap": "cases questioned",
+   "headline": "Top court shields UP journalist facing 11 cases",
+   "text": "The Supreme Court barred coercive action against UP investigative journalist Satyendra Kumar and asked why he faces 11 cases. The allegations are untested; the next hearing is on 12 Jan.",
+   "slide_head": "Journalist shielded",
+   "slide": "Court asks why reporter faces 11 cases; arrest barred",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/why-11-cases-against-him-supreme-court-grants-protection-to-up-journalist-562262"
+    ]
+   ],
+   "edition": "2026-12-13#4"
+  },
+  {
+   "id": "gaza-firas-market-cleared",
+   "date": "2026-12-12",
+   "kind": "People helping people",
+   "rights": [
+    "Land & livelihood"
+   ],
+   "place": "Gaza City, Gaza",
+   "fig": "400,000+ m³",
+   "figcap": "debris cleared",
+   "headline": "Gaza's Firas Market cleared to reopen",
+   "text": "Workers with UNDP and local groups cleared over 400,000 cubic metres of debris from Gaza City's Firas Market, due to reopen in January with 200 vendors. Fuel and machinery shortages slowed the work.",
+   "slide_head": "Firas Market returns",
+   "slide": "Rubble cleared; 200 vendors due back in January",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168987"
+    ]
+   ]
   }
  ]
 }
