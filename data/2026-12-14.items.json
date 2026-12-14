@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 73.6833,
+   "lat": 24.5854,
+   "sev": "grey",
+   "label": "Udaipur"
+  },
+  {
+   "n": 3,
+   "lon": 77.55,
+   "lat": 29.964,
+   "sev": "grey",
+   "label": "Saharanpur"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 32.53,
+   "lat": 15.5,
+   "sev": "grey",
+   "label": "Sudan"
+  },
+  {
+   "n": 5,
+   "lon": 34.35,
+   "lat": 31.417,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 6,
+   "lon": 31.99,
+   "lat": 8.53,
+   "sev": "grey",
+   "label": "Nyirol"
+  },
+  {
+   "n": 7,
+   "lon": 20.26,
+   "lat": 44.655,
+   "sev": "orange",
+   "label": "Serbia"
+  }
+ ]
+}

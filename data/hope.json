@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -2051,6 +2051,73 @@
      "https://news.un.org/en/story/2026/12/1168987"
     ]
    ]
+  },
+  {
+   "id": "saharanpur-cctv-order",
+   "date": "2026-12-11",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Allahabad High Court (Saharanpur), Uttar Pradesh",
+   "fig": "3 days",
+   "figcap": "alleged off-record custody",
+   "headline": "Court orders police CCTV in detention case",
+   "text": "The Allahabad High Court ordered UP police to produce CCTV of a Saharanpur SOG office where a man alleges he was held off-record for three days. The allegation is untested; hearing 18 Dec.",
+   "slide_head": "Court asks for CCTV",
+   "slide": "Police told to show footage of alleged secret custody",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-up-police-detainees-without-cctv-surveillance-562358"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court in Prayagraj, in 2009. File photo.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "edition": "2026-12-14#3"
+  },
+  {
+   "id": "haiti-fonkoze-nutrition",
+   "date": "2026-12-13",
+   "kind": "People helping people",
+   "rights": [
+    "Life & safety"
+   ],
+   "place": "Cange and Hinche, Centre department, Haiti",
+   "fig": "1,100+",
+   "figcap": "children screened",
+   "headline": "Haitian group screens children for malnutrition",
+   "text": "Haitian organisation Fonkoze screens over 1,100 under-fives for malnutrition and supports 2,500 pregnant and breastfeeding women in central Haiti, with UN-managed funds. A nurse says children in remote areas remain unreached.",
+   "slide_head": "Haiti screens children",
+   "slide": "1,100+ under-fives checked and treated for malnutrition",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168986"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-14/hinche-river.webp",
+    "alt": "A muddy river runs below a bridge railing, between red-earth banks with trees, houses and a radio mast on the hill.",
+    "caption": "The river at Hinche, central Haiti, seen from the Route Nationale 3 bridge, in 2015. File photo of the area.",
+    "credit": "Yoni Rubin / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Route_Nationale_%5E3,_Hinche,_Haiti_-_panoramio.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   }
   }
  ]
 }

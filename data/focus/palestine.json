@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A strike in Khan Younis on 12 Dec killed a couple whose baby was delivered alive; Israel says it struck Hamas operatives. Tolls reported range from 4 to 15.",
- "updated": "2026-12-13",
+ "dek": "A girl was shot dead near Deir al-Balah and a tent strike killed three on 13 Dec; Israel says it targeted militants and was unaware of the girl's death.",
+ "updated": "2026-12-14",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -112,19 +112,19 @@
  ],
  "figs": [
   {
-   "fig": "1,752",
-   "figcap": "killed since the Oct 2025 ceasefire (to 11 Dec), Gaza health ministry",
+   "fig": "1,773",
+   "figcap": "killed since the Oct 2025 ceasefire (to 13 Dec), Gaza medical sources",
    "src": [
-    "Al-Araby Al-Jadeed (Arabic)",
-    "https://www.alaraby.co.uk/politics/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
    ]
   },
   {
-   "fig": "74,826",
+   "fig": "74,893",
    "figcap": "killed since Oct 2023, Gaza health ministry",
    "src": [
-    "Al-Araby Al-Jadeed (Arabic)",
-    "https://www.alaraby.co.uk/politics/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
    ]
   },
   {
@@ -798,6 +798,20 @@
      "https://www.alquds.co.uk/%D8%BA%D8%B2%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D9%85%D9%86-%D8%B1%D8%AD%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "text": "On 13 December Israeli fire killed a girl east of Deir al-Balah, Wafa reported citing a medical source, and a strike on a tent in southern Deir al-Balah killed three and wounded five. Palestinian media put the day's toll at up to seven. Israel's military said it struck militants and people approaching troops, and that it was \"unaware\" of the girl's death. Medical sources counted 1,773 killed since the October 2025 ceasefire.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/5-reported-killed-including-child-as-idf-targets-terror-operatives-in-gaza/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -924,11 +938,12 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "whats_new": {
-  "date": "2026-12-13",
-  "text": "A strike west of Khan Younis on 12 Dec killed a couple; doctors delivered their baby, now critical. Israel's military said it struck Hamas operatives. Tolls reported range from 4 to 15."
+  "date": "2026-12-14",
+  "text": "Israeli fire killed a girl near Deir al-Balah and a tent strike killed three on 13 Dec, Wafa said. Israel says it struck militants and was \"unaware\" of the girl's death."
  },
  "instagram": {
   "hashtags": [

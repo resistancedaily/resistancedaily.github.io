@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "figures": [
   {
    "fig": "170",
@@ -808,7 +808,7 @@
    "power": "Police",
    "head": "Lorry driver dies inside a police station",
    "text": "R Balakrishnan, 42, a lorry driver held overnight for questioning over missing cardamom, was found hanging in the station toilet on 14 November. His family rejects the police account and alleges he was beaten.",
-   "official": "Police say he died by suicide and released a CCTV clip; the family calls it selective. The state opposed giving the family the footage; on 20 Nov the Madras High Court let them view it. Three police were suspended; the CB-CID registered a custodial death case without naming any accused and summoned the three, and a judicial magistrate held an inquiry. The post-mortem recorded a ligature mark and five haemorrhagic injuries on his back.",
+   "official": "Police say he died by suicide and released a CCTV clip; the family calls it selective. The state opposed giving the family the footage; on 20 Nov the Madras High Court let them view it. Three police were suspended; the CB-CID registered a custodial death case without naming any accused and summoned the three, and a judicial magistrate held an inquiry. The post-mortem recorded a ligature mark and five haemorrhagic injuries on his back. On a plea for a CBI probe, the High Court's Madurai bench gave the CB-CID two months to file its final report and told the state to decide on compensation; no arrest has been reported.",
    "steps": [
     {
      "step": "Officers suspended",
@@ -844,6 +844,12 @@
      "status": "done",
      "date": "2026-11-20",
      "note": "Madras HC: family to view footage of four stations on 23 Nov"
+    },
+    {
+     "step": "Court sets probe deadline",
+     "status": "done",
+     "date": "2026-12-01",
+     "note": "Madras HC: CB-CID final report within two months; state to decide compensation (reported 1 Dec)"
     },
     {
      "step": "Arrest",
@@ -886,9 +892,13 @@
     [
      "DT Next (HC order)",
      "https://www.dtnext.in/news/tamilnadu/submit-to-kin-cctv-clips-of-4-stations-madras-high-court"
+    ],
+    [
+     "ETV Bharat (HC deadline)",
+     "https://www.etvbharat.com/en/state/tamil-nadu-madras-hc-gives-cbcid-two-months-to-file-final-reports-in-chekkanurani-police-station-death-case-enn26120105962"
     ]
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-14"
   },
   {
    "id": "nuh-encounter",

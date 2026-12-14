@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-14",
+ "date_long": "Mon 14 Dec 2026",
+ "date_short": "Mon 14 Dec",
+ "window": "Sun 09:00 → Mon 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-14",
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Asansol",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "35–48",
+   "figcap": "miners feared trapped",
+   "headline": "Coal mine blast traps dozens near Asansol",
+   "text": "A blast at ECL's Chinakuri colliery on 13 Dec left 35–48 miners feared trapped; one or two died. The coal minister says the operator will be held accountable if an inquiry finds negligence.",
+   "src": [
+    [
+     "Outlook",
+     "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"
+    ],
+    [
+     "Nation Press",
+     "https://www.nationpress.com/national/35-feared-trapped-in-kulti-coal-mine-blast"
+    ],
+    [
+     "Bartaman Patrika (Bengali)",
+     "https://bartamanpatrika.com/news/explosion-in-kulti-mine-due-to-accumulated-methane-state-is-working-to-quickly-rescue-trapped-workers"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "Bartaman Patrika",
+     "https://bartamanpatrika.com/news/explosion-in-kulti-mine-due-to-accumulated-methane-state-is-working-to-quickly-rescue-trapped-workers"
+    ],
+    [
+     "bn",
+     "Sangbad Pratidin",
+     "https://www.sangbadpratidin.in/bengal/blast-in-coal-mine-at-asansol-special-rescue-team-called-officers-absconded/pid/1472330/"
+    ]
+   ],
+   "lon": 86.85,
+   "lat": 23.73,
+   "photo": {
+    "src": "images/2026-12-14/wb-coal-mine.webp",
+    "alt": "A wide open-cast pit of grey and tan earth, with heaps of spoil and a haul road under a hazy sky.",
+    "caption": "An open-cast coal mine in West Bengal, in 2017. File photo of the state's coal belt; Chinakuri is an underground mine.",
+    "credit": "Choti hussain / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Udaipur, Rajasthan",
+   "short": "Udaipur",
+   "rights": [
+    "Expression",
+    "Assembly",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "24 hrs",
+   "figcap": "mobile internet cut",
+   "headline": "Internet cut in Udaipur after killing sparks violence",
+   "text": "After a 20-year-old's killing on 12 Dec, arson and stone-pelting followed and a mob assaulted an elderly man. Officials banned gatherings of five or more and cut mobile internet for 24 hours; four were arrested.",
+   "src": [
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/violent-protests-rock-udaipur-city-after-murder-prohibitory-orders-clamped-mobile-internet-suspended/3125625/"
+    ],
+    [
+     "Patrika (Hindi)",
+     "https://www.patrika.com/udaipur-news/udaipur-internet-shutdown-12-police-station-areas-section-163-imposed-after-youth-mureder-protest-21203540"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Patrika",
+     "https://www.patrika.com/udaipur-news/udaipur-internet-shutdown-12-police-station-areas-section-163-imposed-after-youth-mureder-protest-21203540"
+    ],
+    [
+     "hi",
+     "Aaj Tak",
+     "https://www.aajtak.in/rajasthan/story/udaipur-violence-road-rage-murder-rahul-gayari-internet-services-suspended-ntc-vdot-dskc-2720966-2026-12-13"
+    ]
+   ],
+   "lon": 73.6833,
+   "lat": 24.5854,
+   "photo": {
+    "src": "images/2026-12-14/udaipur-ghats.webp",
+    "alt": "Old cream-coloured palace buildings with domed pavilions rise straight from a calm lake under a clear sky.",
+    "caption": "Old-city buildings on Lake Pichola, Udaipur, in 2019. File photo of the city.",
+    "credit": "Rakzika / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_city_in_udaipur_12.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Allahabad High Court (Saharanpur police case), Uttar Pradesh",
+   "short": "Saharanpur",
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "3 days",
+   "figcap": "alleged off-record custody",
+   "headline": "Court demands CCTV over alleged secret police custody",
+   "text": "The Allahabad High Court ordered UP police to produce CCTV of a Saharanpur SOG office where Naseem Ahmad alleges he was held off-record 16–19 Nov. The state's reply was not reported; hearing 18 Dec.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-up-police-detainees-without-cctv-surveillance-562358"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "LiveLaw Hindi",
+     "https://hindi.livelaw.in/allahabad-highcourt/allahabad-high-court-flags-possible-up-police-practice-of-detaining-persons-at-locations-without-cctv-surveillance-562368"
+    ]
+   ],
+   "lon": 77.55,
+   "lat": 29.964,
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court in Prayagraj, which ordered the CCTV footage produced, in 2009. File photo.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Traditional gold mines, Sudan",
+   "short": "Sudan",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "Mercury",
+   "figcap": "and cyanide blamed",
+   "headline": "Doctors flag lung tumours among Sudan's gold miners",
+   "text": "The Sudan Doctors Network reported rising lung tumours among traditional gold miners and blamed uncontrolled mercury and cyanide use, while saying no causal link is proven. The state mining company has not responded.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/sudanese-doctors-warn-of-lung-tumours-among-traditional-gold-miners"
+    ],
+    [
+     "Dabanga (Arabic)",
+     "https://www.dabangasudan.org/ar/all-news/article/%D8%B4%D8%A8%D9%83%D8%A9-%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A3%D9%88%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%A6%D8%A9-%D9%88%D8%B3%D8%B7"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Dabanga Arabic",
+     "https://www.dabangasudan.org/ar/all-news/article/%D8%B4%D8%A8%D9%83%D8%A9-%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A3%D9%88%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%A6%D8%A9-%D9%88%D8%B3%D8%B7"
+    ]
+   ],
+   "lon": 32.53,
+   "lat": 15.5,
+   "photo": {
+    "src": "images/2026-12-14/sudan-traditional-mining.webp",
+    "alt": "A man in a red vest crouches at the bottom of a narrow dug pit of orange earth, surrounded by yellow sacks and a cable.",
+    "caption": "A young man mines in the Umm Fakroun area of White Nile state, Sudan, in 2025. File photo of traditional mining.",
+    "credit": "Taherdawood2026 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A_%D9%85%D9%86%D8%B7%D9%82%D8%A9_%D8%A7%D9%85_%D9%81%D9%83%D8%B1%D9%88%D9%86.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Deir al-Balah, central Gaza",
+   "short": "Gaza",
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "4–7",
+   "figcap": "killed, incl. a girl",
+   "headline": "Girl among Palestinians killed in central Gaza",
+   "text": "A girl was shot dead near Deir al-Balah and a tent strike killed three on 13 Dec; the day's reported toll is 4–7. Israel says it targeted militants and was 'unaware' of the girl's death.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/5-reported-killed-including-child-as-idf-targets-terror-operatives-in-gaza/"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Maspero",
+     "https://maspero.eg/arab-and-world/2026/12/13/1013733/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-3-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+    ]
+   ],
+   "lon": 34.35,
+   "lat": 31.417,
+   "photo": {
+    "src": "images/2026-11-21/deir-al-balah.webp",
+    "alt": "Palm groves and green fields with low houses, and more buildings on the horizon.",
+    "caption": "Deir al-Balah, central Gaza, in 2008. File photo of the area.",
+    "credit": "شنكوتي / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deir_al-Balah.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Riang, Nyirol County, Jonglei, South Sudan",
+   "short": "Nyirol",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "20,000",
+   "figcap": "of 90,000 reached by WFP",
+   "headline": "Nyirol families live on wild fruit and lilies",
+   "text": "Displaced Nyirol families say they live on wild fruits and water lilies. WFP calls it catastrophic; it has reached 20,000 of 90,000 people planned and urged all sides to allow access.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/nyirol-families-turn-to-wild-fruits-water-lilies-as-hunger-deepens"
+    ]
+   ],
+   "lon": 31.99,
+   "lat": 8.53,
+   "photo": {
+    "src": "images/2026-12-14/lankien-farmer.webp",
+    "alt": "A man in a vest holds a long wooden stick in a dry, cleared field with scorched patches and trees behind.",
+    "caption": "Kuay Makuach, a farmer in Lankien, Nyirol County, in 2015. File photo of the county.",
+    "credit": "Oxfam East Africa / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuay_Makuach,_farmer,_Lankien,_South_Sudan_(16902070032).jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Barič, near Belgrade, Serbia",
+   "short": "Serbia",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "14",
+   "figcap": "killed; 1,700+ hurt",
+   "headline": "Explosives plant blasts kill 14 near Belgrade",
+   "text": "Blasts at the state-owned Prva Iskra plant in Barič on 12 Dec killed 14 and injured over 1,700; the town was evacuated. Organised-crime prosecutors are investigating; the defence minister has not ruled out sabotage.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    ],
+    [
+     "N1 (Serbian)",
+     "https://n1info.rs/vesti/dacic-broj-smrtno-stradalih-u-baricu-porastao-na-14"
+    ]
+   ],
+   "local": [
+    [
+     "sr",
+     "N1",
+     "https://n1info.rs/vesti/dacic-broj-smrtno-stradalih-u-baricu-porastao-na-14"
+    ],
+    [
+     "sr",
+     "Danas",
+     "https://www.danas.rs/vesti/drustvo/dacic-pronadjena-jos-jedna-osoba-broj-smrtno-stradalih-trenutno-je-14/"
+    ]
+   ],
+   "lon": 20.26,
+   "lat": 44.655,
+   "photo": {
+    "src": "images/2026-12-14/baric-plant-aerial.webp",
+    "alt": "An aerial view of a wide river with a long wooded island, a town of red roofs and an industrial site with low buildings beside it.",
+    "caption": "Barič and its explosives plant beside the Sava river, seen from the air in 2015. File photo.",
+    "credit": "Bjoertvedt / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 7
+  }
+ ],
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "A girl was shot dead near Deir al-Balah and a tent strike killed three on 13 Dec; Israel says it targeted militants and was unaware of the girl's death.",
+   "src": "images/focus/palestine/mawasi.webp",
+   "alt": "An aerial view of a vast camp of white and blue tents stretching over sandy ground towards the sea.",
+   "photos": 8
+  }
+ ]
+}
