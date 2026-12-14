@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Asansol, West Bengal",
+   "35–48 miners feared trapped"
+  ],
+  [
+   "Barič, Serbia",
+   "Explosives plant blasts kill 14"
+  ],
+  [
+   "Deir al-Balah, Gaza",
+   "Girl among 4–7 killed in a day"
+  ],
+  [
+   "Udaipur, Rajasthan",
+   "Mobile internet cut for 24 hours"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "India · Life & safety",
+   "fig": "35–48",
+   "figlab": "miners feared trapped",
+   "place": "Asansol, West Bengal",
+   "head": "Blast in a coal mine",
+   "bullets": [
+    "Methane blast at ECL's Chinakuri colliery on 13 Dec.",
+    "One or two miners have died; rescue goes on.",
+    "Coal minister: operator accountable if negligence found."
+   ],
+   "src": "Outlook · Nation Press"
+  },
+  {
+   "n": 7,
+   "label": "World · Serbia",
+   "fig": "14",
+   "figlab": "killed, 1,700+ injured",
+   "place": "Barič, near Belgrade",
+   "head": "Explosives plant blasts",
+   "bullets": [
+    "State-owned Prva Iskra plant exploded on 12 Dec.",
+    "The town was evacuated; three days of mourning.",
+    "Prosecutors investigating; sabotage not ruled out."
+   ],
+   "src": "Al Jazeera · N1"
+  },
+  {
+   "n": 5,
+   "label": "Palestine",
+   "fig": "4–7",
+   "figlab": "killed on 13 Dec",
+   "place": "Deir al-Balah, Gaza",
+   "head": "A girl shot dead",
+   "bullets": [
+    "A tent strike killed three more, Wafa reported.",
+    "1,773 killed since the ceasefire, medical sources say.",
+    "Israel says it hit militants, 'unaware' of girl's death."
+   ],
+   "src": "Al Jazeera · Times of Israel"
+  },
+  {
+   "n": 2,
+   "label": "India · Expression",
+   "fig": "24 hrs",
+   "figlab": "mobile internet cut",
+   "place": "Udaipur, Rajasthan",
+   "head": "Shutdown after a killing",
+   "bullets": [
+    "A 20-year-old driver was killed on 12 Dec.",
+    "Arson and stone-pelting followed; four arrested.",
+    "Officials banned gatherings of five or more."
+   ],
+   "src": "ThePrint (PTI) · Patrika"
+  }
+ ]
+}
