@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Blue Nile, Sudan", "257,000 displaced this year"],
+  ["Asansol, West Bengal", "Mine-firm executives arrested"],
+  ["Suttur, Mysuru", "Dalit families' homes razed"],
+  ["West Bank", "52 attacks on cemeteries since 2023"]
+ ],
+ "stories": [
+  {"n": 4, "label": "Sudan's war", "fig": "257,000+", "figlab": "displaced in Blue Nile this year",
+   "place": "Blue Nile, Sudan", "head": "Half of them children",
+   "bullets": ["137,000+ fled in six weeks, 15 Oct to 25 Nov.", "At least 10 children killed since mid-October.", "Neither the army nor the RSF has commented."],
+   "src": "UN News · UNICEF"},
+  {"n": 1, "label": "Accountability Watch", "fig": "40–57", "figlab": "miners feared trapped",
+   "place": "Asansol, West Bengal", "head": "Mine-firm executives arrested",
+   "bullets": ["Two executives of the private operator held.", "Five more, including the owner, to be arrested.", "CM: rescue may need 10–12 more hours."],
+   "src": "Outlook · ANI"},
+  {"n": 2, "label": "India · Land", "fig": "2", "figlab": "Dalit families' homes razed",
+   "place": "Suttur, Mysuru, Karnataka", "head": "Razed while they were away",
+   "bullets": ["Plots allotted to them in 1972, families say.", "They accuse four local men claiming the land.", "No police or official response reported."],
+   "src": "Vartha Bharati"},
+  {"n": 6, "label": "Palestine", "fig": "52", "figlab": "attacks on cemeteries since 2023",
+   "place": "West Bank", "head": "Graves and burials targeted",
+   "bullets": ["18 this year, a Palestinian Authority commission says.", "In Silwad, graves are now dug by hand.", "No Israeli response was reported."],
+   "src": "Al Jazeera"}
+ ]
+}
