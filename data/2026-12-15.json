@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-15",
+ "date_long": "Tue 15 Dec 2026",
+ "date_short": "Tue 15 Dec",
+ "window": "Mon 09:00 → Tue 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-15",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "UNICEF says 257,000+ people have fled their homes in Blue Nile this year, half of them children; at least 10 children have been killed there since mid-October.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Asansol",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood",
+    "Accountability Watch"
+   ],
+   "sev": "orange",
+   "fig": "40–57",
+   "figcap": "miners feared trapped",
+   "headline": "Two mine-firm executives arrested; miners still trapped",
+   "text": "Police arrested two executives of the private firm running ECL's Chinakuri colliery; five more, including the owner, are to be arrested. One body is recovered and 40–57 miners are feared trapped, officials say.",
+   "src": [
+    [
+     "Outlook",
+     "https://www.outlookindia.com/national/west-bengal-mine-blast-rescuers-may-need-another-1012-hours-to-reach-site-says-cm-suvendu-adhikari"
+    ],
+    [
+     "ANI",
+     "https://www.aninews.in/news/national/general-news/asansol-mine-explosion-2-arrested-cm-adhikari-says-pm-modi-assured-support-as-rescue-ops-continue16020261214132715/"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "Bartaman Patrika",
+     "https://bartamanpatrika.com/news/explosion-in-kulti-mine-due-to-accumulated-methane-state-is-working-to-quickly-rescue-trapped-workers"
+    ]
+   ],
+   "lon": 86.85,
+   "lat": 23.73,
+   "photo": {
+    "src": "images/2026-12-14/wb-coal-mine.webp",
+    "alt": "A wide open-cast pit of grey and tan earth, with heaps of spoil and a haul road under a hazy sky.",
+    "caption": "An open-cast coal mine in West Bengal, in 2017. File photo of the state's coal belt; Chinakuri is an underground mine.",
+    "credit": "Choti hussain / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Suttur, Nanjangud taluk, Mysuru, Karnataka",
+   "short": "Mysuru",
+   "rights": [
+    "Land & livelihood",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "2",
+   "figcap": "Dalit homes razed",
+   "headline": "Dalit families' homes razed while they were away",
+   "text": "Two Dalit families in Suttur say four local men claiming the land razed their homes, allotted in 1972, with an earthmover. They say police and taluk officials have not acted; no official response was reported.",
+   "src": [
+    [
+     "Vartha Bharati",
+     "https://english.varthabharati.in/karnataka/two-dalit-families-left-homeless-after-houses-allegedly-demolished-overnight-in-mysuru-village-2298220"
+    ]
+   ],
+   "lon": 76.68,
+   "lat": 12.15,
+   "photo": {
+    "src": "images/2026-12-15/nanjangud.webp",
+    "alt": "A red-earth playground with a few people in the distance, lined by coconut palms and trees, with low buildings behind under a cloudy sky.",
+    "caption": "An open ground in Nanjangud town, Mysuru district, in 2016. File photo of the area; Suttur is a village in Nanjangud taluk.",
+    "credit": "Prof tpms / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nanjangud_town.jpg",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court, New Delhi (Sitamarhi case, Bihar)",
+   "short": "Sitamarhi",
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "28 Oct",
+   "figcap": "release ordered",
+   "headline": "Top court questions magistrate who refused ordered bail",
+   "text": "The Supreme Court questioned a Sitamarhi magistrate who denied bail to a man it had told the trial court to release on surrender, calling it 'quite gross'. It reserved orders; no explanation was reported.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/supreme-court-grills-magistrate-for-denying-bail-in-defiance-of-its-order-562521"
+    ]
+   ],
+   "lon": 85.48,
+   "lat": 26.59,
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, in 2019. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Blue Nile state, Sudan",
+   "short": "Blue Nile",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "257,000+",
+   "figcap": "displaced this year",
+   "headline": "UNICEF: 257,000 displaced in Blue Nile this year",
+   "text": "UNICEF says 257,000+ people fled their homes in Blue Nile this year, half of them children, and at least 10 children have been killed since mid-October. Neither the army nor the RSF commented.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168997"
+    ],
+    [
+     "UNICEF",
+     "https://www.unicef.org/sudan/press-releases/operational-update-escalating-conflict-blue-nile-state-and-its-impact-children"
+    ]
+   ],
+   "lon": 34.38,
+   "lat": 11.85,
+   "photo": {
+    "src": "images/2026-11-27/roseires-dam.webp",
+    "alt": "A long concrete dam with many spillway gates and construction cranes, beside a brown river and green trees.",
+    "caption": "The Roseires Dam on the Blue Nile at El Roseires, in 2012. File photo; many displaced families now shelter in Roseires and Ad Damazine.",
+    "credit": "SimonChilly / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roseires_Dam.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "cropped"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Arkaweet, Khartoum, Sudan",
+   "short": "Khartoum",
+   "thread": "sudan-war",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "1",
+   "figcap": "woman killed",
+   "headline": "Drone strike on Khartoum suburb kills a woman",
+   "text": "A drone strike on Khartoum's Arkaweet suburb killed a woman and injured several civilians, the Sudan Doctors Network said. The army says the RSF launched the drones from Ethiopia; neither commented.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one"
+    ]
+   ],
+   "lon": 32.58,
+   "lat": 15.56,
+   "photo": {
+    "src": "images/2026-11-03/khartoum.webp",
+    "alt": "A donkey cart beside a dusty street with a painted wall and a white building behind.",
+    "caption": "A street in Khartoum, Sudan's capital, in 2013. File photo of the city.",
+    "credit": "Shmyg / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khartoum_Street.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Silwad and other West Bank villages",
+   "short": "West Bank",
+   "thread": "palestine",
+   "rights": [
+    "Civilian harm",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "52",
+   "figcap": "cemetery incidents since 2023",
+   "headline": "52 attacks on West Bank cemeteries since 2023",
+   "text": "A Palestinian Authority commission counts 52 attacks on cemeteries and burials since 2023, 18 this year; in Silwad, residents dig graves by hand after the army barred machinery. No Israeli response was reported.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked"
+    ]
+   ],
+   "lon": 35.26,
+   "lat": 31.98,
+   "photo": {
+    "src": "images/2026-11-29/sarra-nablus.webp",
+    "alt": "A paved road with red-and-white kerbs climbing past olive trees and stone houses on a hillside.",
+    "caption": "A road in Sarra, a village near Nablus in the occupied West Bank, in 2020. File photo of the area.",
+    "credit": "أمين / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarra,_Nablus_01.jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Plaine Savo, Djugu territory, Ituri, DR Congo",
+   "short": "Ituri",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "76,000+",
+   "figcap": "displaced lose care",
+   "headline": "Clashes near Ituri camp disrupt care for 76,000",
+   "text": "Clashes between CODECO and CRP armed groups near the Plaine Savo displacement site on 10 Dec disrupted health care for 76,000+ displaced people during the Ebola outbreak, OCHA says. UN peacekeepers added patrols.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169001"
+    ]
+   ],
+   "lon": 30.39,
+   "lat": 1.97,
+   "photo": {
+    "src": "images/2026-12-15/djugu-peacekeepers.webp",
+    "alt": "Six UN peacekeepers in blue helmets and camouflage stand on a grassy hilltop under a blue sky, one holding a mortar tube.",
+    "caption": "UN peacekeepers on a hill in Djugu territory, Ituri, in February 2022. File photo.",
+    "credit": "MONUSCO Photos / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Djugu,_Ituri,_PHOTO_DU_JOUR_DU_LUNDI_7_FEVRIER_2022.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "resized"
+   },
+   "n": 7
+  }
+ ]
+}

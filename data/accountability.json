@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "figures": [
   {
    "fig": "170",
@@ -137,6 +137,14 @@
    "src": [
     "Indian Masterminds",
     "https://indianmasterminds.com/news/bhagwant-mann-dedicates-267-aam-aadmi-clinics-punjab-255308/"
+   ]
+  },
+  "West Bengal": {
+   "cm": "Suvendu Adhikari",
+   "party": "BJP",
+   "src": [
+    "Outlook",
+    "https://www.outlookindia.com/national/suvendu-adhikari-sworn-in-as-west-bengals-first-bjp-chief-minister"
    ]
   }
  },
@@ -943,7 +951,7 @@
      "https://maktoobmedia.com/post?id=116944"
     ]
    ],
-   "checked": "2026-11-16"
+   "checked": "2026-12-15"
   },
   {
    "id": "karnal-cia-custody",
@@ -1425,6 +1433,53 @@
     ]
    ],
    "checked": "2026-12-13"
+  },
+  {
+   "id": "asansol-chinakuri-blast",
+   "kind": "Workers",
+   "state": "West Bengal",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "date": "2026-12-13",
+   "power": "Mine operator (private contractor of ECL)",
+   "head": "Mine blast traps dozens; operator's executives arrested",
+   "text": "A blast at ECL's Chinakuri colliery on 13 Dec left 40–57 miners feared trapped; one body has been recovered. A miner alleges no safety precautions were followed after the private operator took over.",
+   "official": "Police arrested two executives of Innovative Mining Projects, which runs the mine for ECL, and were told to arrest five more, including the owner. The company had not responded to the safety allegations; the cause is not confirmed.",
+   "steps": [
+    {
+     "step": "FIR",
+     "status": "done",
+     "date": "2026-12-14"
+    },
+    {
+     "step": "Arrests",
+     "status": "done",
+     "date": "2026-12-14",
+     "note": "2 executives; 5 more to be arrested"
+    },
+    {
+     "step": "Inquiry into cause",
+     "status": "open"
+    },
+    {
+     "step": "Chargesheet",
+     "status": "open"
+    },
+    {
+     "step": "Verdict",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "Outlook",
+     "https://www.outlookindia.com/national/west-bengal-mine-blast-rescuers-may-need-another-1012-hours-to-reach-site-says-cm-suvendu-adhikari"
+    ],
+    [
+     "ANI",
+     "https://www.aninews.in/news/national/general-news/asansol-mine-explosion-2-arrested-cm-adhikari-says-pm-modi-assured-support-as-rescue-ops-continue16020261214132715/"
+    ]
+   ],
+   "checked": "2026-12-15"
   }
  ]
 }

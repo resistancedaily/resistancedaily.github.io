@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A drone strike on a vehicle in South Darfur killed 14 civilians on 10 Dec, local sources said; the UN Security Council renewed Darfur-only sanctions for two months.",
- "updated": "2026-12-13",
+ "dek": "UNICEF says 257,000+ people have fled their homes in Blue Nile this year, half of them children; at least 10 children have been killed there since mid-October.",
+ "updated": "2026-12-15",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -807,6 +807,24 @@
      "https://afreeque.com/en/news/drone-kills-14-civilians-in-south-darfur"
     ]
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "text": "UNICEF said on 14 December that more than 257,000 people have been displaced in Blue Nile state this year, about half of them children, including more than 137,000 between 15 October and 25 November; at least 10 children have been killed there since mid-October. Drone strikes have destroyed at least four health facilities, and screening found 26.4% of 975 children at reception sites acutely malnourished. The same day a drone strike on Arkaweet in Khartoum killed a woman and injured several civilians, the Sudan Doctors Network said; the army blamed RSF drones launched from Ethiopia, and neither the RSF nor Ethiopia commented.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1168997"
+    ],
+    [
+     "UNICEF",
+     "https://www.unicef.org/sudan/press-releases/operational-update-escalating-conflict-blue-nile-state-and-its-impact-children"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one"
+    ]
+   ]
   }
  ],
  "official": {
@@ -920,7 +938,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-15"
  ],
  "instagram": {
   "caption": "",
@@ -937,8 +956,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-13",
-  "text": "A drone strike on a commercial vehicle in Al-Radom, South Darfur, killed 14 and wounded six on 10 Dec, local sources said; they blame the army, unconfirmed, and no side commented."
+  "date": "2026-12-15",
+  "text": "UNICEF says 257,000+ people fled their homes in Blue Nile this year, half of them children; at least 10 children killed since mid-October. A drone strike in Khartoum killed a woman."
  },
  "summary": [
   {

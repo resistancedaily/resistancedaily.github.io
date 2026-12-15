@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 76.68,
+   "lat": 12.15,
+   "sev": "grey",
+   "label": "Mysuru"
+  },
+  {
+   "n": 3,
+   "lon": 85.48,
+   "lat": 26.59,
+   "sev": "grey",
+   "label": "Sitamarhi"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 34.38,
+   "lat": 11.85,
+   "sev": "orange",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 5,
+   "lon": 32.58,
+   "lat": 15.56,
+   "sev": "orange",
+   "label": "Khartoum"
+  },
+  {
+   "n": 6,
+   "lon": 35.26,
+   "lat": 31.98,
+   "sev": "grey",
+   "label": "West Bank"
+  },
+  {
+   "n": 7,
+   "lon": 30.39,
+   "lat": 1.97,
+   "sev": "grey",
+   "label": "Ituri"
+  }
+ ]
+}

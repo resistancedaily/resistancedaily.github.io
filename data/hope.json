@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -2118,6 +2118,31 @@
     "year": "2015",
     "changes": "resized"
    }
+  },
+  {
+   "id": "asansol-executives-arrested",
+   "date": "2026-12-14",
+   "kind": "Accountability",
+   "rights": [
+    "Life & safety"
+   ],
+   "place": "Kulti, Paschim Bardhaman, West Bengal",
+   "fig": "2",
+   "figcap": "executives arrested",
+   "headline": "Mine firm executives arrested after blast",
+   "text": "Police arrested two executives of the firm running the Chinakuri colliery after the 13 Dec blast; five more are to be arrested. Rescuers are still trying to reach 40–57 trapped miners.",
+   "slide_head": "Mine firm bosses held",
+   "slide": "2 executives arrested after Asansol blast; rescue goes on",
+   "src": [
+    [
+     "Outlook",
+     "https://www.outlookindia.com/national/west-bengal-mine-blast-rescuers-may-need-another-1012-hours-to-reach-site-says-cm-suvendu-adhikari"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ]
   }
  ]
 }
