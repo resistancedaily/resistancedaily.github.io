@@ -5,7 +5,7 @@
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
  "dek": "A girl was shot dead near Deir al-Balah and a tent strike killed three on 13 Dec; Israel says it targeted militants and was unaware of the girl's death.",
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -812,6 +812,16 @@
      "https://www.timesofisrael.com/5-reported-killed-including-child-as-idf-targets-terror-operatives-in-gaza/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Human Rights Watch said on 15 December that Israeli military conduct along the shifting 'Yellow Line' makes aid delivery difficult or impossible nearby: all eight aid groups it interviewed had suspended or cut operations because of shootings and unclear boundaries. OCHA says restrictions now cover 65% of Gaza. On 13 December Israel's new foreign minister, Yair Lapid, called the suffering in Gaza a 'humanitarian tragedy'; no Israeli military response to the findings was reported.",
+   "src": [
+    [
+     "HRW",
+     "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+    ]
+   ]
   }
  ],
  "official": {
@@ -939,11 +949,12 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-16"
  ],
  "whats_new": {
-  "date": "2026-12-14",
-  "text": "Israeli fire killed a girl near Deir al-Balah and a tent strike killed three on 13 Dec, Wafa said. Israel says it struck militants and was \"unaware\" of the girl's death."
+  "date": "2026-12-16",
+  "text": "HRW says shootings near Gaza's shifting 'Yellow Line' forced all eight aid groups it spoke to to cut or suspend work; OCHA says restrictions cover 65% of Gaza."
  },
  "instagram": {
   "hashtags": [

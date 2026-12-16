@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "id": "calcutta-sir-doorstep-stay",
@@ -2137,6 +2137,103 @@
     [
      "Outlook",
      "https://www.outlookindia.com/national/west-bengal-mine-blast-rescuers-may-need-another-1012-hours-to-reach-site-says-cm-suvendu-adhikari"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ]
+  },
+  {
+   "id": "bhanu-nessa-release",
+   "date": "2026-12-15",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Matia detention camp, Goalpara, Assam",
+   "fig": "60",
+   "figcap": "year-old ordered freed",
+   "headline": "Ailing woman ordered out of detention camp",
+   "text": "The Supreme Court ordered 60-year-old Bhanu Nessa, ill and held at Matia since May 2025, released on humanitarian grounds. Her appeal against being declared a foreigner is still pending.",
+   "slide_head": "Freed from a camp",
+   "slide": "Top court frees ailing 60-year-old held in Assam since 2025",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/foreigners-act-proceedings-dont-bar-humanitarian-relief-supreme-court-orders-release-of-ailing-woman-from-detention-camp-562702"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-16/goalpara-matia.webp",
+    "alt": "Many wooden passenger boats moored at a muddy riverbank, crowded with people, under a grey sky.",
+    "caption": "Boats at the weekly market in Matia, Goalpara district, Assam, in 2018. File photo of the area.",
+    "credit": "Siddharthdhodapkar / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:River_Transport_in_Goalpara.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "edition": "2026-12-16#3"
+  },
+  {
+   "id": "venezuela-pardons",
+   "date": "2026-12-15",
+   "kind": "Releases",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Venezuela",
+   "fig": "141",
+   "figcap": "freed by Tuesday",
+   "headline": "Venezuela pardons about 1,000 protest detainees",
+   "text": "About 1,000 people charged over political unrest were pardoned, 300 of them in prison; Foro Penal counted 141 freed by Tuesday. Foro Penal had counted 322 political detainees before the decree.",
+   "slide_head": "Prisoners walk free",
+   "slide": "141 freed in Venezuela after the largest pardon in years",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+    ],
+    [
+     "El País (Spanish)",
+     "https://elpais.com/america/2026-12-15/el-chavismo-avanza-en-la-liberacion-de-todos-los-presos-politicos-con-la-mayor-concesion-desde-el-3-de-enero.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-16/caracas.webp",
+    "alt": "A wide view over a dense city of high-rise towers and hillside neighbourhoods in a green valley, with mountains behind.",
+    "caption": "Caracas seen from El Ávila mountain, in 2010. File photo of the city.",
+    "credit": "Olga Berrios / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+    "kind": "file",
+    "year": "2010",
+    "changes": "resized"
+   },
+   "edition": "2026-12-16#11"
+  },
+  {
+   "id": "minneapolis-agent-charged",
+   "date": "2026-12-15",
+   "kind": "Accountability",
+   "rights": [
+    "Life & safety"
+   ],
+   "place": "Minneapolis, United States",
+   "fig": "2",
+   "figcap": "murder counts filed",
+   "headline": "Agent charged over nurse's killing",
+   "text": "Prosecutors charged a federal agent with second-degree murder over the January killing of nurse Alex Pretti in Minneapolis. He has not been arrested; a warrant is out.",
+   "slide_head": "Agent charged",
+   "slide": "Murder charges over nurse shot in Minneapolis in January",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
     ]
    ],
    "link": [

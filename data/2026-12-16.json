@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-16",
+ "date_long": "Wed 16 Dec 2026",
+ "date_short": "Wed 16 Dec",
+ "window": "Tue 09:00 → Wed 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-16",
+ "focus": [
+  {
+   "slug": "siang",
+   "kicker": "Focus · Upper Siang, Arunachal Pradesh",
+   "title": "The fight over the Siang dam",
+   "dek": "Adi villages oppose a dam that would affect 27 villages. Two central teams visit Siang and Upper Siang from 17 Dec to consult residents.",
+   "src": "images/focus/siang/siang-river-2019.webp",
+   "alt": "A wide, calm river between forested hills, with tall grass in the foreground.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Asansol",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood",
+    "Accountability Watch"
+   ],
+   "sev": "orange",
+   "fig": "7",
+   "figcap": "bodies recovered",
+   "headline": "Seven bodies recovered; 50+ miners still trapped",
+   "text": "Seven bodies are recovered and over 50 miners are still trapped, officials say. Police booked seven people of the operator IMPPL for culpable homicide; a union had warned of safety lapses on 11 Dec.",
+   "src": [
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097779/bengal-mine-blast-seven-dead-search-for-over-50-continues"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece"
+    ]
+   ],
+   "lon": 86.85,
+   "lat": 23.73,
+   "photo": {
+    "src": "images/2026-12-16/raniganj-coalfield.webp",
+    "alt": "A small weathered temple with green and blue walls beside a huge banyan tree with hanging roots, among trees.",
+    "caption": "A temple in a coal-mining area of Raniganj, Paschim Bardhaman, in 2017. File photo of the coalfield; Chinakuri is nearby in Kulti.",
+    "credit": "Abhinaba Basu / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_in_Coal_mine,_Raniganj_India.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Chhattisgarh Legislative Assembly, Raipur, Chhattisgarh",
+   "short": "Raipur",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "15",
+   "figcap": "demands on Adivasi rights",
+   "headline": "Tear gas as Adivasi marchers enter Chhattisgarh Assembly",
+   "text": "Police used tear gas and water cannon after thousands of Adivasi protesters pressing 15 demands broke into the Assembly. The deputy CM says the CM ordered a probe and promised strict action.",
+   "src": [
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097776/chhattisgarh-police-fire-tear-gas-as-adivasi-protesters-vandalise-assembly"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece"
+    ]
+   ],
+   "lon": 81.63,
+   "lat": 21.25,
+   "photo": {
+    "src": "images/2026-12-16/raipur-jaistambh.webp",
+    "alt": "An aerial view of a busy city crossroads with a white pillar on a roundabout, traffic, shops and large billboards.",
+    "caption": "Jaistambh Chowk in central Raipur, Chhattisgarh's capital, in 2018. File photo of the city.",
+    "credit": "VishuN / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaistambh_Chowk,_Raipur_2018.png",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court, New Delhi (Matia camp, Goalpara, Assam)",
+   "short": "Goalpara",
+   "upheld": true,
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "60",
+   "figcap": "year-old freed",
+   "headline": "Top court frees ailing 60-year-old from detention camp",
+   "text": "The Supreme Court ordered the release of Bhanu Nessa, 60 and ill, held in Assam's Matia camp since May 2025 after being declared a foreigner. Her citizenship appeal is pending; no state response was reported.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/foreigners-act-proceedings-dont-bar-humanitarian-relief-supreme-court-orders-release-of-ailing-woman-from-detention-camp-562702"
+    ]
+   ],
+   "lon": 90.62,
+   "lat": 26.17,
+   "photo": {
+    "src": "images/2026-12-16/goalpara-matia.webp",
+    "alt": "Many wooden passenger boats moored at a muddy riverbank, crowded with people, under a grey sky.",
+    "caption": "Boats at the weekly market in Matia, Goalpara district, Assam, in 2018. File photo of the area.",
+    "credit": "Siddharthdhodapkar / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:River_Transport_in_Goalpara.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Supreme Court, New Delhi (Mumbai civic body case)",
+   "short": "Mumbai",
+   "upheld": true,
+   "rights": [
+    "Speech"
+   ],
+   "sev": "grey",
+   "fig": "4",
+   "figcap": "RTI users cleared",
+   "headline": "Court voids order shunning four RTI users",
+   "text": "The Supreme Court quashed Mumbai civic body circulars that branded four RTI applicants 'persona non grata', saying they defied the RTI Act and were issued without a hearing. No civic response was reported.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/top-stories/supreme-court-quashes-mumbai-corporation-circulars-declaring-4-rti-applicants-persona-non-grata-for-filing-repeated-applications-562588"
+    ]
+   ],
+   "lon": 72.835,
+   "lat": 18.94,
+   "photo": {
+    "src": "images/2026-12-16/bmc-hq.webp",
+    "alt": "The ornate stone facade of a Gothic-style building with domes, a central tower, a statue and a blue Marathi signboard.",
+    "caption": "The Brihanmumbai Municipal Corporation head office in Mumbai, in 2023. File photo.",
+    "credit": "iMahesh / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brihanmumbai_Municipal_Corporation_Head_Office.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "india",
+   "place": "Siang and Upper Siang districts, Arunachal Pradesh",
+   "short": "Siang",
+   "thread": "siang",
+   "focus": "siang",
+   "rights": [
+    "Land & livelihood",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "2",
+   "figcap": "central teams to visit",
+   "headline": "Centre sends teams to consult Siang villages",
+   "text": "The Home Ministry is sending two inter-ministerial teams to Siang and Upper Siang from Thursday to consult villagers on the proposed dam, which Adi communities oppose over displacement.",
+   "src": [
+    [
+     "Indian Express",
+     "https://indianexpress.com/article/india/arunachal-pradesh-siang-mega-dam-project-consultation-11007472/"
+    ]
+   ],
+   "lon": 95.33,
+   "lat": 28.07,
+   "n": 5,
+   "photo": {
+    "src": "images/focus/siang/siang-river-2014.webp",
+    "alt": "A turquoise river with a rocky bank in front and forested mountains behind.",
+    "caption": "The Siang river in Arunachal Pradesh, in 2014. File photo; the proposed dam would be built on this river.",
+    "credit": "Gurtej Chauhan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siang_River.jpg",
+    "kind": "file",
+    "year": "2014",
+    "changes": "cropped"
+   }
+  },
+  {
+   "region": "world",
+   "place": "Carrefour, near Port-au-Prince, Haiti",
+   "short": "Haiti",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "297",
+   "figcap": "killed 2–10 Dec",
+   "headline": "UN: 297 killed in Haiti anti-gang operation",
+   "text": "The UN recorded 297 killed and 150 injured in Carrefour from 2 to 10 Dec during an operation against gangs, and urged an inquiry into the conduct of security forces. No government response was reported.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqly40gg0jglo"
+    ]
+   ],
+   "lon": -72.4,
+   "lat": 18.54,
+   "photo": {
+    "src": "images/2026-11-13/haiti.webp",
+    "alt": "A busy street with crowds walking past stalls of clothes and goods, shop signs and low buildings.",
+    "caption": "A street in Port-au-Prince in 2012. File photo.",
+    "credit": "Alex Proimos / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_Au_Prince,_Haiti_(7664274188).jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized, a face blurred"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Blue Nile state, Sudan",
+   "short": "Blue Nile",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "443,000–500,000+",
+   "figcap": "displaced",
+   "headline": "Blue Nile group: 500,000+ displaced, famine looms",
+   "text": "A Blue Nile civil-society group says over 500,000 have fled their homes, above agency estimates of 443,000–445,000, and warns of famine. Neither the army nor the RSF responded.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/civil-society-warns-of-famine-as-people-flee-homes-in-blue-nile"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Radio Tamazuj Arabic",
+     "https://www.radiotamazuj.org/ar/news/article/%d9%85%d8%a8%d8%a7%d8%af%d8%b1%d8%a9-%d9%85%d8%af%d9%86%d9%8a%d8%a9-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-500-%d8%a3%d9%84%d9%81-%d8%b4%d8%ae%d8%b5-%d9%81%d8%b1%d9%88%d8%a7-%d9%85%d9%86-%d9%85%d9%86"
+    ]
+   ],
+   "lon": 34.36,
+   "lat": 11.79,
+   "photo": {
+    "src": "images/2026-10-23/damazin.webp",
+    "alt": "Rooftops and a tall beige building seen through the branches of a leafy tree under a hazy sky.",
+    "caption": "A street view in Damazin (Ed Damazin), capital of Blue Nile state, in 2019. File photo.",
+    "credit": "Ola.mahadi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damazin_City.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "cropped"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Along the 'Yellow Line', Gaza",
+   "short": "Gaza",
+   "thread": "palestine",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "65%",
+   "figcap": "of Gaza under restrictions",
+   "headline": "HRW: Israeli military conduct impedes Gaza aid",
+   "text": "HRW says shootings near the shifting 'Yellow Line' forced all eight aid groups it spoke to to cut or suspend work; OCHA says restrictions cover 65% of Gaza. No Israeli military response was reported.",
+   "src": [
+    [
+     "HRW",
+     "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Human Rights Watch (Arabic)",
+     "https://www.hrw.org/ar/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+    ]
+   ],
+   "lon": 34.31,
+   "lat": 31.35,
+   "photo": {
+    "src": "images/2026-11-13/khanyounis.webp",
+    "alt": "A wide field of rubble and collapsed buildings under a low sun, with a few people walking through.",
+    "caption": "Ruins in Khan Younis in December 2024. File photo.",
+    "credit": "Felton Davis / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:24-12-07_03_Khan_Younis_Ruins.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 8,
+   "focus": "palestine"
+  },
+  {
+   "region": "world",
+   "place": "Gumuruk, Greater Pibor Administrative Area, South Sudan",
+   "short": "Gumuruk",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "30,000+",
+   "figcap": "displaced",
+   "headline": "Armed youth overrun Gumuruk; 30,000+ flee",
+   "text": "Armed youth from Ayod County overran Gumuruk town on Tuesday, displacing more than 30,000 civilians, the area's information minister said. Jonglei officials say they are working to make the groups stand down.",
+   "src": [
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/armed-youth-overrun-gumuruk-town-following-fighting"
+    ]
+   ],
+   "lon": 33.33,
+   "lat": 6.65,
+   "photo": {
+    "src": "images/2026-12-16/pibor-aerial.webp",
+    "alt": "An aerial view of flat green savannah dotted with trees and a few clearings, stretching to the horizon.",
+    "caption": "Savannah near Pibor, South Sudan, seen from the air in 2012. File photo of the area.",
+    "credit": "Олег Сокол / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pibor,_South_Sudan_-_panoramio.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized"
+   },
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Coastal Highway near Pasni, Gwadar, Balochistan, Pakistan",
+   "short": "Balochistan",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "10",
+   "figcap": "civilians killed",
+   "headline": "Gunmen kill 10 civilians on Balochistan highway",
+   "text": "Pakistan's military says separatists killed 10 civilians and wounded three on the Coastal Highway near Pasni after a failed attack; the BLF claimed attacks on naval and coastguard posts there.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+    ]
+   ],
+   "local": [
+    [
+     "ur",
+     "BBC Urdu",
+     "https://www.bbc.com/urdu/articles/c6ly5ke3dvw4o"
+    ]
+   ],
+   "lon": 63.47,
+   "lat": 25.26,
+   "photo": {
+    "src": "images/2026-12-16/gwadar-road.webp",
+    "alt": "A straight dirt road across flat sandy ground beside tall pale cliffs, under a clear blue sky.",
+    "caption": "A road near Gwadar, Balochistan, in 2016. File photo of Gwadar district; Pasni is a town in the district.",
+    "credit": "Ghulam Murtaza / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Road_near_Gwadar_in_Balochistan.jpg",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 10
+  },
+  {
+   "region": "world",
+   "place": "Caracas, Venezuela",
+   "short": "Venezuela",
+   "upheld": true,
+   "rights": [
+    "Due process & detention",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "141",
+   "figcap": "freed by Tuesday",
+   "headline": "Venezuela pardons about 1,000 held over protests",
+   "text": "Venezuela's interim president pardoned about 1,000 people charged over political unrest, 300 of them in prison; Foro Penal counted 141 freed by Tuesday. The government denies holding political prisoners.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+    ],
+    [
+     "El País (Spanish)",
+     "https://elpais.com/america/2026-12-15/el-chavismo-avanza-en-la-liberacion-de-todos-los-presos-politicos-con-la-mayor-concesion-desde-el-3-de-enero.html"
+    ]
+   ],
+   "local": [
+    [
+     "es",
+     "El País",
+     "https://elpais.com/america/2026-12-15/el-chavismo-avanza-en-la-liberacion-de-todos-los-presos-politicos-con-la-mayor-concesion-desde-el-3-de-enero.html"
+    ]
+   ],
+   "lon": -66.9,
+   "lat": 10.49,
+   "photo": {
+    "src": "images/2026-12-16/caracas.webp",
+    "alt": "A wide view over a dense city of high-rise towers and hillside neighbourhoods in a green valley, with mountains behind.",
+    "caption": "Caracas seen from El Ávila mountain, in 2010. File photo of the city.",
+    "credit": "Olga Berrios / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+    "kind": "file",
+    "year": "2010",
+    "changes": "resized"
+   },
+   "n": 11
+  }
+ ]
+}

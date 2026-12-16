@@ -1,0 +1,83 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 81.63,
+   "lat": 21.25,
+   "sev": "grey",
+   "label": "Raipur"
+  },
+  {
+   "n": 3,
+   "lon": 90.62,
+   "lat": 26.17,
+   "sev": "grey",
+   "label": "Goalpara"
+  },
+  {
+   "n": 4,
+   "lon": 72.835,
+   "lat": 18.94,
+   "sev": "grey",
+   "label": "Mumbai"
+  },
+  {
+   "n": 5,
+   "lon": 95.33,
+   "lat": 28.07,
+   "sev": "grey",
+   "label": "Siang"
+  }
+ ],
+ "world": [
+  {
+   "n": 6,
+   "lon": -72.4,
+   "lat": 18.54,
+   "sev": "orange",
+   "label": "Haiti"
+  },
+  {
+   "n": 7,
+   "lon": 34.36,
+   "lat": 11.79,
+   "sev": "orange",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 8,
+   "lon": 34.31,
+   "lat": 31.35,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 9,
+   "lon": 33.33,
+   "lat": 6.65,
+   "sev": "orange",
+   "label": "Gumuruk"
+  },
+  {
+   "n": 10,
+   "lon": 63.47,
+   "lat": 25.26,
+   "sev": "orange",
+   "label": "Balochistan"
+  },
+  {
+   "n": 11,
+   "lon": -66.9,
+   "lat": 10.49,
+   "sev": "grey",
+   "label": "Venezuela"
+  }
+ ]
+}

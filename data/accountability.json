@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "figures": [
   {
    "fig": "170",
@@ -1442,13 +1442,14 @@
    "date": "2026-12-13",
    "power": "Mine operator (private contractor of ECL)",
    "head": "Mine blast traps dozens; operator's executives arrested",
-   "text": "A blast at ECL's Chinakuri colliery on 13 Dec left 40–57 miners feared trapped; one body has been recovered. A miner alleges no safety precautions were followed after the private operator took over.",
-   "official": "Police arrested two executives of Innovative Mining Projects, which runs the mine for ECL, and were told to arrest five more, including the owner. The company had not responded to the safety allegations; the cause is not confirmed.",
+   "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed at least seven miners; over 50 are still trapped. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
+   "official": "Police registered an FIR on 14 Dec against seven people of operator IMPPL for culpable homicide and negligence, and arrested two executives. The company had not responded to the safety allegations; the cause is not confirmed.",
    "steps": [
     {
      "step": "FIR",
      "status": "done",
-     "date": "2026-12-14"
+     "date": "2026-12-14",
+     "note": "BNS s.105 against 7 of IMPPL"
     },
     {
      "step": "Arrests",
@@ -1471,6 +1472,14 @@
    ],
    "src": [
     [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece"
+    ],
+    [
+     "Scroll",
+     "https://scroll.in/latest/1097779/bengal-mine-blast-seven-dead-search-for-over-50-continues"
+    ],
+    [
      "Outlook",
      "https://www.outlookindia.com/national/west-bengal-mine-blast-rescuers-may-need-another-1012-hours-to-reach-site-says-cm-suvendu-adhikari"
     ],
@@ -1479,7 +1488,50 @@
      "https://www.aninews.in/news/national/general-news/asansol-mine-explosion-2-arrested-cm-adhikari-says-pm-modi-assured-support-as-rescue-ops-continue16020261214132715/"
     ]
    ],
-   "checked": "2026-12-15"
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "minneapolis-pretti-shooting",
+   "region": "world",
+   "kind": "Police force",
+   "state": "United States",
+   "place": "Minneapolis, Minnesota, United States",
+   "date": "2026-01-24",
+   "power": "Federal immigration agents (US Customs and Border Protection)",
+   "head": "Nurse shot by agent; agent charged with murder",
+   "text": "Alex Pretti, an intensive-care nurse recording immigration agents in Minneapolis, was shot dead on 24 Jan. The criminal complaint says he had been disarmed and restrained when an agent fired eight times.",
+   "official": "Hennepin County charged CBP agent Jesus Ochoa with two counts of second-degree murder on 15 Dec and issued a nationwide warrant. A second agent who fired is under investigation. No DHS response to the charges was reported.",
+   "steps": [
+    {
+     "step": "Investigation",
+     "status": "done"
+    },
+    {
+     "step": "Charges",
+     "status": "done",
+     "date": "2026-12-15",
+     "note": "2 counts of second-degree murder"
+    },
+    {
+     "step": "Arrest",
+     "status": "open"
+    },
+    {
+     "step": "Trial",
+     "status": "open"
+    },
+    {
+     "step": "Verdict",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+    ]
+   ],
+   "checked": "2026-12-16"
   }
  ]
 }
