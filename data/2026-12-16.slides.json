@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Carrefour, Haiti", "297 killed in anti-gang operation"],
+  ["Asansol, West Bengal", "7 dead, 50+ miners still trapped"],
+  ["Blue Nile, Sudan", "500,000+ displaced, group warns of famine"],
+  ["Raipur, Chhattisgarh", "Tear gas at Adivasi Assembly protest"]
+ ],
+ "stories": [
+  {"n": 6, "label": "Haiti", "fig": "297", "figlab": "killed in Carrefour, 2–10 Dec",
+   "place": "Carrefour, Haiti", "head": "UN counts the dead of an anti-gang push",
+   "bullets": ["150 injured; the UN says the true toll is likely higher.", "UN rights chief urges an inquiry into security forces' conduct.", "No Haitian government response was reported."],
+   "src": "BBC"},
+  {"n": 1, "label": "Accountability Watch", "fig": "7", "figlab": "bodies recovered",
+   "place": "Asansol, West Bengal", "head": "50+ miners still trapped",
+   "bullets": ["Rescue in its fourth day amid toxic gases.", "A union warned of 'grave danger' on 11 Dec.", "Police booked 7 of operator IMPPL for culpable homicide."],
+   "src": "Scroll · The Hindu"},
+  {"n": 7, "label": "Sudan's war", "fig": "443,000–500,000+", "figlab": "displaced in Blue Nile",
+   "place": "Blue Nile, Sudan", "head": "Local group warns of famine",
+   "bullets": ["Agencies estimate 443,000–445,000; a civil-society group says 500,000+.", "Fighting has disrupted farming and aid access.", "Neither the army nor the RSF responded."],
+   "src": "Radio Tamazuj"},
+  {"n": 2, "label": "India · Assembly", "fig": "15", "figlab": "demands on Adivasi rights",
+   "place": "Raipur, Chhattisgarh", "head": "Tear gas as protesters enter Assembly",
+   "bullets": ["Thousands broke in; police used tear gas and water cannon.", "Demands include forest rights and return of Salwa Judum displaced.", "The CM ordered a probe; the government promises strict action."],
+   "src": "Scroll · The Hindu"}
+ ]
+}
