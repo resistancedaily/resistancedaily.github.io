@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-17",
+ "date_long": "Thu 17 Dec 2026",
+ "date_short": "Thu 17 Dec",
+ "window": "Wed 09:00 → Thu 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-17",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "UNICEF says 257,000+ people have fled their homes in Blue Nile this year, half of them children; at least 10 children have been killed there since mid-October.",
+   "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+   "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Asansol",
+   "thread": "asansol-mine",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "18",
+   "figcap": "dead",
+   "headline": "Mine toll rises to 18; about 40 missing",
+   "text": "Rescuers have recovered 18 bodies from the Chinakuri mine and about 40 workers are still missing, officials say. ECL's chairman admitted lapses in monitoring privately run mines.",
+   "src": [
+    [
+     "The Morning Voice",
+     "https://tmv.in/article/west-bengal-mine-blast-toll-rises-to-18-rescue-teams-race-to-reach-40-trapped-workers"
+    ],
+    [
+     "Sentinel Assam",
+     "https://www.sentinelassam.com/breakingnews/asansol-mine-blast-death-toll-rises-to-18-around-40-miners-still-trapped-as-army-joins-rescue"
+    ]
+   ],
+   "lon": 86.85,
+   "lat": 23.73,
+   "photo": {
+    "src": "images/2026-12-17/kulti-station.webp",
+    "alt": "A long blue and white passenger train at a station platform shaded by large trees, with people standing at the doors.",
+    "caption": "Kulti railway station, Asansol, in 2015. File photo of the town where the Chinakuri mine lies.",
+    "credit": "Anup Sadi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulti_railway_station.JPG",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Chhattisgarh Legislative Assembly, Nava Raipur, Chhattisgarh",
+   "short": "Raipur",
+   "rights": [
+    "Assembly",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "4",
+   "figcap": "FIRs filed",
+   "headline": "Four FIRs filed after Adivasi protest at Assembly",
+   "text": "Police filed four FIRs, one including attempt to murder, after Adivasi protesters entered the Assembly on 15 Dec; no arrests are reported. The state set up a 15-member panel on their demands.",
+   "src": [
+    [
+     "Siasat (PTI)",
+     "https://www.siasat.com/chhattisgarh-assembly-tribal-protest-four-firs-registered-3602790/"
+    ],
+    [
+     "India TV",
+     "https://www.indiatvnews.com/chhattisgarh/4-firs-filed-after-tribal-group-s-protest-vandalism-at-chhattisgarh-assembly-2026-12-17-1062089"
+    ]
+   ],
+   "lon": 81.79,
+   "lat": 21.16,
+   "photo": {
+    "src": "images/2026-12-16/raipur-jaistambh.webp",
+    "alt": "An aerial view of a busy city crossroads with a white pillar on a roundabout, traffic, shops and large billboards.",
+    "caption": "Jaistambh Chowk in central Raipur, Chhattisgarh's capital, in 2018. File photo of the city.",
+    "credit": "VishuN / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaistambh_Chowk,_Raipur_2018.png",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "₹23,000",
+   "figcap": "wage sought",
+   "headline": "Anganwadi sit-in continues as talks with CM fail",
+   "text": "Anganwadi workers paid ₹12,000 a month stayed overnight at Freedom Park seeking ₹23,000 after talks failed on 16 Dec. The CM promised a hike in the next budget but gave nothing in writing.",
+   "src": [
+    [
+     "Public TV English",
+     "https://english.publictv.in/anganwadi-workers-launch-indefinite-strike-for-higher-wages-cms-assurance-fails-to-break-deadlock"
+    ],
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-anganwadi-workers-begin-overnight-protest-for-better-pay-4257109"
+    ]
+   ],
+   "lon": 77.5826,
+   "lat": 12.9785,
+   "photo": {
+    "src": "images/2026-10-24/bengaluru-freedom-park.webp",
+    "alt": "Large green letters reading Freedom Park in English and Kannada on a blue wall, with trees below.",
+    "caption": "The entrance sign at Freedom Park, Bengaluru's designated protest venue.",
+    "credit": "Diham / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park_Entrance.jpeg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "cropped"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "UNDOF position Alpha 12, southern Syria",
+   "short": "Golan",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "4",
+   "figcap": "peacekeepers killed",
+   "headline": "Israeli shell kills four UN peacekeepers in Syria",
+   "text": "An Israeli artillery shell hit UN position Alpha 12 in southern Syria on 16 Dec, killing four Nepalese peacekeepers and wounding 15. Israel's military called it inadvertent and opened an inquiry.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+    ]
+   ],
+   "lon": 35.82,
+   "lat": 33.13,
+   "photo": {
+    "src": "images/2026-12-17/undof-vehicle.webp",
+    "alt": "A white UN off-road vehicle with UNDOF number plates parked on a wet road beside bare trees and a blue UN flag.",
+    "caption": "A UNDOF peacekeepers' vehicle near Majdal Shams in the Golan Heights, in 2012. File photo.",
+    "credit": "Spaceboyjosh / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:UNDOF_Golan_Heights_vehicle.JPG",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Nuseirat refugee camp, central Gaza",
+   "short": "Gaza",
+   "thread": "palestine",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "1,700+",
+   "figcap": "killed since ceasefire",
+   "headline": "Strike on Nuseirat apartment kills one",
+   "text": "An Israeli strike on an apartment near Nuseirat camp killed one Palestinian and injured several on 16 Dec. Gaza's Health Ministry counts 1,700+ killed since the ceasefire; Israel's military had not commented.",
+   "src": [
+    [
+     "WAFA",
+     "https://english.wafa.ps/Pages/Details/177893"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-16-2026/"
+    ],
+    [
+     "Democracy Now!",
+     "https://www.democracynow.org/2026/12/16/headlines/israeli_forces_kill_two_palestinians_in_gaza"
+    ]
+   ],
+   "lon": 34.39,
+   "lat": 31.45,
+   "photo": {
+    "src": "images/2026-11-19/nuseirat-aerial.webp",
+    "alt": "An aerial view of a dense crowd filling a road junction between sandy ground, trees and a few buildings, with vehicles among the people.",
+    "caption": "Displaced Palestinians gather in northern Nuseirat waiting to return to their homes, in January 2025. File photo.",
+    "credit": "Ashraf Amra / UNRWA, via Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:An_aerial_photo_of_displaced_Palestinians_waiting_in_northern_Nuseirat_to_return_to_their_homes_in_Gaza.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "En Nuhoud, West Kordofan, and Geisan, Blue Nile, Sudan",
+   "short": "Kordofan",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "33",
+   "figcap": "civilians killed",
+   "headline": "Drones and a landmine kill 33 in Sudan",
+   "text": "Reported army drone strikes killed 17 civilians in West Kordofan, and a landmine killed 16, including 15 women, in Blue Nile, Dabanga reported on 15 Dec. The army had not responded.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+    ],
+    [
+     "Sudan Tribune",
+     "https://sudantribune.com/article/322359"
+    ]
+   ],
+   "lon": 28.43,
+   "lat": 12.7,
+   "photo": {
+    "src": "images/2026-11-17/west-kordofan-muglad.webp",
+    "alt": "A wide dirt street at sunset with low buildings, trees, a white pickup truck and a few people walking.",
+    "caption": "A street in Muglad, West Kordofan, in 2011. File photo of the state.",
+    "credit": "Julia Joerin / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muglad_in_front_of_ICRC_office_2011.jpg",
+    "kind": "file",
+    "year": "2011",
+    "changes": "resized"
+   },
+   "n": 6
+  }
+ ]
+}

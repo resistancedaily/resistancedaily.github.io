@@ -1,0 +1,48 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 81.79,
+   "lat": 21.16,
+   "sev": "grey",
+   "label": "Raipur"
+  },
+  {
+   "n": 3,
+   "lon": 77.5826,
+   "lat": 12.9785,
+   "sev": "grey",
+   "label": "Bengaluru"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 35.82,
+   "lat": 33.13,
+   "sev": "orange",
+   "label": "Golan"
+  },
+  {
+   "n": 5,
+   "lon": 34.39,
+   "lat": 31.45,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 6,
+   "lon": 28.43,
+   "lat": 12.7,
+   "sev": "orange",
+   "label": "Kordofan"
+  }
+ ]
+}
