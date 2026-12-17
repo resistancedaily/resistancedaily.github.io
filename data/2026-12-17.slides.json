@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Asansol, West Bengal", "Mine toll 18; about 40 still missing"],
+  ["Golan, Syria", "Israeli shell kills 4 UN peacekeepers"],
+  ["Kordofan & Blue Nile, Sudan", "Drones and a landmine kill 33"],
+  ["Bengaluru, Karnataka", "Anganwadi sit-in goes on after talks fail"]
+ ],
+ "stories": [
+  {"n": 1, "label": "Chinakuri mine blast", "fig": "18", "figlab": "miners dead",
+   "place": "Asansol, West Bengal", "head": "About 40 workers still missing",
+   "bullets": ["Rescue teams battle toxic gas in the Chinakuri mine.", "Two operator officials were arrested; a case names seven.", "ECL's chairman admitted lapses in monitoring private mines."],
+   "src": "The Morning Voice · Sentinel Assam"},
+  {"n": 4, "label": "Golan, Syria", "fig": "4", "figlab": "UN peacekeepers killed",
+   "place": "Southern Syria", "head": "Israeli shell hits UN position",
+   "bullets": ["Four Nepalese peacekeepers killed and 15 wounded on 16 Dec.", "The shell hit UNDOF position Alpha 12.", "Israel's military called it inadvertent and opened an inquiry."],
+   "src": "Al Jazeera"},
+  {"n": 6, "label": "Sudan's war", "fig": "33", "figlab": "civilians killed",
+   "place": "West Kordofan & Blue Nile", "head": "Drones and a landmine kill 33",
+   "bullets": ["Reported army drone strikes killed 17 in West Kordofan.", "A landmine killed 16 in Blue Nile, including 15 women.", "The army had not responded."],
+   "src": "Dabanga · Sudan Tribune"},
+  {"n": 3, "label": "Karnataka · Assembly", "fig": "₹23,000", "figlab": "monthly wage sought",
+   "place": "Freedom Park, Bengaluru", "head": "Anganwadi sit-in continues",
+   "bullets": ["Workers are paid ₹12,000 a month now.", "Talks with the CM failed on 16 Dec.", "The CM promised a budget hike, but nothing in writing."],
+   "src": "Public TV English · Deccan Herald"}
+ ]
+}
