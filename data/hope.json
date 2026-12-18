@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "id": "wadi-rahim-arson-arrests",
+   "date": "2026-12-17",
+   "kind": "Accountability",
+   "rights": [
+    "Life & safety",
+    "Due process"
+   ],
+   "place": "Wadi Rahim, occupied West Bank",
+   "fig": "10",
+   "figcap": "suspects arrested",
+   "headline": "10 arrested over arson at Palestinian home",
+   "text": "Israeli police arrested 10 suspects after an arson attack on a Palestinian home in Wadi Rahim. None has been charged; attacks the same night in Kur and Taybeh had no reported arrests.",
+   "slide_head": "Arson suspects arrested",
+   "slide": "10 held after attack on a Palestinian home",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-19/taybeh-street.webp",
+    "alt": "A stone house with a red tiled roof on a quiet street corner under a blue sky.",
+    "caption": "A street in Taybeh, in the occupied West Bank.",
+    "credit": "Bukvoed / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tayibe-WB-459.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "cropped"
+   },
+   "edition": "2026-12-18#5",
+   "link": [
+    "Palestine Focus",
+    "focus/palestine.html"
+   ]
+  },
   {
    "id": "calcutta-sir-doorstep-stay",
    "date": "2026-12-01",

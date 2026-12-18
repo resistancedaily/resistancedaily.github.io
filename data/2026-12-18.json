@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-18",
+ "date_long": "Fri 18 Dec 2026",
+ "date_short": "Fri 18 Dec",
+ "window": "Thu 09:00 → Fri 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-18",
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "HRW says at least three children have been killed near Gaza's Yellow Line since 10 Dec. In the West Bank, police held 10 suspects over an arson attack on a Palestinian home.",
+   "src": "images/2026-10-19/gaza-deir-el-balah-tents.webp",
+   "alt": "People in dark clothing stand among plastic-sheet tents in heavy rain on muddy ground.",
+   "photos": 8
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Asansol",
+   "thread": "asansol-mine",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "36",
+   "figcap": "dead",
+   "headline": "Mine toll reaches 36; about 26 still trapped",
+   "text": "Rescuers found 18 more bodies on 17 Dec, taking the Chinakuri toll to 36; about 26 workers are still trapped. Two operator officials are arrested; the coal minister ordered a nationwide mine safety review.",
+   "src": [
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-36-families-await-dna-results-for-identification-4258445"
+    ],
+    [
+     "The Federal",
+     "https://thefederal.com/category/states/east/west-bengal/chinakuri-mine-rescue-search-asansol-blast-latest-news-266438"
+    ],
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/india/mine-blast-death-toll-rises-to-33-as-manager-arrested-in-connection-with-deadly-explosion"
+    ]
+   ],
+   "lon": 86.85,
+   "lat": 23.73,
+   "photo": {
+    "src": "images/2026-12-14/wb-coal-mine.webp",
+    "alt": "A wide open-cast pit of grey and tan earth, with heaps of spoil and a haul road under a hazy sky.",
+    "caption": "An open-cast coal mine in West Bengal, in 2017. File photo of the state's coal belt; Chinakuri is an underground mine.",
+    "credit": "Choti hussain / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Morabadi, Ranchi, Jharkhand",
+   "short": "Ranchi",
+   "rights": [
+    "Assembly",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "100+",
+   "figcap": "detained",
+   "headline": "100+ students detained on march for exam probe",
+   "text": "Police detained over 100 students marching in Ranchi on 17 Dec to demand a CBI probe into alleged recruitment-exam irregularities. Police said they defied prohibitory orders in force since Tuesday.",
+   "src": [
+    [
+     "The Pioneer (PTI)",
+     "https://www.dailypioneer.com/india/jharkhand-students-detained-ranchi-recruitment-exam-protest"
+    ],
+    [
+     "ThePrint (PTI)",
+     "https://theprint.in/india/jpsc-jssc-exam-row-over-100-students-detained-in-ranchi-during-protest-bjp-leaders-stage-stir/3129868"
+    ]
+   ],
+   "lon": 85.33,
+   "lat": 23.38,
+   "photo": {
+    "src": "images/2026-11-26/ranchi-road.webp",
+    "alt": "A wide, empty two-lane road with street lamps and roadside trees under heavy grey clouds.",
+    "caption": "A road leading into Ranchi from Birsa Munda Airport, in 2018. File photo of the city.",
+    "credit": "IM3847 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Road_leading_to_Ranchi_city_from_Bisra_Munda_Airport.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "₹23,000",
+   "figcap": "wage sought",
+   "headline": "Anganwadi sit-in goes on; budget promise rejected",
+   "text": "Over 3,000 anganwadi workers and assistants kept up their day-and-night sit-in at Freedom Park on 17 Dec, seeking ₹23,000 a month. They rejected the CM's promise to consider a hike in the next budget.",
+   "src": [
+    [
+     "UNI",
+     "https://www.uniindia.com/south-india/agitation-anganwadi-indefinite/279864"
+    ]
+   ],
+   "lon": 77.58,
+   "lat": 12.98,
+   "photo": {
+    "src": "images/2026-10-24/bengaluru-freedom-park.webp",
+    "alt": "Large green letters reading Freedom Park in English and Kannada on a blue wall, with trees below.",
+    "caption": "The entrance sign at Freedom Park, Bengaluru's designated protest venue.",
+    "credit": "Diham / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park_Entrance.jpeg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "cropped"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Gaza Strip, near the 'Yellow Line'",
+   "short": "Gaza",
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "children killed",
+   "headline": "HRW: children killed near Gaza's Yellow Line",
+   "text": "At least three children have been killed near the Yellow Line since 10 Dec, HRW said on 17 Dec. Israel's military has told AP it does not target civilians solely for approaching the line.",
+   "src": [
+    [
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children"
+    ]
+   ],
+   "lon": 34.35,
+   "lat": 31.42,
+   "photo": {
+    "src": "images/focus/palestine/tent.webp",
+    "alt": "A canvas tent with a mattress and plastic chairs in front, pitched among the concrete rubble of collapsed buildings.",
+    "caption": "A tent among the rubble of a destroyed house in Gaza, January 2025.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_tent_set_up_by_the_homeowner_among_the_rubble_of_his_house_after_an_Israeli_airstrike_in_Gaza_war.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Wadi Rahim, South Hebron Hills, occupied West Bank",
+   "short": "West Bank",
+   "thread": "palestine",
+   "upheld": true,
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "10",
+   "figcap": "suspects held",
+   "headline": "10 held after arson at West Bank home",
+   "text": "Israeli police arrested 10 suspects after arson at a Palestinian home in Wadi Rahim overnight into 17 Dec. No arrests were reported for same-night attacks in Kur and Taybeh; the army condemned them.",
+   "src": [
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/"
+    ],
+    [
+     "Anadolu (via A News)",
+     "https://www.anews.com.tr/middle-east/2026/12/17/israeli-occupiers-attack-mosque-in-northern-west-bank-amid-rising-tensions"
+    ]
+   ],
+   "lon": 35.12,
+   "lat": 31.4,
+   "photo": {
+    "src": "images/2026-10-19/taybeh-street.webp",
+    "alt": "A stone house with a red tiled roof on a quiet street corner under a blue sky.",
+    "caption": "A street in Taybeh, in the occupied West Bank.",
+    "credit": "Bukvoed / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tayibe-WB-459.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Kigali, Rwanda (Sudan talks)",
+   "short": "Kigali",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "Truce",
+   "figcap": "sought first",
+   "headline": "Sudanese civilian groups seek humanitarian truce first",
+   "text": "Sudanese civilian groups meeting in Kigali agreed to seek a humanitarian truce before political talks and urged detainees' release, Dabanga reported on 17 Dec. Three groups stayed away; no army or RSF response was reported.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
+    ]
+   ],
+   "lon": 30.06,
+   "lat": -1.95,
+   "photo": {
+    "src": "images/2026-11-17/kigali-street.webp",
+    "alt": "A quiet paved road with a pavement, young trees and a grass verge, with factory buildings on a hill behind.",
+    "caption": "A street in an industrial area of Kigali, Rwanda, in 2024. File photo of the city.",
+    "credit": "Rachelboo2 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Kigali_street.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Pristina, Kosovo",
+   "short": "Pristina",
+   "rights": [
+    "Assembly",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "18",
+   "figcap": "injured",
+   "headline": "18 hurt as police tear-gas Pristina protest",
+   "text": "Police tear-gassed several hundred protesters outside a Pristina police station on 17 Dec after an opposition leader's detention; 15 protesters and three officers were hurt. A court freed him that night.",
+   "src": [
+    [
+     "Free Malaysia Today (AFP)",
+     "https://freemalaysiatoday.com/category/world/2026/12/18/protesters-clash-with-cops-in-kosovo-after-ex-pm-detained"
+    ]
+   ],
+   "lon": 21.16,
+   "lat": 42.66,
+   "photo": {
+    "src": "images/2026-12-18/pristina-boulevard.webp",
+    "alt": "A wide pedestrian boulevard in light snow, lined with bare trees, kiosks and apartment blocks, with blue and yellow banners strung overhead and two workers in orange walking away.",
+    "caption": "Mother Teresa Boulevard, central Pristina, in February 2018. File photo of the city.",
+    "credit": "Albinfo / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mother_Teresa_Boulveard_with_snow.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "cropped, resized"
+   },
+   "n": 7
+  }
+ ]
+}

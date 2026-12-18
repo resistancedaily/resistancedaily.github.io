@@ -5,7 +5,7 @@
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
  "dek": "A girl was shot dead near Deir al-Balah and a tent strike killed three on 13 Dec; Israel says it targeted militants and was unaware of the girl's death.",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -822,6 +822,20 @@
      "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
     ]
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Human Rights Watch said on 17 December that at least three children have been killed near the Yellow Line since the new Israeli government took office on 10 December, citing media reports; UNICEF counted 340 children killed since the ceasefire by October, nearly half near the line. Israel's military told AP in May it does not target civilians solely for approaching the line. In the West Bank, police arrested 10 suspects after an overnight arson attack on a Palestinian home in Wadi Rahim; attacks in Kur and Taybeh the same night had no reported arrests, and the army condemned them.",
+   "src": [
+    [
+     "HRW",
+     "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -950,11 +964,12 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-18"
  ],
  "whats_new": {
-  "date": "2026-12-16",
-  "text": "HRW says shootings near Gaza's shifting 'Yellow Line' forced all eight aid groups it spoke to to cut or suspend work; OCHA says restrictions cover 65% of Gaza."
+  "date": "2026-12-18",
+  "text": "HRW says at least three children have been killed near Gaza's Yellow Line since 10 Dec. In the West Bank, police held 10 suspects over an arson attack on a Palestinian home."
  },
  "instagram": {
   "hashtags": [

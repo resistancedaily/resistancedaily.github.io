@@ -3,7 +3,7 @@
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
  "dek": "UNICEF says 257,000+ people have fled their homes in Blue Nile this year, half of them children; at least 10 children have been killed there since mid-October.",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -839,6 +839,16 @@
      "https://www.radiotamazuj.org/en/news/article/eight-countries-warn-of-escalation-rsf-buildup-on-sudans-eastern-border"
     ]
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Sudanese civilian and political groups meeting in Kigali agreed on 16 December to pursue a humanitarian truce before an inclusive political dialogue, calling it a step toward a full ceasefire, and urged the release of prisoners, detainees and the forcibly disappeared. The UN, African Union and EU attended; the Tasees alliance and two other groups stayed away. No army or RSF response was reported.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
+    ]
+   ]
   }
  ],
  "official": {
@@ -954,7 +964,8 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-18"
  ],
  "instagram": {
   "caption": "",
@@ -971,8 +982,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-16",
-  "text": "A Blue Nile civil-society group says 500,000+ have fled their homes, above agency estimates of 443,000–445,000, and warns of famine. Eight countries urged restraint over the escalation."
+  "date": "2026-12-18",
+  "text": "Sudanese civilian groups meeting in Kigali agreed to seek a humanitarian truce before political talks and urged detainees' release; no army or RSF response was reported."
  },
  "summary": [
   {

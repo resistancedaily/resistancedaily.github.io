@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 85.33,
+   "lat": 23.38,
+   "sev": "grey",
+   "label": "Ranchi"
+  },
+  {
+   "n": 3,
+   "lon": 77.58,
+   "lat": 12.98,
+   "sev": "grey",
+   "label": "Bengaluru"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 34.35,
+   "lat": 31.42,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 5,
+   "lon": 35.12,
+   "lat": 31.4,
+   "sev": "grey",
+   "label": "West Bank"
+  },
+  {
+   "n": 6,
+   "lon": 30.06,
+   "lat": -1.95,
+   "sev": "grey",
+   "label": "Kigali"
+  },
+  {
+   "n": 7,
+   "lon": 21.16,
+   "lat": 42.66,
+   "sev": "grey",
+   "label": "Pristina"
+  }
+ ]
+}

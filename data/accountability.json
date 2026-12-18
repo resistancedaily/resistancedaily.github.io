@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "figures": [
   {
    "fig": "170",
@@ -1442,8 +1442,8 @@
    "date": "2026-12-13",
    "power": "Mine operator (private contractor of ECL)",
    "head": "Mine blast traps dozens; operator's executives arrested",
-   "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed at least seven miners; over 50 are still trapped. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
-   "official": "Police registered an FIR on 14 Dec against seven people of operator IMPPL for culpable homicide and negligence, and arrested two executives. The company had not responded to the safety allegations; the cause is not confirmed.",
+   "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed at least 36 miners; about 26 are still trapped. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
+   "official": "Police registered an FIR on 14 Dec against seven people of operator IMPPL for culpable homicide and negligence; two are arrested and five absconding, with look-out circulars issued. The coal minister ordered a nationwide mine safety review on 17 Dec; the cause is not confirmed.",
    "steps": [
     {
      "step": "FIR",
@@ -1459,7 +1459,8 @@
     },
     {
      "step": "Inquiry into cause",
-     "status": "open"
+     "status": "open",
+     "note": "Nationwide safety review ordered 17 Dec; CM open to a CBI probe"
     },
     {
      "step": "Chargesheet",
@@ -1486,9 +1487,17 @@
     [
      "ANI",
      "https://www.aninews.in/news/national/general-news/asansol-mine-explosion-2-arrested-cm-adhikari-says-pm-modi-assured-support-as-rescue-ops-continue16020261214132715/"
+    ],
+    [
+     "Deccan Herald",
+     "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-36-families-await-dna-results-for-identification-4258445"
+    ],
+    [
+     "The Federal",
+     "https://thefederal.com/category/states/east/west-bengal/chinakuri-mine-rescue-search-asansol-blast-latest-news-266438"
     ]
    ],
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   {
    "id": "minneapolis-pretti-shooting",
