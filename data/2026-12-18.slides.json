@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Asansol, West Bengal", "Mine toll 36; about 26 still trapped"],
+  ["Gaza", "HRW: 3 children killed near Yellow Line"],
+  ["Ranchi, Jharkhand", "100+ students detained on exam march"],
+  ["West Bank", "10 held after arson at Palestinian home"]
+ ],
+ "stories": [
+  {"n": 1, "label": "Chinakuri mine blast", "fig": "36", "figlab": "miners dead",
+   "place": "Asansol, West Bengal", "head": "About 26 workers still trapped",
+   "bullets": ["18 more bodies were found on 17 Dec.", "Two operator officials are arrested; five absconding.", "Coal minister ordered a nationwide mine safety review."],
+   "src": "Deccan Herald · The Federal"},
+  {"n": 4, "label": "Palestine", "fig": "3", "figlab": "children killed since 10 Dec",
+   "place": "Gaza, near the Yellow Line", "head": "HRW: children killed near the line",
+   "bullets": ["HRW cited media reports, 17 Dec.", "Movement is restricted across 65% of Gaza, OCHA says.", "Israel's military says it does not target civilians solely for approaching."],
+   "src": "Human Rights Watch"},
+  {"n": 2, "label": "Ranchi · Assembly", "fig": "100+", "figlab": "students detained",
+   "place": "Ranchi, Jharkhand", "head": "Detained on march for exam probe",
+   "bullets": ["They sought a CBI probe into recruitment exams.", "Held at the Khelgaon complex on 17 Dec.", "Police say they defied prohibitory orders."],
+   "src": "The Pioneer (PTI) · ThePrint (PTI)"},
+  {"n": 5, "label": "Palestine", "fig": "10", "figlab": "suspects arrested",
+   "place": "Wadi Rahim, West Bank", "head": "Arrests after arson at a home",
+   "bullets": ["Arson hit a Palestinian home overnight into 17 Dec.", "No arrests reported for attacks in Kur and Taybeh.", "The army condemned the attacks."],
+   "src": "Times of Israel · Anadolu"}
+ ]
+}
