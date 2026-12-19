@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "wadi-rahim-arson-arrests",
@@ -2275,6 +2275,44 @@
      "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
     ]
    ],
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ]
+  },
+  {
+   "id": "tarn-taran-fifth-officer-charge",
+   "date": "2026-12-19",
+   "edition": "2026-12-19#5",
+   "kind": "Accountability",
+   "rights": [
+    "Life & safety"
+   ],
+   "place": "Tarn Taran, Punjab",
+   "fig": "5",
+   "figcap": "officers to face charge",
+   "headline": "Fifth officer to face homicide charge",
+   "text": "The High Court ordered a culpable homicide charge against a fifth police official over Mandeep Singh's 2020 custody death. The trial is still to be held; the defence disputes the eyewitness.",
+   "slide_head": "Fifth officer charged",
+   "slide": "Court orders homicide charge over 2020 Punjab custody death",
+   "src": [
+    [
+     "LawChakra",
+     "https://lawchakra.in/high-court/punjab-and-haryana-high-court/culpable-homicide-charge/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-13/tarn-taran-market.webp",
+    "alt": "A busy market street with shop signs, umbrellas over stalls, motorbikes and a man walking away from the camera.",
+    "caption": "A market street in Tarn Taran, Punjab, in 2022. File photo of the district.",
+    "credit": "Gjjhshjj / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tarn_Taran_Market.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "resized"
+   },
    "link": [
     "Accountability Watch",
     "accountability/"

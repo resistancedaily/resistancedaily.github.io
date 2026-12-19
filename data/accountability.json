@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "figures": [
   {
    "fig": "170",
@@ -1063,7 +1063,7 @@
      "https://www.sentinelassam.com/north-east-india-news/assam-news/an-undertrial-prisoner-dies-while-being-taken-from-tezpur-central-jail-to-hospital"
     ]
    ],
-   "checked": "2026-11-22",
+   "checked": "2026-12-19",
    "region": "india"
   },
   {
@@ -1195,7 +1195,7 @@
      "https://www.deccanherald.com/india/karnataka/karnataka-hc-fines-police-rs-1-lakh-for-illegally-detaining-hospital-nurse-4232779"
     ]
    ],
-   "checked": "2026-11-27"
+   "checked": "2026-12-19"
   },
   {
    "id": "gwalior-prisoner-cancer-escort",
@@ -1541,6 +1541,51 @@
     ]
    ],
    "checked": "2026-12-16"
+  },
+  {
+   "id": "tarn-taran-sur-singh-custody",
+   "region": "india",
+   "kind": "Custody",
+   "state": "Punjab",
+   "place": "Police Post Sur Singh, Tarn Taran district, Punjab",
+   "date": "2020-05-25",
+   "power": "Police",
+   "head": "Man dies after alleged beating by police post staff",
+   "text": "Mandeep Singh died on 25 May 2020 after officers of Police Post Sur Singh allegedly beat him and handed him over without any FIR or custody entry, the CBI alleges. A second man says police beat him too.",
+   "official": "The CBI took over in November 2022 and charged police officials. On 17 Dec 2026 the High Court ordered a culpable homicide charge against a fifth official, Amrik Singh. The defence says the eyewitness account is unreliable.",
+   "steps": [
+    {
+     "step": "FIR",
+     "status": "done"
+    },
+    {
+     "step": "CBI probe",
+     "status": "done",
+     "note": "took over in Nov 2022"
+    },
+    {
+     "step": "Charges",
+     "status": "done",
+     "date": "2026-12-17",
+     "note": "HC orders homicide charge against fifth official"
+    },
+    {
+     "step": "Trial",
+     "status": "open",
+     "note": "Special Judge, Mohali"
+    },
+    {
+     "step": "Verdict",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "LawChakra",
+     "https://lawchakra.in/high-court/punjab-and-haryana-high-court/culpable-homicide-charge/"
+    ]
+   ],
+   "checked": "2026-12-19"
   }
  ]
 }

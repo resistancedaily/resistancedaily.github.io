@@ -3,7 +3,7 @@
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
  "dek": "UNICEF says 257,000+ people have fled their homes in Blue Nile this year, half of them children; at least 10 children have been killed there since mid-October.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -849,6 +849,16 @@
      "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
     ]
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "UNHCR said on 18 December that more than 90,000 refugees, most of them women and girls, have crossed from Sudan into Chad this year, and warned that severe funding shortfalls threaten aid. \"Chad remains on the front line of the world's largest displacement crisis,\" said Antón Leis García, UNHCR Assistant High Commissioner for Operations. No army or RSF response was reported.",
+   "src": [
+    [
+     "UNHCR",
+     "https://www.unhcr.ca/news/unhcr-calls-for-urgent-aid-and-investment-as-chad-continues-welcoming-sudanese-refugees/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -965,7 +975,8 @@
   "2026-12-13",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "instagram": {
   "caption": "",
@@ -982,8 +993,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-18",
-  "text": "Sudanese civilian groups meeting in Kigali agreed to seek a humanitarian truce before political talks and urged detainees' release; no army or RSF response was reported."
+  "date": "2026-12-19",
+  "text": "UNHCR says more than 90,000 refugees, mostly women and girls, have fled Sudan into Chad this year, and warns severe funding gaps threaten aid."
  },
  "summary": [
   {

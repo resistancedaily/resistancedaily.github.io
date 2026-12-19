@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-19",
+ "date_long": "Sat 19 Dec 2026",
+ "date_short": "Sat 19 Dec",
+ "window": "Fri 09:00 → Sat 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-19",
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "A strike killed two boys in Gaza City on 18 Dec; 1,788 have died since the ceasefire. OCHA reported a second infant death from cold this winter.",
+   "src": "images/2026-10-19/gaza-deir-el-balah-tents.webp",
+   "alt": "People in dark clothing stand among plastic-sheet tents in heavy rain on muddy ground.",
+   "photos": 8
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Asansol",
+   "thread": "asansol-mine",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "42",
+   "figcap": "dead",
+   "headline": "Mine toll 42; about 19 still underground",
+   "text": "The Chinakuri toll is 42, with about 19 workers still underground. Rescue resumed on 18 Dec after a 14-hour ventilation halt relatives protested; a coal ministry panel has 15 days to report.",
+   "src": [
+    [
+     "Reuters (Yahoo News)",
+     "https://www.yahoo.com/news/world/articles/death-toll-rises-42-india-051545774.html"
+    ],
+    [
+     "Millennium Post",
+     "https://www.millenniumpost.in/bengal/chinakuri-tragedy-42-deadabout-19-still-underground-687518"
+    ]
+   ],
+   "lon": 86.85,
+   "lat": 23.73,
+   "photo": {
+    "src": "images/2026-12-16/raniganj-coalfield.webp",
+    "alt": "A small weathered temple with green and blue walls beside a huge banyan tree with hanging roots, among trees.",
+    "caption": "A temple in a coal-mining area of Raniganj, Paschim Bardhaman, in 2017. File photo of the coalfield; Chinakuri is nearby in Kulti.",
+    "credit": "Abhinaba Basu / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_in_Coal_mine,_Raniganj_India.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Kamrej police station, Surat, Gujarat",
+   "short": "Surat",
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "orange",
+   "fig": "33",
+   "figcap": "age",
+   "headline": "Tribal man dies in Surat police lockup",
+   "text": "Bhupendra Vasava, 33, died in Kamrej police lockup on 17 Dec, hours after residents handed him over on suspicion of theft. His family alleges torture; police say he had no injuries and await the postmortem.",
+   "src": [
+    [
+     "Indian Express",
+     "https://indianexpress.com/article/cities/ahmedabad/tribal-man-dies-in-gujarat-police-custody-family-alleges-foul-play-11012141/"
+    ]
+   ],
+   "local": [
+    [
+     "gu",
+     "Gujarat First",
+     "https://www.gujaratfirst.com/surat/surat-kamrej-police-station-custodial-death-mandvi-youth-bhupendra-vasava-family-alleges/361283/"
+    ]
+   ],
+   "lon": 72.95,
+   "lat": 21.27,
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Androth Island, Lakshadweep",
+   "short": "Androth",
+   "rights": [
+    "Assembly",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "90",
+   "figcap": "days banned",
+   "headline": "90-day protest ban on Androth over cargo curbs",
+   "text": "Androth's magistrate barred rallies without permission until 18 Mar under BNSS s.163, after a protest over cargo curbs that islanders say cause food shortages; police arrested 22. No official reason for the curbs was reported.",
+   "src": [
+    [
+     "Mathrubhumi English",
+     "https://english.mathrubhumi.com/news/india/lakshadweep-cargo-crisis-90-day-prohibitory-orders-imposed-on-androth-amid-protests-x9tjqrba"
+    ]
+   ],
+   "local": [
+    [
+     "ml",
+     "MediaOne",
+     "https://www.mediaoneonline.com/kerala/lakshadweep-androth-protest-prohibitory-orders-347999"
+    ]
+   ],
+   "lon": 73.67,
+   "lat": 10.82,
+   "photo": {
+    "src": "images/2026-12-19/beypore-port.webp",
+    "alt": "Blue and green fishing boats moored on a wide brown river under heavy grey clouds, with palm trees on the shore.",
+    "caption": "Boats at Beypore port, Kozhikode, in 2024. File photo; Lakshadweep's cargo vessels are among those stranded here.",
+    "credit": "Gannu03 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beypore_Port.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Ranchi, Jharkhand",
+   "short": "Ranchi",
+   "rights": [
+    "Assembly",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "24 hrs",
+   "figcap": "held",
+   "headline": "Ranchi students freed after 24 hours",
+   "text": "Students held for 24 hours over the 17 Dec exam-probe march were freed on 18 Dec; organisers say they signed bonds, police say most went unconditionally. Organisers will challenge the case in court.",
+   "src": [
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/india/jharkhand-student-leaders-announce-hunger-strike-unto-death-after-detention-over-jpsc-jssc-exam-row/"
+    ]
+   ],
+   "lon": 85.33,
+   "lat": 23.38,
+   "photo": {
+    "src": "images/2026-12-19/ranchi-tagore-hill.webp",
+    "alt": "Stone steps with railings lead up to a domed pavilion with a tall spire under a pale sky.",
+    "caption": "The pavilion on Tagore Hill in Morabadi, Ranchi, in 2024. File photo of the area the march headed for.",
+    "credit": "Kingshuk Mondal / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tagore_Hill,_Ranchi,_Jharkhand.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "india",
+   "place": "Tarn Taran, Punjab",
+   "short": "Tarn Taran",
+   "thread": "accountability",
+   "rights": [
+    "Life & safety",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "5",
+   "figcap": "officers to face charge",
+   "headline": "Fifth officer to face homicide charge in custody death",
+   "text": "The Punjab and Haryana High Court on 17 Dec ordered a homicide charge against a fifth officer over Mandeep Singh's 2020 custody death, as the CBI sought. The defence calls the eyewitness unreliable.",
+   "src": [
+    [
+     "LawChakra",
+     "https://lawchakra.in/high-court/punjab-and-haryana-high-court/culpable-homicide-charge/"
+    ]
+   ],
+   "lon": 74.93,
+   "lat": 31.45,
+   "photo": {
+    "src": "images/2026-12-13/tarn-taran-market.webp",
+    "alt": "A busy market street with shop signs, umbrellas over stalls, motorbikes and a man walking away from the camera.",
+    "caption": "A market street in Tarn Taran, Punjab, in 2022. File photo of the district.",
+    "credit": "Gjjhshjj / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tarn_Taran_Market.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Gaza City, Gaza Strip",
+   "short": "Gaza",
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "1,788",
+   "figcap": "killed since truce",
+   "headline": "Two boys killed in Gaza City strike",
+   "text": "A strike killed boys aged 13 and 15 in Gaza City on 18 Dec, Shifa Hospital said; Israel's military did not comment. OCHA reported this winter's second infant death from cold.",
+   "src": [
+    [
+     "AP (Arab News)",
+     "https://www.arabnews.pk/middle-east/israeli-strike-kills-2-teenagers-in-gaza-3010441"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169035"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Raya",
+     "https://www.raya.ps/news/1230981.html"
+    ]
+   ],
+   "lon": 34.47,
+   "lat": 31.52,
+   "photo": {
+    "src": "images/2026-10-23/gaza-sheikh-radwan.webp",
+    "alt": "A dirt road between collapsed and badly damaged multi-storey buildings and piles of rubble.",
+    "caption": "Destroyed buildings in the Sheikh Radwan district of Gaza City, February 2025. File photo.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_5923.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Eastern Chad, Sudan border",
+   "short": "Chad",
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "90,000+",
+   "figcap": "fled to Chad",
+   "headline": "UNHCR: 90,000+ fled Sudan to Chad this year",
+   "text": "More than 90,000 refugees, mostly women and girls, have crossed from Sudan into Chad this year, UNHCR said on 18 Dec, warning of severe funding shortfalls. No army or RSF response was reported.",
+   "src": [
+    [
+     "UNHCR",
+     "https://www.unhcr.ca/news/unhcr-calls-for-urgent-aid-and-investment-as-chad-continues-welcoming-sudanese-refugees/"
+    ]
+   ],
+   "lon": 21.97,
+   "lat": 13.47,
+   "photo": {
+    "src": "images/focus/sudan-war/adre-refugees-aid-2026.webp",
+    "alt": "Women in long robes and headscarves walk across sandy ground carrying bags and boxes of supplies on their heads and in their arms, with more people behind them.",
+    "caption": "Sudanese refugees carry aid supplies in Adré, eastern Chad, on 3 February 2026. The town had 40,000 people before the war and now hosts more than 180,000 refugees, the UK government says.",
+    "credit": "Russell Watkins / FCDO, via Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_Yvette_Cooper_meets_Sudanese_civil_war_refugees_in_Adr%C3%A9,_eastern_Chad_on_3_February_2026_-_6.jpg",
+    "kind": "event",
+    "year": "2026",
+    "changes": "resized, a child's face blurred"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Tehran, Iran",
+   "short": "Iran",
+   "rights": [
+    "Due process & detention",
+    "Speech"
+   ],
+   "sev": "orange",
+   "fig": "1",
+   "figcap": "protester facing execution",
+   "headline": "UN expert: protester at imminent risk of execution",
+   "text": "UN rapporteur Mai Sato said on 18 Dec that Ali Zarei, blinded in one eye in the 2022 protests, faces imminent execution, possibly for cooperating with the UN. Iran has not answered her September letter.",
+   "src": [
+    [
+     "VOA",
+     "https://www.voanews.com/a/un-official-says-ali-zareis-death-sentence-in-iran-may-be-retaliation-for-cooperation-with-the-un/8237675.html"
+    ]
+   ],
+   "local": [
+    [
+     "fa",
+     "VOA Persian",
+     "https://ir.voanews.com/a/un-warns-over-zarei-s-execution/8237564.html"
+    ]
+   ],
+   "lon": 51.39,
+   "lat": 35.69,
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Carrefour, Port-au-Prince, Haiti",
+   "short": "Haiti",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "30,000+",
+   "figcap": "fled Carrefour",
+   "headline": "30,000+ flee Carrefour amid anti-gang offensive",
+   "text": "More than 30,000 people have fled Carrefour, where about 300 were killed in clashes, the IRC said on 18 Dec. Police report 2,700+ arrests since September and say they are retaking areas from gangs.",
+   "src": [
+    [
+     "IRC",
+     "https://www.rescue.org/press-release/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince"
+    ],
+    [
+     "Haitian Times",
+     "https://haitiantimes.com/2026/12/18/haiti-police-tout-gains-against-gangs/"
+    ]
+   ],
+   "local": [
+    [
+     "fr",
+     "RTS",
+     "https://www.rts.ch/info/monde/2026/article/haiti-plus-de-300-morts-dans-des-operations-anti-gangs-29452443.html"
+    ]
+   ],
+   "lon": -72.4,
+   "lat": 18.54,
+   "photo": {
+    "src": "images/2026-11-13/haiti.webp",
+    "alt": "A busy street with crowds walking past stalls of clothes and goods, shop signs and low buildings.",
+    "caption": "A street in Port-au-Prince in 2012. File photo.",
+    "credit": "Alex Proimos / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_Au_Prince,_Haiti_(7664274188).jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "resized, a face blurred"
+   },
+   "n": 9
+  }
+ ]
+}

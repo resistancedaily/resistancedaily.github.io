@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A girl was shot dead near Deir al-Balah and a tent strike killed three on 13 Dec; Israel says it targeted militants and was unaware of the girl's death.",
- "updated": "2026-12-18",
+ "dek": "A strike killed two boys in Gaza City on 18 Dec; 1,788 have died since the ceasefire. OCHA reported a second infant death from cold this winter.",
+ "updated": "2026-12-19",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -112,11 +112,11 @@
  ],
  "figs": [
   {
-   "fig": "1,773",
-   "figcap": "killed since the Oct 2025 ceasefire (to 13 Dec), Gaza medical sources",
+   "fig": "1,788",
+   "figcap": "killed since the Oct 2025 ceasefire (to 18 Dec), Gaza health ministry",
    "src": [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    "AP (Arab News)",
+    "https://www.arabnews.pk/middle-east/israeli-strike-kills-2-teenagers-in-gaza-3010441"
    ]
   },
   {
@@ -836,6 +836,20 @@
      "https://www.timesofisrael.com/settlers-suspected-of-setting-fire-to-homes-truck-mosque-in-night-of-arson-attacks/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "An Israeli strike killed two boys aged 13 and 15 in Gaza City on 18 December, Shifa Hospital officials said; Israel's military did not immediately comment. The health ministry counts at least 1,788 Palestinians killed since the October 2025 ceasefire. OCHA reported that an 11-day-old baby died of extreme cold on 10 December, the second such child death this winter; nearly 1.4 million people live in tents and makeshift shelters, and OCHA says Israeli restrictions on critical supplies hamper winter protection.",
+   "src": [
+    [
+     "AP (Arab News)",
+     "https://www.arabnews.pk/middle-east/israeli-strike-kills-2-teenagers-in-gaza-3010441"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169035"
+    ]
+   ]
   }
  ],
  "official": {
@@ -965,11 +979,12 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-16",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "whats_new": {
-  "date": "2026-12-18",
-  "text": "HRW says at least three children have been killed near Gaza's Yellow Line since 10 Dec. In the West Bank, police held 10 suspects over an arson attack on a Palestinian home."
+  "date": "2026-12-19",
+  "text": "A strike killed two boys, 13 and 15, in Gaza City on 18 Dec, Shifa Hospital said; Israel's military did not comment. OCHA reported a second infant death from cold this winter."
  },
  "instagram": {
   "hashtags": [
