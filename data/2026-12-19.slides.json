@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Asansol, West Bengal", "Mine toll 42; about 19 still underground"],
+  ["Gaza City", "Strike kills two boys, 13 and 15"],
+  ["Surat, Gujarat", "Tribal man dies in police lockup"],
+  ["Androth, Lakshadweep", "90-day protest ban over cargo curbs"]
+ ],
+ "stories": [
+  {"n": 1, "label": "Chinakuri mine blast", "fig": "42", "figlab": "miners dead",
+   "place": "Asansol, West Bengal", "head": "About 19 workers still underground",
+   "bullets": ["Rescue resumed on 18 Dec after a 14-hour ventilation halt.", "Relatives protested the halt.", "A coal ministry panel has 15 days to report."],
+   "src": "Reuters · Millennium Post"},
+  {"n": 6, "label": "Palestine", "fig": "1,788", "figlab": "killed since the ceasefire",
+   "place": "Gaza City", "head": "Strike kills boys aged 13 and 15",
+   "bullets": ["Shifa Hospital reported the deaths on 18 Dec.", "OCHA: a second infant died of cold this winter.", "Israel's military did not immediately comment."],
+   "src": "AP · UN News"},
+  {"n": 2, "label": "Custody", "fig": "33", "figlab": "years old",
+   "place": "Surat, Gujarat", "head": "Tribal man dies in police lockup",
+   "bullets": ["Bhupendra Vasava died at Kamrej police station on 17 Dec.", "His family alleges torture.", "Police say he had no injuries; postmortem awaited."],
+   "src": "Indian Express · Gujarat First"},
+  {"n": 3, "label": "Androth · Assembly", "fig": "90", "figlab": "days of protest ban",
+   "place": "Androth, Lakshadweep", "head": "Rallies barred over cargo protests",
+   "bullets": ["Islanders say cargo curbs cause food shortages.", "Police arrested 22 after a protest turned violent.", "No official reason for the curbs was reported."],
+   "src": "Mathrubhumi · MediaOne"}
+ ]
+}
