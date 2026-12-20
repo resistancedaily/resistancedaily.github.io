@@ -1,0 +1,69 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.87,
+   "lat": 23.71,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 94.1,
+   "lat": 24.93,
+   "sev": "grey",
+   "label": "Kangpokpi"
+  },
+  {
+   "n": 3,
+   "lon": 77.3,
+   "lat": 28.65,
+   "sev": "grey",
+   "label": "Delhi"
+  },
+  {
+   "n": 4,
+   "lon": 77.63,
+   "lat": 9.51,
+   "sev": "grey",
+   "label": "Srivilliputhur"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 24.88,
+   "lat": 12.05,
+   "sev": "orange",
+   "label": "Nyala"
+  },
+  {
+   "n": 6,
+   "lon": 34.38,
+   "lat": 31.42,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 7,
+   "lon": 28.9,
+   "lat": -3.55,
+   "sev": "orange",
+   "label": "Minembwe"
+  },
+  {
+   "n": 8,
+   "lon": 2.35,
+   "lat": 48.86,
+   "sev": "grey",
+   "label": "France"
+  },
+  {
+   "n": 9,
+   "lon": 34.78,
+   "lat": 32.08,
+   "sev": "grey",
+   "label": "Tel Aviv"
+  }
+ ]
+}

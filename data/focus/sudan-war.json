@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "UNICEF says 257,000+ people have fled their homes in Blue Nile this year, half of them children; at least 10 children have been killed there since mid-October.",
- "updated": "2026-12-19",
+ "dek": "Drones struck a displacement camp and a night market in Nyala on 19 Dec; witnesses say 10 civilians died, RSF-allied Tasis claims 80. The army made no statement.",
+ "updated": "2026-12-20",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -859,6 +859,20 @@
      "https://www.unhcr.ca/news/unhcr-calls-for-urgent-aid-and-investment-as-chad-continues-welcoming-sudanese-refugees/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Drones struck the Derig displacement camp and a night market in Nyala, South Darfur, on 19 December. Witnesses said 10 civilians were killed, including four children, and six injured; an IDP coordination spokesman said at least nine died. The RSF-allied Tasis alliance claimed 80 dead at Derig. Local sources blamed the army, which made no statement.",
+   "src": [
+    [
+     "Sudan Tribune (Arabic)",
+     "https://sudantribune.net/article/322517"
+    ],
+    [
+     "Dabanga (Arabic)",
+     "https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%aa%d9%84%d9%89-%d9%88%d8%ac%d8%b1%d8%ad%d9%89-%d9%85%d8%af%d9%86%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d8%a8%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d9%84%d9%85%d8%b9%d8%b3%d9%83%d8%b1"
+    ]
+   ]
   }
  ],
  "official": {
@@ -976,7 +990,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "instagram": {
   "caption": "",
@@ -993,8 +1008,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-19",
-  "text": "UNHCR says more than 90,000 refugees, mostly women and girls, have fled Sudan into Chad this year, and warns severe funding gaps threaten aid."
+  "date": "2026-12-20",
+  "text": "Drones hit Nyala's Derig displacement camp and a night market on 19 Dec: 10 civilians killed, incl. 4 children, witnesses say; RSF-allied Tasis claims 80. The army made no statement."
  },
  "summary": [
   {

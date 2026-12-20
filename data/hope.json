@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "id": "budgam-psa-quashed",
+   "date": "2026-12-19",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Budgam, Jammu & Kashmir",
+   "fig": "PSA",
+   "figcap": "detention quashed",
+   "headline": "High Court quashes Budgam youth's PSA detention",
+   "text": "The J&K High Court quashed the April 2025 PSA detention of Jibran Bashir Wani, finding the grounds too vague, and ordered his release unless needed in another case. No government response reported.",
+   "slide_head": "PSA detention quashed",
+   "slide": "J&K High Court orders Budgam youth freed: grounds too vague",
+   "src": [
+    [
+     "Kashmir Observer",
+     "https://kashmirobserver.net/2026/12/19/jk-hc-quashes-psa-detention-over-vague-grounds/"
+    ]
+   ],
+   "link": [
+    "Kashmir Focus",
+    "focus/kashmir.html"
+   ]
+  },
+  {
+   "id": "umar-khalid-interim-bail",
+   "date": "2026-12-19",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Delhi",
+   "fig": "4",
+   "figcap": "days' interim bail",
+   "headline": "Umar Khalid allowed four days with ailing mother",
+   "text": "A Delhi court let Umar Khalid, jailed since 2020 under UAPA, out 22–26 Dec for his mother's heart surgery, over police opposition. He sought 14 days; regular bail is still pending in the Supreme Court.",
+   "slide_head": "Four days with his mother",
+   "slide": "Jailed since 2020, Umar Khalid gets 4-day bail for surgery",
+   "src": [
+    [
+     "LiveLaw Hindi",
+     "https://hindi.livelaw.in/category/top-stories/delhi-court-interim-bail-umar-khalid-delhi-riots-563398"
+    ],
+    [
+     "The Wire",
+     "https://m.thewire.in/article/law/delhi-court-grants-umar-khalid-four-day-interim-bail-for-mothers-surgery"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-22/tihar-gate.webp",
+    "alt": "A closed blue and white iron gate under a blue canopy with a Hindi sign reading Central Jail Tihar.",
+    "caption": "The entry gate of Tihar Jail, Delhi, where Umar Khalid is held, in 2024. File photo.",
+    "credit": "Zuck28 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tihar_Jail,_Delhi.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "edition": "2026-12-20#3",
+   "link": [
+    "Still waiting",
+    "still-waiting/"
+   ]
+  },
   {
    "id": "wadi-rahim-arson-arrests",
    "date": "2026-12-17",

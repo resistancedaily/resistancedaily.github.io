@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "figures": [
   {
    "fig": "170",
@@ -172,11 +172,13 @@
     },
     {
      "step": "Arrest",
-     "status": "open"
+     "status": "unknown",
+     "note": "none reported as of 20 Dec"
     },
     {
      "step": "Chargesheet",
-     "status": "open"
+     "status": "unknown",
+     "note": "none reported as of 20 Dec"
     },
     {
      "step": "Verdict",
@@ -191,9 +193,13 @@
     [
      "Amrit Vichar",
      "https://www.amritvichar.com/article/594014/pratapgarh-patti-kotwali-dalit-youth-suspicious-death-fir-filed"
+    ],
+    [
+     "Siasat (PTI)",
+     "https://www.siasat.com/minors-kin-cops-booked-over-kidnapping-accused-custodial-death-3546413/"
     ]
    ],
-   "checked": "2026-11-03"
+   "checked": "2026-12-20"
   },
   {
    "id": "west-champaran-custody",
@@ -1441,9 +1447,9 @@
    "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
    "date": "2026-12-13",
    "power": "Mine operator (private contractor of ECL)",
-   "head": "Mine blast traps dozens; operator's executives arrested",
-   "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed at least 36 miners; about 26 are still trapped. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
-   "official": "Police registered an FIR on 14 Dec against seven people of operator IMPPL for culpable homicide and negligence; two are arrested and five absconding, with look-out circulars issued. The coal minister ordered a nationwide mine safety review on 17 Dec; the cause is not confirmed.",
+   "head": "Mine blast kills 42–50; operator's MD among six arrested",
+   "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed 42–50 miners by different official counts; up to 20 are still missing. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
+   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 19 Dec six of 10 accused were arrested, including the managing director, and four are sought. The Centre's probe team must report within 15 days; the cause is not confirmed.",
    "steps": [
     {
      "step": "FIR",
@@ -1454,8 +1460,8 @@
     {
      "step": "Arrests",
      "status": "done",
-     "date": "2026-12-14",
-     "note": "2 executives; 5 more to be arrested"
+     "date": "2026-12-19",
+     "note": "6 of 10 accused, incl. the MD; 4 sought"
     },
     {
      "step": "Inquiry into cause",
@@ -1495,9 +1501,17 @@
     [
      "The Federal",
      "https://thefederal.com/category/states/east/west-bengal/chinakuri-mine-rescue-search-asansol-blast-latest-news-266438"
+    ],
+    [
+     "Udayavani (PTI)",
+     "https://udayavani.com/national/six-arrested-in-chinakuri-mine-blast-case-hunt-on-for-four-more-accused-suvendu-098839?lang=en"
+    ],
+    [
+     "Oneindia",
+     "https://www.oneindia.com/kolkata/bengal-mine-blast-6-arrested-including-private-firm-md-search-on-for-4-more-accused-across-4-state-8294473.html"
     ]
    ],
-   "checked": "2026-12-18"
+   "checked": "2026-12-20"
   },
   {
    "id": "minneapolis-pretti-shooting",

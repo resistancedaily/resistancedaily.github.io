@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A strike killed two boys in Gaza City on 18 Dec; 1,788 have died since the ceasefire. OCHA reported a second infant death from cold this winter.",
- "updated": "2026-12-19",
+ "dek": "A strike on a Maghazi camp home killed parents and their daughter, 14, on 19 Dec; Israel's military said it targeted a Hamas operative. 1,750–1,788 killed since the ceasefire.",
+ "updated": "2026-12-20",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -850,6 +850,20 @@
      "https://news.un.org/en/story/2026/12/1169035"
     ]
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "text": "A strike on a home in Maghazi camp, central Gaza, on 19 December killed a 46-year-old man, his wife and their 14-year-old daughter and wounded four, Al-Aqsa Martyrs Hospital said. Israel's military said it had struck a Hamas operative. An AFP tally puts the number killed since the ceasefire at more than 1,750; the health ministry's count was 1,788 by 18 December.",
+   "src": [
+    [
+     "Arab News (AFP)",
+     "https://www.arabnews.com/middle-east/israel-kills-several-members-of-gaza-family-in-strike-hospital-3017054"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-19-2026/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -980,11 +994,12 @@
   "2026-12-14",
   "2026-12-16",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "whats_new": {
-  "date": "2026-12-19",
-  "text": "A strike killed two boys, 13 and 15, in Gaza City on 18 Dec, Shifa Hospital said; Israel's military did not comment. OCHA reported a second infant death from cold this winter."
+  "date": "2026-12-20",
+  "text": "A strike on a Maghazi camp home killed parents and their daughter, 14, on 19 Dec, Al-Aqsa hospital said. Israel's military said it struck a Hamas operative."
  },
  "instagram": {
   "hashtags": [

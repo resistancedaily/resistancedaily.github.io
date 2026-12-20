@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-20",
+ "date_long": "Sun 20 Dec 2026",
+ "date_short": "Sun 20 Dec",
+ "window": "Sat 09:00 → Sun 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Track shutdowns",
+   "SFLC.in logs India's internet shutdowns: internetshutdowns.in"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support aid",
+   "WFP · UNICEF · MSF · UNHCR"
+  ]
+ ],
+ "asof": "2026-12-20",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "Drones struck a displacement camp and a night market in Nyala on 19 Dec; witnesses say 10 civilians died, RSF-allied Tasis claims 80. The army made no statement.",
+   "src": "images/2026-10-28/nyala-market.webp",
+   "alt": "A street with a Sudapost sign over a gateway, small shops, parked cars and a few people walking on a sandy road.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri, Kulti (Asansol), West Bengal",
+   "short": "Asansol",
+   "lon": 86.87,
+   "lat": 23.71,
+   "thread": "asansol-mine",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "orange",
+   "fig": "42–50",
+   "figcap": "bodies found",
+   "headline": "Six arrested over mine blast, including operator's MD",
+   "text": "Toll reported at 42–50; up to 20 still missing. Six arrested, including the private operator's MD; four more sought. Chief Minister: 'We have to arrest the remaining four.' DNA identification under way.",
+   "src": [
+    [
+     "Udayavani (PTI)",
+     "https://udayavani.com/national/six-arrested-in-chinakuri-mine-blast-case-hunt-on-for-four-more-accused-suvendu-098839?lang=en"
+    ],
+    [
+     "Oneindia",
+     "https://www.oneindia.com/kolkata/bengal-mine-blast-6-arrested-including-private-firm-md-search-on-for-4-more-accused-across-4-state-8294473.html"
+    ],
+    [
+     "Daily Jagran",
+     "https://thedailyjagran.com/india/news/west-bengal-asansol-chinakuri-coal-mine-blast-death-roll-workers-trapped-bodies-recovered-rescue-operation-cm-suvendu-adhikari-dna-matching-latest-updates-10340590"
+    ],
+    [
+     "The Wire",
+     "https://m.thewire.in/article/labour/death-toll-in-bengal-mine-blast-now-50-say-reports-rescue-painfully-slow"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "The Wall",
+     "https://www.thewall.in/west-bengal/chinakuri-mine-disaster-this-police-is-not-like-before-warns-cm-suvendu-adhikari/tid/212278"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-14/wb-coal-mine.webp",
+    "alt": "A wide open-cast pit of grey and tan earth, with heaps of spoil and a haul road under a hazy sky.",
+    "caption": "An open-cast coal mine in West Bengal, in 2017. File photo of the state's coal belt; Chinakuri is an underground mine.",
+    "credit": "Choti hussain / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Leplen–Tingpibung road, Kangpokpi district, Manipur",
+   "short": "Kangpokpi",
+   "lon": 94.1,
+   "lat": 24.93,
+   "thread": "manipur",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "3",
+   "figcap": "injured",
+   "headline": "Gunmen fire on villagers in Kangpokpi; three hurt",
+   "text": "Armed men fired on villagers returning from Christmas shopping on 19 Dec, injuring three, two of them women. Kuki groups blame NSCN-IM, which has not responded; police cite 'unknown miscreants'.",
+   "src": [
+    [
+     "ETV Bharat (PTI)",
+     "https://etvbharat.com/en/state/woman-killed-several-injured-in-firing-in-manipur-kangpokpi-district-enn26121906616"
+    ],
+    [
+     "DY365",
+     "https://dy365live.com/manipur/three-injured-in-firing-on-christmas-shoppers-in-manipur-kuki-bodies-blame-nscn-im-12929464"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-11/kangpokpi.webp",
+    "alt": "Green paddy fields below forested hills under a cloudy sky.",
+    "caption": "Paddy fields and hills around Kalapahar, Kangpokpi district, in 2021. File photo of the district.",
+    "credit": "Sunil Chhetry / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_surrounding_hills_of_Kalapahar.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "cropped (watermark removed)"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Karkardooma Courts, Delhi",
+   "short": "Delhi",
+   "lon": 77.3,
+   "lat": 28.65,
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "4 days",
+   "figcap": "interim bail",
+   "headline": "Umar Khalid gets four-day bail for mother's surgery",
+   "text": "Jailed since Sept 2020 under UAPA, Umar Khalid sought 14 days for his mother's heart surgery; the court allowed 22–26 Dec over Delhi Police opposition. His regular bail plea is pending in the Supreme Court.",
+   "src": [
+    [
+     "Bar & Bench",
+     "https://www.barandbench.com/news/delhi-court-grants-umar-khalid-interim-bail-for-4-days-to-attend-to-his-ailing-mother"
+    ],
+    [
+     "The Wire",
+     "https://m.thewire.in/article/law/delhi-court-grants-umar-khalid-four-day-interim-bail-for-mothers-surgery"
+    ],
+    [
+     "LiveLaw Hindi",
+     "https://hindi.livelaw.in/category/top-stories/delhi-court-interim-bail-umar-khalid-delhi-riots-563398"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "LiveLaw Hindi",
+     "https://hindi.livelaw.in/category/top-stories/delhi-court-interim-bail-umar-khalid-delhi-riots-563398"
+    ]
+   ],
+   "thread": "still-waiting",
+   "photo": {
+    "src": "images/2026-11-22/tihar-gate.webp",
+    "alt": "A closed blue and white iron gate under a blue canopy with a Hindi sign reading Central Jail Tihar.",
+    "caption": "The entry gate of Tihar Jail, Delhi, where Umar Khalid is held, in 2024. File photo.",
+    "credit": "Zuck28 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tihar_Jail,_Delhi.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Andal temple, Srivilliputhur, Virudhunagar, Tamil Nadu",
+   "short": "Srivilliputhur",
+   "lon": 77.63,
+   "lat": 9.51,
+   "rights": [
+    "Press freedom"
+   ],
+   "sev": "grey",
+   "fig": "1",
+   "figcap": "complaint",
+   "headline": "Reporters allege minister's supporters attacked them",
+   "text": "Reporters say the Industries Minister's supporters chased them, snatched phones and deleted footage at Andal temple on 18 Dec. Police are probing a complaint; no FIR reported. The minister says she visited as a devotee.",
+   "src": [
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/tamil-nadu/tn-minister-keerthana-under-fire-after-her-supporters-allegedly-attack-journalists"
+    ],
+    [
+     "Minnambalam (Tamil)",
+     "https://minnambalam.com/srivilliputhur-andal-temple-journalists-attacked-minister-keerthana"
+    ]
+   ],
+   "local": [
+    [
+     "ta",
+     "Vikatan",
+     "https://www.vikatan.com/government-and-politics/what-happened-in-srivilliputhur-temple-when-minister-keerthana-visiting"
+    ],
+    [
+     "ta",
+     "Minnambalam",
+     "https://minnambalam.com/srivilliputhur-andal-temple-journalists-attacked-minister-keerthana"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-20/srivilliputhur-andal.webp",
+    "alt": "A wide covered forecourt with painted deity statues above a pillared stone entrance, traffic cones and parked motorbikes.",
+    "caption": "The entrance hall of the Andal temple, Srivilliputhur, in 2019. File photo.",
+    "credit": "Ssriram mt / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple_(2).jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Nyala, South Darfur, Sudan",
+   "short": "Nyala",
+   "lon": 24.88,
+   "lat": 12.05,
+   "thread": "sudan-war",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "10–80",
+   "figcap": "killed (claims)",
+   "headline": "Drone strikes hit Nyala displacement camp, market",
+   "text": "Drones struck Derig displacement camp and a night market in Nyala on 19 Dec. Witnesses: 10 civilians killed, incl. 4 children; RSF-allied Tasis claims 80. Local sources blame the army, which made no statement.",
+   "src": [
+    [
+     "Sudan Tribune (Arabic)",
+     "https://sudantribune.net/article/322517"
+    ],
+    [
+     "Dabanga (Arabic)",
+     "https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%aa%d9%84%d9%89-%d9%88%d8%ac%d8%b1%d8%ad%d9%89-%d9%85%d8%af%d9%86%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d8%a8%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d9%84%d9%85%d8%b9%d8%b3%d9%83%d8%b1"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/322517"
+    ],
+    [
+     "ar",
+     "Dabanga",
+     "https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%aa%d9%84%d9%89-%d9%88%d8%ac%d8%b1%d8%ad%d9%89-%d9%85%d8%af%d9%86%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d8%a8%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d9%84%d9%85%d8%b9%d8%b3%d9%83%d8%b1"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-28/nyala-market.webp",
+    "alt": "A street with a Sudapost sign over a gateway, small shops, parked cars and a few people walking on a sandy road.",
+    "caption": "A market street in Nyala, South Darfur's capital, in 2012, before the war. File photo of the state.",
+    "credit": "Leovdvxxx / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nyala_market_street_and_post_office_2012_P1010331_608_kb.jpg",
+    "kind": "file",
+    "year": "2012"
+   },
+   "focus": "sudan-war",
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Maghazi camp, Gaza",
+   "short": "Gaza",
+   "lon": 34.38,
+   "lat": 31.42,
+   "thread": "palestine",
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "family killed",
+   "headline": "Strike on Maghazi home kills parents, daughter",
+   "text": "A strike on a Maghazi camp home killed a man, his wife and their daughter, 14, and wounded four, Al-Aqsa hospital said. Israel's military said it struck a Hamas operative.",
+   "src": [
+    [
+     "Arab News (AFP)",
+     "https://www.arabnews.com/middle-east/israel-kills-several-members-of-gaza-family-in-strike-hospital-3017054"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-19-2026/"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al Shorouk",
+     "https://www.shorouknews.com/news/view.aspx?cdate=19122026&id=eee2b3bf-bba2-47c8-97d1-b154901fccad"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-21/deir-al-balah.webp",
+    "alt": "Palm groves and green fields with low houses, and more buildings on the horizon.",
+    "caption": "Deir al-Balah, central Gaza, in 2008. File photo of the area.",
+    "credit": "شنكوتي / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deir_al-Balah.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "cropped"
+   },
+   "focus": "palestine",
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Minembwe, South Kivu, DR Congo",
+   "short": "Minembwe",
+   "lon": 28.9,
+   "lat": -3.55,
+   "rights": [
+    "Civilian harm",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "6–12",
+   "figcap": "killed",
+   "headline": "Drone strike on Minembwe; toll and identity disputed",
+   "text": "Morning drone strike on Madegu, Minembwe, killed 6–12 per local sources. FRN rebels blame government forces and say civilians died; another local source says the dead were fighters. No army statement reported.",
+   "src": [
+    [
+     "Actualite.cd (French)",
+     "https://actualite.cd/2026/12/19/fizi-plusieurs-morts-dans-les-bombardements-par-drone-minembwe"
+    ],
+    [
+     "Actualite.cd (French)",
+     "https://actualite.cd/2026/12/19/minembwe-et-rugezi-le-frn-denonce-des-bombardements-meurtriers-contre-les-civils"
+    ]
+   ],
+   "local": [
+    [
+     "fr",
+     "Actualite.cd",
+     "https://actualite.cd/2026/12/19/fizi-plusieurs-morts-dans-les-bombardements-par-drone-minembwe"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-05/minembwe.webp",
+    "alt": "Green valley with scattered houses and fields below misty hills.",
+    "caption": "The Minembwe highlands, Fizi territory, South Kivu, in 2016. File photo of the area.",
+    "credit": "Sputink / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ariel_view_of_Eben-Ezer_University_of_Minembwe_campus.JPG",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "France (nationwide)",
+   "short": "France",
+   "lon": 2.35,
+   "lat": 48.86,
+   "rights": [
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "73–100k",
+   "figcap": "marched",
+   "headline": "Cost-of-living protests across France; 662 arrested",
+   "text": "73,000 marched per Interior Ministry, 100,000 per student union; 662 arrested. Tear gas in Marseille; a Paris march was banned. Minister Nuñez: 'mission accomplished', no serious incidents or looting except Rennes.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+    ],
+    [
+     "Connexion France",
+     "https://www.connexionfrance.com/news/france-december-19-protests-73000-take-to-streets-amid-70000-police-deployment/836881"
+    ]
+   ],
+   "local": [
+    [
+     "fr",
+     "franceinfo",
+     "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-20/paris-republique.webp",
+    "alt": "A bronze statue of a woman holding an olive branch on a tall stone monument, against a blue sky.",
+    "caption": "The Monument to the Republic at Place de la République, Paris, a usual rally point, in 2026. File photo.",
+    "credit": "Romainbehar / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_3e_-_Place_de_la_R%C3%A9publique_-_Monument_%C3%A0_la_R%C3%A9publique_01.jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "cropped"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Tel Aviv, Israel",
+   "short": "Tel Aviv",
+   "lon": 34.78,
+   "lat": 32.08,
+   "rights": [
+    "Assembly",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "20+",
+   "figcap": "arrested",
+   "headline": "Water cannon at Tel Aviv rally; 20+ arrested",
+   "text": "Thousands rallied against the new government; organisers claimed tens of thousands. Police used water cannon and stun grenades, arrested 20+ and say 29 officers were hurt.",
+   "src": [
+    [
+     "AP (via WSLS)",
+     "https://www.wsls.com/news/2026/12/19/thousands-are-expected-in-israels-biggest-protest-yet-since-eisenkot-took-office/"
+    ],
+    [
+     "Ynet",
+     "https://www.ynetnews.com/article/bk003srnzme"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-13/ayalon-highway.webp",
+    "alt": "Cars drive on a multi-lane highway past roadworks barriers, with a bridge and pylons under a clear sky.",
+    "caption": "The Ayalon Highway in Tel Aviv in May 2024. File photo.",
+    "credit": "Chenspec / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway,_May_2024_04.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 9
+  }
+ ]
+}
