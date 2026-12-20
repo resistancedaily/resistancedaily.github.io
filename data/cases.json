@@ -1,6 +1,6 @@
 {
  "note": "Still Waiting case list, carried forward weekly. Verify each case every Sunday against sources that name the person and state each fact. Choose cases by severity and need for attention, not to balance India against World: include Indian cases that matter, and keep the world in view, since cases elsewhere are equally important.",
- "asof": "2026-12-13",
+ "asof": "2026-12-20",
  "cases": [
   {
    "region": "india",
@@ -8,8 +8,20 @@
    "where": "Delhi",
    "since": "2020-09-13",
    "law": "UAPA",
-   "status": "Jailed since 13 Sept 2020 under UAPA; trial not begun. After the Supreme Court declined to consider interim bail on 25 Nov, his fresh bail plea was sent on 12 Dec to a three-judge bench (Justices Sundresh, Varale, NK Singh) for hearing on 16 Dec. Delhi Police allege he helped plan the 2020 riots; no fresh government response reported",
+   "status": "Jailed since 13 Sept 2020 under UAPA; trial not begun. On 16 Dec a three-judge Supreme Court bench declined to consider interim bail but agreed to decide his bail plea on merits, day to day, from 11 Jan 2027 (LiveLaw; first set for 8 Jan). Solicitor General Tushar Mehta called the case 'an offence against the sovereignty of the country'. A Delhi court granted him four days' interim bail, 22–26 Dec, for his mother's heart surgery, over Delhi Police opposition",
    "src": [
+    [
+     "Bar & Bench (19 Dec)",
+     "https://www.barandbench.com/news/delhi-court-grants-umar-khalid-interim-bail-for-4-days-to-attend-to-his-ailing-mother"
+    ],
+    [
+     "LiveLaw (16 Dec)",
+     "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-supreme-court-to-hear-arguments-on-january-8-declines-to-consider-interim-bail-562829"
+    ],
+    [
+     "Siasat (16 Dec)",
+     "https://www.siasat.com/no-interim-relief-but-sc-to-hear-umar-khalid-shareej-imam-bail-pleas-from-jan-8-3602472/"
+    ],
     [
      "LiveLaw (12 Dec)",
      "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-sent-to-justice-sundreshs-3-judge-bench-562332"
@@ -27,10 +39,6 @@
      "https://www.scobserver.in/reports/delhi-riots-conspiracy-case-sc-issues-notice-on-umar-khalid-and-sharjeel-imams-fresh-bail-pleas/"
     ],
     [
-     "NE Now (4 Dec)",
-     "https://nenow.in/national/us-congressman-jamie-raskin-renews-call-for-umar-khalids-release-ahead-of-human-rights-day.html"
-    ],
-    [
      "Citizens for Justice and Peace (15 Sep)",
      "https://cjp.org.in/six-years-without-a-trial-the-umar-khalid-case-and-indias-criminal-justice-system/"
     ]
@@ -42,15 +50,19 @@
    "where": "Delhi",
    "since": "2020-01-28",
    "law": "UAPA, sedition and other charges",
-   "status": "In custody since 28 Jan 2020 (sedition, later UAPA in the riots conspiracy case). His bail plea, which says no prosecution witness has yet been examined, was sent on 12 Dec to a three-judge Supreme Court bench for hearing on 16 Dec. Delhi Police name him a primary conspirator; the Supreme Court in January called him and Khalid 'ideological drivers'",
+   "status": "In custody since 28 Jan 2020 (sedition, later UAPA in the riots conspiracy case). On 16 Dec the Supreme Court declined interim bail and listed his bail plea, which says no prosecution witness has yet been examined, for day-to-day hearing from 11 Jan 2027. The state called it an offence against India's sovereignty; Delhi Police name him a primary conspirator",
    "src": [
+    [
+     "LiveLaw (16 Dec)",
+     "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-supreme-court-to-hear-arguments-on-january-8-declines-to-consider-interim-bail-562829"
+    ],
+    [
+     "Siasat (16 Dec)",
+     "https://www.siasat.com/no-interim-relief-but-sc-to-hear-umar-khalid-shareej-imam-bail-pleas-from-jan-8-3602472/"
+    ],
     [
      "LiveLaw (12 Dec)",
      "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-sent-to-justice-sundreshs-3-judge-bench-562332"
-    ],
-    [
-     "Siasat (12 Dec)",
-     "https://www.siasat.com/sc-bench-to-hear-sharjeel-imam-umar-khalid-bail-plea-on-dec-16-3599374/"
     ],
     [
      "The Tribune (26 Nov)",
@@ -76,7 +88,7 @@
    "where": "Noida",
    "since": "2026-04-11",
    "law": "11 FIRs over Noida wage protest",
-   "status": "No release reported. Artist jailed since 11 Apr, facing 11 FIRs; she lacked bail in two as of Sept–Nov. A High Court bail order for a co-accused (reported 7 Dec) lists her among those already bailed in that FIR. On 4 Dec the Supreme Court asked the HC to decide pending Noida bail pleas, preferably by end-December. A chargesheet calls her a 'key conspirator'; police deny planting evidence",
+   "status": "No news 13–20 Dec. Artist jailed since 11 Apr, facing 11 FIRs; she lacked bail in two as of Sept–Nov. A High Court bail order for a co-accused (reported 7 Dec) lists her among those already bailed in that FIR. On 4 Dec the Supreme Court asked the HC to decide pending Noida bail pleas, preferably by end-December. A chargesheet calls her a 'key conspirator'; police deny planting evidence",
    "src": [
     [
      "Newslaundry (7 Dec)",
@@ -106,8 +118,20 @@
    "where": "Noida / Lucknow, UP",
    "since": "2026-04-17",
    "law": "Noida protest FIRs (11); NSA detention (order 12 May 2026) quashed 10 Dec",
-   "status": "Allahabad HC on 10 Dec quashed his NSA detention, finding no material linking him to the 13 Apr Noida violence, ordered ₹10 lakh compensation and withdrawal of the Noida DM's NSA powers. Release was ordered only if not wanted in other cases; his bail plea in one protest FIR is pending and no release is reported. UP Police allege a 'significant role' in violence; no state response to the ruling reported",
+   "status": "No release reported. On 15 Dec the UP government asked the Supreme Court to overturn the 10 Dec Allahabad HC ruling that quashed his NSA detention, ordered ₹10 lakh compensation and stripped the Noida DM's NSA powers; it is not yet listed. He still faces protest FIRs. UP Police allege he instigated violence at the 13 Apr protest",
    "src": [
+    [
+     "The Wire (16 Dec)",
+     "https://m.thewire.in/article/law/up-govt-moves-supreme-court-challenging-allahabad-hc-order-quashing-journalist-satyam-vermas-nsa-detention"
+    ],
+    [
+     "Outlook/PTI (16 Dec)",
+     "https://www.outlookindia.com/national/up-govt-moves-sc-against-hc-order-quashing-detention-of-journalist-satyam-verma-under-nsa"
+    ],
+    [
+     "ThePrint (15 Dec)",
+     "https://theprint.in/india/activists-hail-allahabad-hc-order-quashing-satyam-vermas-nsa-detention/3127702/"
+    ],
     [
      "LawChakra (10 Dec)",
      "https://lawchakra.in/high-court/allahabad-high-court/satyam-verma-nsa-detention/"
@@ -119,10 +143,6 @@
     [
      "Courtbook (11 Dec)",
      "https://courtbook.in/posts/allahabad-hc-says--satyam-verma-was-detained-over-ideological-differences-quashes-nsa-order-and-awards-10-lakh"
-    ],
-    [
-     "North Block South Block (11 Dec)",
-     "https://www.northblocksouthblock.com/up-hc-strips-noida-dm-medha-roopam-of-nsa-powers-orders-%E2%82%B910-lakh-compensation-to-journalist-satyam-verma/"
     ],
     [
      "The Quint (15 Sep)",
@@ -140,7 +160,7 @@
    "where": "Eritrea",
    "since": "2001-09-23",
    "law": "No charge, no trial",
-   "status": "No news 6–13 Dec. Held incommunicado since 2001 without charge or trial; whereabouts and health unknown. European Parliament voted 529–2 on 26 Nov for his release and proof of life. No Eritrean response reported; President Isaias Afwerki said in 2009 there would be no trial and no release",
+   "status": "No news 13–20 Dec. Held incommunicado since 2001 without charge or trial; whereabouts and health unknown. European Parliament voted 529–2 on 26 Nov for his release and proof of life. No Eritrean response reported; President Isaias Afwerki said in 2009 there would be no trial and no release",
    "src": [
     [
      "CPJ",
@@ -170,7 +190,7 @@
    "where": "Bahrain",
    "since": "2011-04-09",
    "law": "Life sentence (2011)",
-   "status": "No news 6–13 Dec. Rights defender, 65, serving life since 2011; rights groups report heart problems and his daughter reports suspected glaucoma that could cause blindness. Denmark has repeatedly urged his release at the UN Human Rights Council. Bahrain convicted him of financing terrorism to overthrow the government and spying; no government response reported",
+   "status": "No news 13–20 Dec. Rights defender, 65, serving life since 2011; rights groups report heart problems and his daughter reports suspected glaucoma that could cause blindness. Denmark has repeatedly urged his release at the UN Human Rights Council. Bahrain convicted him of financing terrorism to overthrow the government and spying; no government response reported",
    "src": [
     [
      "Tom Lantos HR Commission",
@@ -204,7 +224,7 @@
    "where": "Türkiye",
    "since": "2017-10-18",
    "law": "Aggravated life sentence (2022)",
-   "status": "His lawyers asked Turkey's judicial council (HSK) on 7 Dec to examine whether judges who refused his release and retrial despite a binding European Court ruling (25 Aug) bear disciplinary or criminal responsibility, and asked the Justice Ministry to seek reversal of the rulings. He denies attempting to overthrow the government; no official comment reported",
+   "status": "No news 13–20 Dec. Jailed since 2017 and serving aggravated life; a European Court Grand Chamber ruling (25 Aug) found his detention violated his rights and said he should be released. His lawyers asked the judicial council (HSK) on 7 Dec to examine judges who refused his release and retrial. He denies attempting to overthrow the government; no official comment reported",
    "src": [
     [
      "Amnesty UK (2019)",
@@ -221,6 +241,10 @@
     [
      "Turkish Minute (14 Oct)",
      "https://www.turkishminute.com/2026/10/14/turkish-court-rejects-kavalas-release-and-retrial-despite-ecthr-ruling/"
+    ],
+    [
+     "Diken (19 Dec, Turkish)",
+     "https://www.diken.com.tr/osman-kavala-3-bin-332-gundur-hapiste/"
     ]
    ]
   },
@@ -230,7 +254,7 @@
    "where": "Hong Kong",
    "since": "2020-12-31",
    "law": "National security law (collusion, sedition)",
-   "status": "Turned 79 in solitary confinement on 8 Dec; RSF cites family reports of diabetes and heart problems. Hong Kong accused 20 UK parliamentarians seeking a prison visit of 'fabricating lies', saying there were no complaints about his medical care (12 Dec). Ruling on seizing about HK$123m of his assets is due within six months. Hong Kong says he was not tried for his views",
+   "status": "No news 13–20 Dec. Apple Daily founder, 79, serving 20 years in solitary confinement; RSF cites family reports of diabetes and heart problems. Hong Kong accused UK parliamentarians seeking a prison visit of 'fabricating lies' and says there are no complaints about his care (12 Dec). A ruling on seizing about HK$123m of his assets is due within six months. Hong Kong says he was not tried for his views",
    "src": [
     [
      "Amnesty (9 Feb)",
@@ -268,8 +292,12 @@
    "where": "Myanmar",
    "since": "2021-02-01",
    "law": "Coup-era convictions; term cut to about 18 years (AP)",
-   "status": "AFP fact-checkers (7 Dec) found no official confirmation of viral claims she was pardoned after the ICJ ruling; the exiled NUG says she remains held without outside contact. Under house arrest at an undisclosed site in Naypyitaw since April; her son remains concerned about her health. Myanmar says full release will only come 'in accordance with the law'",
+   "status": "No news 13–20 Dec. Under house arrest at an undisclosed site in Naypyitaw since April; AFP fact-checkers (8 Dec) found no confirmation of viral claims she was pardoned after the ICJ ruling, and the exiled NUG says she remains held without outside contact. Her son remains concerned about her health. Myanmar says full release will only come 'in accordance with the law'",
    "src": [
+    [
+     "AFP via Yahoo News (8 Dec)",
+     "https://www.yahoo.com/news/world/articles/fake-audio-false-release-claims-042820924.html"
+    ],
     [
      "AP via News4Jax (30 Apr)",
      "https://www.news4jax.com/news/world/2026/04/30/myanmar-reduces-ousted-leader-suu-kyis-prison-term-in-new-amnesty/"
@@ -281,10 +309,6 @@
     [
      "Euronews (27 Nov)",
      "https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives"
-    ],
-    [
-     "AFP via Wisevoter (7 Dec)",
-     "https://wisevoter.com/world/2026/12/08/suu-kyi-pardon-claims-icj-ruling"
     ],
     [
      "Manila Times (16 Nov)",
@@ -302,7 +326,7 @@
    "where": "Azerbaijan",
    "since": "2024-04-18",
    "law": "Smuggling, money laundering, tax evasion, illegal entrepreneurship, forgery (10 years)",
-   "status": "No news 6–13 Dec. Meclis.info founder serving 10 years, imposed 12 Nov by Baku Grave Crimes Court on smuggling, money-laundering and related charges over foreign grants, which he denies. The Interior Ministry denies his claims of beatings and electrocution in custody. No appeal ruling reported",
+   "status": "No news 13–20 Dec. Meclis.info founder serving 10 years, imposed 12 Nov by Baku Grave Crimes Court on smuggling, money-laundering and related charges over foreign grants, which he denies. The Interior Ministry denies his claims of beatings and electrocution in custody. No appeal ruling reported",
    "src": [
     [
      "Caucasian Knot (13 Nov)",
@@ -328,8 +352,12 @@
    "where": "Gaza → Israeli custody",
    "since": "2024-12-27",
    "law": "Unlawful Combatants Law; no charge, no trial",
-   "status": "No news 6–13 Dec. Kamal Adwan Hospital director held without charge since 27 Dec 2024. A Beersheba court extended his detention six months on 18 Nov; his lawyer says the court called him a threat to Israel. Israel's UN mission says he engaged in terrorist activity and Israeli officials call him a Hamas colonel; his son says there is no evidence",
+   "status": "No news 13–20 Dec. Kamal Adwan Hospital director held without charge since 27 Dec 2024; a court upheld a fourth six-month extension on 18 Nov. Amnesty (1 Dec) says he is held in the underground Rakefet facility without adequate healthcare and awaits an appeal. Israel's UN mission says he engaged in terrorist activity; his son says there is no evidence",
    "src": [
+    [
+     "Amnesty (1 Dec)",
+     "https://www.amnesty.org/en/documents/mde15/1718/2026/en/"
+    ],
     [
      "Anews (18 Nov)",
      "https://www.anews.com.tr/middle-east/2026/11/18/israel-extends-detention-of-gaza-hospital-director-abu-safiya-by-6-months-without-charges"
@@ -360,7 +388,7 @@
    "count": "6,500+",
    "countcap": "held in El Geneina, doctors say",
    "law": "Armed group detention",
-   "status": "No news 6–13 Dec. Doctors report food shortages and rising deaths among 6,500+ held in El Geneina; Amnesty documents torture, forced labour and ransom in El Fasher. The RSF reportedly freed 91 from El Fasher's Shala Prison and moved 21 to Nyala (17 Nov). The RSF did not comment on the doctors' claims or reply to Amnesty",
+   "status": "No news 13–20 Dec. Doctors report food shortages and rising deaths among 6,500+ held in El Geneina; Amnesty documents torture, forced labour and ransom in El Fasher. The RSF reportedly freed 91 from El Fasher's Shala Prison and moved 21 to Nyala (17 Nov). The RSF did not comment on the doctors' claims or reply to Amnesty",
    "src": [
     [
      "Radio Tamazuj (15 Oct)",
@@ -390,7 +418,7 @@
    "where": "Iran",
    "since": "2026-01-31",
    "law": "Death sentence for blasphemy; 12.5 years on security charges",
-   "status": "No news 6–13 Dec. 23-year-old student on death row in Mashhad's Vakilabad Prison for 'insulting the Prophet' over social media posts; also serving 12.5 years on security charges. Her Supreme Court appeal is pending (HRANA, 10 Nov). No official statement reported",
+   "status": "No news 13–20 Dec. 23-year-old student on death row in Mashhad's Vakilabad Prison for 'insulting the Prophet' over social media posts; also serving 12.5 years on security charges. Her Supreme Court appeal is pending (HRANA, 10 Nov). No official statement reported",
    "src": [
     [
      "HRANA (10 Nov)",
@@ -412,7 +440,7 @@
    "where": "Pakistan",
    "since": "2026-01-23",
    "law": "Anti-terrorism court conviction (10 years); earlier 17 years under electronic crimes law (PECA), suspended",
-   "status": "No news 6–13 Dec. Rights lawyers jailed since 23 Jan. The Supreme Court suspended their 17-year PECA terms (17 Sep), but they were rearrested and got 10 years on terrorism charges (29 Oct). The IHC sought replies on their appeals (26 Nov). Law minister says the judiciary is independent",
+   "status": "No news 13–20 Dec. Rights lawyers jailed since 23 Jan. The Supreme Court suspended their 17-year PECA terms (17 Sep), but they were rearrested and got 10 years on terrorism charges (29 Oct). The IHC sought replies on their appeals (26 Nov). Law minister says the judiciary is independent",
    "src": [
     [
      "Al Jazeera (AFP/Reuters)",
@@ -442,7 +470,7 @@
    "where": "Iran",
    "since": "2026-01-19",
    "law": "26 years incl. 'media activities' under espionage-penalties law",
-   "status": "No news 6–13 Dec. Baha'i photojournalist serving 26 years; he has heart failure and a judge reportedly refused the hospital transfer prison doctors advised. His appeal is reportedly limited to the Supreme Court (30 Oct). Iran did not respond to CPJ",
+   "status": "No news 13–20 Dec. Baha'i photojournalist serving 26 years; he has heart failure and a judge reportedly refused the hospital transfer prison doctors advised. His appeal is reportedly limited to the Supreme Court (30 Oct). Iran did not respond to CPJ",
    "src": [
     [
      "CPJ",
@@ -464,7 +492,7 @@
    "where": "Mali",
    "since": "2026-05-02",
    "law": "Secret detention / enforced disappearance; no charge disclosed",
-   "status": "Lawyer and ex-minister marked his 70th birthday on 10 Dec in a secret cell at State Security headquarters in Bamako, held over seven months with no judicial process; his son is held separately and reportedly malnourished. Authorities have never commented; a security source alleged links to April attacks, which relatives call fanciful",
+   "status": "No news 13–20 Dec. Lawyer and ex-minister turned 70 on 10 Dec in a secret cell at State Security headquarters in Bamako, held over seven months with no judicial process; his son is held separately and reportedly malnourished. Authorities have never commented; a security source alleged links to April attacks, which relatives call fanciful",
    "src": [
     [
      "Human Rights Watch",
@@ -498,8 +526,20 @@
    "where": "Tunisia",
    "since": "2026-04-24",
    "law": "Telecommunications Code art. 86 (1 year); four terrorism-related charges (4 years)",
-   "status": "Journalist held since 24 Apr, serving one year (Telecoms Code) plus four years on terrorism-related charges (27 Oct), which he will not appeal. In a prison letter published 8 Dec he confirmed a protest hunger strike on 10 Dec; Al-Araby reported he began it that day. A Carthage land-case hearing is set for 18 Dec. No official response reported",
+   "status": "Journalist held since 24 Apr, serving one year (Telecoms Code) plus four years on terrorism-related charges (27 Oct). He began a hunger strike on 10 Dec (Al-Araby); no update since. He faced trial on 18 Dec in a Carthage land case; no outcome reported. The European Parliament urged his release on 17 Dec (461–17). Tunisia has not responded",
    "src": [
+    [
+     "HRW (17 Dec, French)",
+     "https://www.hrw.org/fr/news/2026/12/17/tunisie-repression-accrue-contre-la-liberte-de-la-presse"
+    ],
+    [
+     "Libnanews (17 Dec, French)",
+     "https://libnanews.com/tunisie-les-eurodeputes-reclament-quatre-liberations/"
+    ],
+    [
+     "Euronews Arabic (17 Dec)",
+     "https://arabic.euronews.com/2026/12/17/amid-criticism-from-rights-groups-tunisian-journalist-ziad-el-heni-faces-third-prosecutio"
+    ],
     [
      "CPJ (profile)",
      "https://cpj.org/data/people/zied-el-heni/"
@@ -515,14 +555,6 @@
     [
      "Business News (French, 28 Oct)",
      "https://businessnews.com.tn/2026/10/28/zied-el-heni-refuse-de-faire-appel-de-sa-condamnation-a-quatre-ans-de-prison/1425854/"
-    ],
-    [
-     "The New Arab",
-     "https://www.newarab.com/news/amnesty-calls-release-imprisoned-tunisian-journalist"
-    ],
-    [
-     "Business News (French, 9 Nov)",
-     "https://businessnews.com.tn/2026/11/09/affaire-du-terrain-de-carthage-proces-reporte-au-18-decembre-zied-el-heni-maintenu-en-detention/1427891/"
     ],
     [
      "Business News (French, 23 Nov)",
@@ -544,7 +576,7 @@
    "where": "Pakistan",
    "since": "2019-11-13",
    "law": "Official Secrets Act; 14 years by military court (2021)",
-   "status": "Rights defender seized near Swabi in 2019; Defence Ministry admitted holding him in June 2020. 31 rights groups (13 Nov) say his diabetes goes untreated. Freedom House held an online event on 9 Dec marking seven years of detention. Anonymous sources claimed he passed information to a foreign intelligence agency. No official Pakistani comment reported",
+   "status": "No news 13–20 Dec. Rights defender seized near Swabi in 2019; Defence Ministry admitted holding him in June 2020; serving 14 years from a military court. 31 rights groups (13 Nov) say his diabetes goes untreated. Anonymous sources claimed he passed information to a foreign intelligence agency. No official Pakistani comment reported",
    "src": [
     [
      "Freedom House (joint statement, 13 Nov)",
@@ -570,7 +602,7 @@
    "where": "Hong Kong",
    "since": "2020-11-23",
    "law": "National security law: conspiracy to collude with foreign forces (10 years)",
-   "status": "No news 6–13 Dec. Democracy activist jailed since 2020, given 10 more years on 5 Nov, keeping him in prison until late 2036. He lodged an appeal against the term on 3 Dec (AP). European Parliament voted 469–9 for his release (25 Nov). Chief Executive John Lee condemned him; Hong Kong's government rejects foreign criticism as interference",
+   "status": "No news 13–20 Dec. Democracy activist jailed since 2020, given 10 more years on 5 Nov, keeping him in prison until late 2036. He lodged an appeal against the term on 3 Dec (AP). European Parliament voted 469–9 for his release (25 Nov). Chief Executive John Lee condemned him; Hong Kong's government rejects foreign criticism as interference",
    "src": [
     [
      "Human Rights Watch (5 Nov)",
@@ -593,8 +625,8 @@
      "https://www.aljazeera.com/news/2020/11/23/joshua-wong"
     ],
     [
-     "AP via ABC News (3 Dec)",
-     "https://abcnews.com/International/wireStory/joshua-wong-appeals-10-year-prison-term-hong-138655460"
+     "AP via La Nación (4 Dec)",
+     "https://www.lanacion.com.ar/usa/joshua-wong-appeals-his-10-year-prison-term-in-hong-kong-national-security-case-nid04122026/"
     ]
    ]
   },
@@ -604,7 +636,7 @@
    "where": "Nagpur, Maharashtra",
    "since": "2025-05-07",
    "law": "BNS ss. 152 and 353(1); UAPA ss. 38–39 dropped (20 Nov)",
-   "status": "No news 6–13 Dec. Kerala journalist jailed since 7 May 2025. A Nagpur court dropped UAPA charges on 20 Nov but ordered BNS charges incl. endangering sovereignty; his bail hearing was posted for 3 Dec (other reports say 4 Dec), with no outcome reported by 13 Dec. The Maharashtra ATS alleges links to banned groups incl. CPI (Maoist)",
+   "status": "No news 13–20 Dec. Kerala journalist jailed since 7 May 2025. A Nagpur court dropped UAPA charges on 20 Nov but ordered BNS charges incl. endangering sovereignty; his bail hearing was posted for 3–4 Dec, with no outcome reported by 20 Dec. The Maharashtra ATS alleges links to banned groups incl. CPI (Maoist)",
    "src": [
     [
      "The News Minute (20 Nov)",
@@ -622,8 +654,12 @@
    "where": "Maharashtra",
    "since": "2018-06-06",
    "law": "UAPA (Bhima Koregaon case, bail granted 4 May); UAPA and IPC in 2016 Surjagarh mine arson case",
-   "status": "No news 6–13 Dec. Lawyer held since 6 Jun 2018; has UAPA bail in the Bhima Koregaon case but stays jailed in a 2016 Surjagarh arson case. The Supreme Court listed his bail plea for 9 Dec; no outcome reported by 13 Dec. The prosecution, opposing bail, calls him a senior Maoist figure; he denies the allegations",
+   "status": "Lawyer held since 6 Jun 2018; has UAPA bail in the Bhima Koregaon case but stays jailed in a 2016 Surjagarh arson case. His bail appeal, listed 9–10 Dec, was not taken up; on 15 Dec the Supreme Court declined to fix a date, Justice Vikram Nath saying he 'must have done something serious'. The prosecution calls him a senior Maoist figure; he denies it",
    "src": [
+    [
+     "LiveLaw (15 Dec)",
+     "https://www.livelaw.in/top-stories/must-have-done-something-serious-thats-why-he-is-inside-supreme-court-on-plea-to-list-surendra-gadlings-bail-petition-562723"
+    ],
     [
      "The Leaflet",
      "https://theleaflet.in/bhima-koregaon/bhima-koregaon-whos-who-of-those-arrested"
@@ -648,7 +684,7 @@
    "where": "Myanmar",
    "since": "2023-05-23",
    "law": "Sedition (Penal Code s.124A); 20 years with hard labour by military tribunal",
-   "status": "No news 6–13 Dec. Myanmar Now photojournalist seized covering Cyclone Mocha. Reportedly held in solitary in Insein Prison and denied kidney treatment. Given CPJ's press freedom award (19 Nov). Ministry of Information did not respond to CPJ",
+   "status": "No news 13–20 Dec. Myanmar Now photojournalist seized covering Cyclone Mocha in 2023, serving 20 years. Reportedly held in solitary in Insein Prison and denied kidney treatment. Given CPJ's press freedom award (19 Nov). Ministry of Information did not respond to CPJ",
    "src": [
     [
      "CPJ (profile)",
@@ -670,7 +706,7 @@
    "where": "Rayagada and Kalahandi jails, Odisha",
    "since": "2026-03-25",
    "law": "At least 48 FIRs between four men, incl. a 2012 UAPA case (Lada Sikaka); re-produced in old FIRs after each bail",
-   "status": "No news 6–13 Dec. Lingaraj Azad (since 25 Mar), Hiramal Naik (28 Aug), Lada Sikaka (10 Sep) and Laxman Naik (16 Oct) remain held as each bail brings remand in another, often old, FIR. Police deny deliberately keeping them jailed; a DIG said bail would make further investigation difficult",
+   "status": "No news 13–20 Dec. Lingaraj Azad (since 25 Mar), Hiramal Naik (28 Aug), Lada Sikaka (10 Sep) and Laxman Naik (16 Oct) remain held as each bail brings remand in another, often old, FIR. Police deny deliberately keeping them jailed; a DIG said bail would make further investigation difficult",
    "src": [
     [
      "Article 14 (3 Dec)",
@@ -698,7 +734,7 @@
    "where": "Cuba",
    "since": "2026-09-16",
    "law": "Pretrial detention for alleged 'disobedience'; later weapon-possession accusation",
-   "status": "Director of La Hora de Cuba held since 16 Sep in Kilo 7 prison, Camagüey, with no trial date; he denies a later weapon allegation and his partner says visits are barred for three months. On 7 Dec the US Embassy in Havana called for his release; IACHR's 25 Nov information request was noted again (10 Dec). No official Cuban response reported",
+   "status": "No news 13–20 Dec. Director of La Hora de Cuba held since 16 Sep in Kilo 7 prison, Camagüey, with no trial date; he denies a later weapon allegation and his partner is barred from visiting for three months. The US Embassy in Havana called for his release (7 Dec). No official Cuban response reported",
    "src": [
     [
      "Human Rights Watch (4 Dec)",
@@ -728,7 +764,7 @@
    "where": "Xinjiang, China",
    "since": "2026-03-19",
    "law": "Undisclosed charges (police cited 'extremist thoughts', 'undermining ethnic unity'); 7.5 years",
-   "status": "Ethnic Kazakh children's author and satirist, 59, sentenced to seven and a half years after a closed-door trial in August, his family learned in November. RFA (8 Dec) says they have no documents on charges, court or date; he is believed held in Hami. His son's family sought asylum in Norway. No Chinese comment reported; China did not respond to HRW",
+   "status": "No news 13–20 Dec. Ethnic Kazakh children's author and satirist, 59, sentenced to seven and a half years after a closed-door trial in August, his family learned in November. RFA (8 Dec) says they have no documents on charges, court or date; he is believed held in Hami. No Chinese comment reported; China did not respond to HRW",
    "src": [
     [
      "Human Rights Watch (3 Dec)",
@@ -754,7 +790,7 @@
    "where": "China (Xinjiang)",
    "since": "2014-01-15",
    "law": "Life sentence for 'separatism' (2014)",
-   "status": "Uyghur economist serving life; his family has had no visit or news since 2017 and his whereabouts and health are unknown. The EU named him on 10 Dec, Human Rights Day, among those China should release immediately. China calls him a convicted separatist; no new government response reported",
+   "status": "No news 13–20 Dec. Uyghur economist serving life; his family has had no visit or news since 2017 and his whereabouts and health are unknown. The EU named him on 10 Dec, Human Rights Day, among those China should release immediately. China calls him a convicted separatist; no new government response reported",
    "src": [
     [
      "CPJ",
@@ -780,7 +816,7 @@
    "where": "Azerbaijan",
    "since": "2025-11-29",
    "law": "Attempted violent seizure of power / change of constitutional order (17 years)",
-   "status": "Popular Front Party chairman, held since 29 Nov 2025, sentenced to 17 years by the Baku Serious Crimes Court on 8 Dec; deputy Mammad Ibrahim got 15. Both deny the charges. Trial was closed to journalists and public; the alleged co-conspirator testified he never met Karimli. Authorities reject criticism of the crackdown; prosecutors had sought 18 years",
+   "status": "No news 13–20 Dec. Popular Front Party chairman, held since 29 Nov 2025, sentenced to 17 years by the Baku Serious Crimes Court on 8 Dec; deputy Mammad Ibrahim got 15. Both deny the charges and his lawyer said he would appeal. Trial was closed to journalists and public. Authorities reject criticism of the crackdown; prosecutors had sought 18 years",
    "src": [
     [
      "Human Rights Watch (10 Dec)",
@@ -793,6 +829,14 @@
     [
      "Trend (8 Dec)",
      "https://www.trend.az/azerbaijan/4255199.html"
+    ],
+    [
+     "Reuters via The Star (8 Dec)",
+     "https://www.thestar.com.my/news/world/2026/12/08/azerbaijani-opposition-leader-given-17-years-in-prison-on--coup-charges"
+    ],
+    [
+     "JAMnews (8 Dec)",
+     "https://jam-news.net/azerbaijans-opposition-leader-sentenced-to-17-years-in-prison-over-alleged-coup-plot/"
     ]
    ]
   }

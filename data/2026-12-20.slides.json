@@ -1,0 +1,124 @@
+{
+ "cover": [
+  [
+   "Delhi",
+   "Umar Khalid: 4 days' bail for surgery"
+  ],
+  [
+   "Uttar Pradesh",
+   "Satyam Verma: NSA quashed, still held"
+  ],
+  [
+   "Tunisia",
+   "Zied el-Heni: EU Parliament urges release"
+  ],
+  [
+   "Gaza / Israel",
+   "Abu Safiya: 723 days, no charge"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 101,
+   "label": "Still waiting · India · Due process",
+   "fig": "2,289",
+   "figlab": "days held, trial not begun",
+   "place": "Delhi",
+   "head": "Umar Khalid",
+   "bullets": [
+    "Jailed under UAPA since Sept 2020; trial not begun.",
+    "Top court hears bail from 11 Jan; 4 days' interim bail from 22 Dec.",
+    "Govt: case is 'an offence against the sovereignty of the country'."
+   ],
+   "src": "LiveLaw · Bar & Bench",
+   "photo": {
+    "src": "images/2026-10-27/supreme-court.webp",
+    "alt": "A domed red and cream building with an Indian flag, behind trees and a black statue on a pedestal.",
+    "caption": "The Supreme Court of India in New Delhi, which hears Umar Khalid's bail plea from 11 Jan. File photo.",
+    "credit": "Subhashish Panigrahi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+    "kind": "file",
+    "year": "2019"
+   }
+  },
+  {
+   "n": 102,
+   "label": "Still waiting · India · Press freedom",
+   "fig": "247",
+   "figlab": "days held",
+   "place": "Noida / Lucknow, UP",
+   "head": "Satyam Verma",
+   "bullets": [
+    "High Court quashed his NSA detention on 10 Dec.",
+    "No release reported; he still faces Noida protest FIRs.",
+    "UP has asked the Supreme Court to overturn the ruling."
+   ],
+   "src": "The Wire · Outlook (PTI) · LawChakra",
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court in Prayagraj, which quashed Satyam Verma's NSA detention on 10 Dec, in 2009. File photo.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009"
+   }
+  },
+  {
+   "n": 103,
+   "label": "Still waiting · World · Press freedom",
+   "fig": "240",
+   "figlab": "days held",
+   "place": "Tunisia",
+   "head": "Zied el-Heni",
+   "bullets": [
+    "Journalist serving five years, incl. four on terrorism-related charges.",
+    "European Parliament urged his release on 17 Dec, 461–17.",
+    "Tunisia has not responded to calls to free him."
+   ],
+   "src": "HRW · Libnanews · Al-Araby",
+   "photo": {
+    "src": "images/2026-11-08/tunis.webp",
+    "alt": "A wide paved promenade lined with clipped trees, with people walking and yellow taxis at the side.",
+    "caption": "Avenue Habib Bourguiba in central Tunis, in 2015. File photo.",
+    "credit": "Bahbouhe / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenue_Habib_Bourguiba_(Tunis).jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   }
+  },
+  {
+   "n": 104,
+   "label": "Still waiting · World · Due process",
+   "fig": "723",
+   "figlab": "days held without charge",
+   "place": "Gaza / Israel",
+   "head": "Dr Hussam Abu Safiya",
+   "bullets": [
+    "Kamal Adwan Hospital director, held since 27 Dec 2024.",
+    "Amnesty: held underground at Rakefet; detention extended again.",
+    "Israel says he engaged in terrorist activity; he is not charged."
+   ],
+   "src": "Amnesty · The New Arab · JNS",
+   "photo": {
+    "src": "images/2026-11-15/jabalia.webp",
+    "alt": "Flattened concrete buildings and heaps of rubble under a blue sky, with damaged tower blocks behind.",
+    "caption": "Destroyed buildings in Jabaliya camp, northern Gaza, near Kamal Adwan Hospital, in October 2024. File photo.",
+    "credit": "Hussein Jaber / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:Destruction_caused_by_Israeli_bombing_of_Jabalia_camp,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   }
+  }
+ ]
+}
