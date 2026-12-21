@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2383,6 +2383,32 @@
    "link": [
     "Accountability Watch",
     "accountability/"
+   ]
+  },
+  {
+   "id": "asansol-evidence-arrests",
+   "date": "2026-12-20",
+   "edition": "2026-12-21#3",
+   "kind": "Accountability",
+   "rights": [
+    "Life & safety"
+   ],
+   "place": "Kulti, Paschim Bardhaman, West Bengal",
+   "fig": "8",
+   "figcap": "arrested",
+   "headline": "Two more held over mine evidence",
+   "text": "Police arrested two men accused of smashing CCTV cameras and removing records at the Chinakuri mine, bringing arrests to eight. About 20 workers are still feared trapped; no chargesheet yet.",
+   "slide_head": "Mine case: 8 arrested",
+   "slide": "Two more held for destroying evidence after Asansol blast",
+   "src": [
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/bharat/day-8-chinakuri-coal-mine-blast-rescue-operation-latest-update-asansol-west-bengal-enn26122001678"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/#asansol-chinakuri-blast"
    ]
   }
  ]

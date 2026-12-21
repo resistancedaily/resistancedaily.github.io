@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "figures": [
   {
    "fig": "170",
@@ -1296,7 +1296,7 @@
    "date": "2026-12-02",
    "power": "A local MLA and his son (alleged)",
    "head": "RTI activist shot dead; MLA's son arrested",
-   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and three others are in custody; on 11 Dec a special court rejected the MLA's anticipatory bail, saying custodial interrogation is needed.",
+   "text": "RTI activist Deepak Patil was shot dead in Aurad on 2 Dec. The local MLA's son and three others are in custody; on 18 Dec the High Court gave the MLA, named accused in the FIR, two days' interim protection to attend the Assembly.",
    "official": "The case is with the CID, which opposed bail citing risks to witnesses and evidence. The MLA's counsel says he was at the legislature's winter session, not the scene. Karnataka's Chief Minister says the government had no role in the FIR and will not interfere.",
    "steps": [
     {
@@ -1333,6 +1333,12 @@
      "status": "done",
      "date": "2026-12-11",
      "note": "special court: custodial interrogation needed"
+    },
+    {
+     "step": "High Court interim protection",
+     "status": "done",
+     "date": "2026-12-18",
+     "note": "2 days, to attend the Assembly on 21–22 Dec; plea to be heard on merits"
     },
     {
      "step": "Chargesheet",
@@ -1375,9 +1381,13 @@
     [
      "Prajavani (Kannada)",
      "https://www.prajavani.net/district/bidar/bidar-rti-activist-deepak-patil-murder-case-association-demands-mla-prabhu-chavan-arrest-4443398"
+    ],
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/karnataka/karnataka-children-of-slain-rti-activist-urge-bjp-to-expel-bidar-mla-prabhu-chauhan"
     ]
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-21"
   },
   {
    "id": "amritsar-jail-mla-death",
@@ -1447,9 +1457,9 @@
    "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
    "date": "2026-12-13",
    "power": "Mine operator (private contractor of ECL)",
-   "head": "Mine blast kills 42–50; operator's MD among six arrested",
+   "head": "Mine blast kills 42–50; eight arrested, incl. operator's MD",
    "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed 42–50 miners by different official counts; up to 20 are still missing. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
-   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 19 Dec six of 10 accused were arrested, including the managing director, and four are sought. The Centre's probe team must report within 15 days; the cause is not confirmed.",
+   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 20 Dec eight were arrested, including the managing director and two accused of destroying CCTV and records. The Centre's probe team must report within 15 days; the cause is not confirmed.",
    "steps": [
     {
      "step": "FIR",
@@ -1460,8 +1470,8 @@
     {
      "step": "Arrests",
      "status": "done",
-     "date": "2026-12-19",
-     "note": "6 of 10 accused, incl. the MD; 4 sought"
+     "date": "2026-12-20",
+     "note": "8 held, incl. the MD; 2 for destroying evidence"
     },
     {
      "step": "Inquiry into cause",
@@ -1509,9 +1519,13 @@
     [
      "Oneindia",
      "https://www.oneindia.com/kolkata/bengal-mine-blast-6-arrested-including-private-firm-md-search-on-for-4-more-accused-across-4-state-8294473.html"
+    ],
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/bharat/day-8-chinakuri-coal-mine-blast-rescue-operation-latest-update-asansol-west-bengal-enn26122001678"
     ]
    ],
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "minneapolis-pretti-shooting",

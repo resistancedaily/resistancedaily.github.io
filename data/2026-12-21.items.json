@@ -1,0 +1,69 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 75.25,
+   "lat": 31.55,
+   "sev": "grey",
+   "label": "Amritsar"
+  },
+  {
+   "n": 2,
+   "lon": 86.87,
+   "lat": 23.71,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 3,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "grey",
+   "label": "Kulti"
+  },
+  {
+   "n": 4,
+   "lon": 93.97,
+   "lat": 25.13,
+   "sev": "grey",
+   "label": "Kangpokpi"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 24.88,
+   "lat": 12.05,
+   "sev": "orange",
+   "label": "Nyala"
+  },
+  {
+   "n": 6,
+   "lon": 34.45,
+   "lat": 31.52,
+   "sev": "orange",
+   "label": "Gaza City"
+  },
+  {
+   "n": 7,
+   "lon": 34.35,
+   "lat": 31.42,
+   "sev": "orange",
+   "label": "Deir al-Balah"
+  },
+  {
+   "n": 8,
+   "lon": 35.14,
+   "lat": 47.84,
+   "sev": "orange",
+   "label": "Zaporizhzhia"
+  },
+  {
+   "n": 9,
+   "lon": 30.25,
+   "lat": 1.56,
+   "sev": "grey",
+   "label": "Eastern DR Congo"
+  }
+ ]
+}
