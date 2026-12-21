@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Asansol, West Bengal",
+   "Mine floor reached; 20 feared trapped"
+  ],
+  [
+   "Nyala, Sudan",
+   "Camp strike toll rises to 13"
+  ],
+  [
+   "Gaza City",
+   "Fourth baby dies of cold this winter"
+  ],
+  [
+   "Amritsar, Punjab",
+   "Farmers' march stopped; leaders held"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 2,
+   "label": "Chinakuri mine blast",
+   "fig": "42–50",
+   "figlab": "miners dead (counts vary)",
+   "place": "Asansol, West Bengal",
+   "head": "About 20 still feared trapped",
+   "bullets": [
+    "Rescuers reached the mine floor on 20 Dec.",
+    "35 of 42 located bodies are out; 8 arrested.",
+    "ECL: search continues with Army and NDRF."
+   ],
+   "src": "ETV Bharat · The Wire"
+  },
+  {
+   "n": 5,
+   "label": "Sudan's war",
+   "fig": "13",
+   "figlab": "civilians killed, incl. 4 children",
+   "place": "Nyala, South Darfur",
+   "head": "Drone strike on Derig camp",
+   "bullets": [
+    "Hit a football field and market on 19 Dec.",
+    "Emergency Lawyers blames the army.",
+    "Military source denies targeting civilians."
+   ],
+   "src": "Morung Express (IANS)"
+  },
+  {
+   "n": 6,
+   "label": "Palestine",
+   "fig": "4th",
+   "figlab": "infant cold death this winter",
+   "place": "Gaza City",
+   "head": "Baby girl dies of hypothermia",
+   "bullets": [
+    "Health Ministry reported it on 20 Dec.",
+    "OCHA: curbs on fuel and heating supplies.",
+    "No Israeli statement was reported."
+   ],
+   "src": "Al Jazeera"
+  },
+  {
+   "n": 1,
+   "label": "Assembly",
+   "fig": "Hundreds",
+   "figlab": "farmers stopped",
+   "place": "Amritsar, Punjab",
+   "head": "March to Chandigarh blocked",
+   "bullets": [
+    "Leader Sarwan Singh Pandher detained 20 Dec.",
+    "Farmers allege a lathicharge.",
+    "Police deny force; say no FIR will be filed."
+   ],
+   "src": "The Tribune · Outlook"
+  }
+ ]
+}
