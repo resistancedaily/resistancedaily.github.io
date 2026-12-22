@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "Emergency Lawyers says the 19 Dec drone strike on Nyala's Derig camp killed 13 civilians, incl. 4 children, and blames the army. A military source denies targeting civilians.",
- "updated": "2026-12-21",
+ "dek": "MSF says the 19 Dec drone strike on a Nyala market and football field killed at least 43, incl. 10 children. A military source denies hitting civilians.",
+ "updated": "2026-12-22",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -883,6 +883,30 @@
      "https://www.morungexpress.com/13-civilians-killed-in-drone-strike-in-western-sudan-sources"
     ]
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "On 21 December MSF said medical teams at Nyala Teaching Hospital counted at least 43 people killed, including 10 children, and more than 150 wounded in the 19 December drone strike on a market and nearby football field serving Dereig displacement camp. MSF did not name who was responsible; a military source had denied that civilian objects were hit.",
+   "src": [
+    [
+     "MSF",
+     "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+    ],
+    [
+     "Morung Express (IANS)",
+     "https://www.morungexpress.com/13-civilians-killed-in-drone-strike-in-western-sudan-sources"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Human Rights Watch said on 21 December that SPLM-N forces have arbitrarily detained Otoro civilians, including aid workers, apparently because of their ethnicity, in South Kordofan's Nuba Mountains since fighting broke out in March 2026; local activists verified 22 cases. SPLM-N says it was putting down a \"mutiny\" and denies targeting civilians.",
+   "src": [
+    [
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains"
+    ]
+   ]
   }
  ],
  "official": {
@@ -939,6 +963,10 @@
    [
     "Morung Express (IANS)",
     "https://www.morungexpress.com/13-civilians-killed-in-drone-strike-in-western-sudan-sources"
+   ],
+   [
+    "Human Rights Watch",
+    "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains"
    ]
   ],
   "points": [
@@ -952,7 +980,8 @@
    "On the 24 November Blue Nile drone strikes, the regional government and a civil society group blamed the RSF and SPLM-N; no response from either was reported.",
    "On the Kutum–Mellit drone strike and the US call for a 90-day ceasefire, no response from the army or the RSF was reported.",
    "On the 11 December Dilling shelling, no RSF, SPLM-N or army response was reported; Sudan's UN envoy welcomed the sanctions renewal but opposed widening the embargo beyond Darfur.",
-   "On the 19 December Nyala strike, a military source told Xinhua the air operations targeted RSF gatherings and denied hitting civilian objects."
+   "On the 19 December Nyala strike, a military source told Xinhua the air operations targeted RSF gatherings and denied hitting civilian objects.",
+   "SPLM-N says its actions in the Nuba Mountains put down a \"mutiny\" and denies targeting civilians (HRW, 21 Dec)."
   ]
  },
  "editions": [
@@ -1007,7 +1036,8 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "instagram": {
   "caption": "",
@@ -1024,8 +1054,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-21",
-  "text": "Emergency Lawyers: the 19 Dec drone strike on Nyala's Derig camp killed 13 civilians, incl. 4 children; it blames the army. A military source denies targeting civilians."
+  "date": "2026-12-22",
+  "text": "MSF: the 19 Dec Nyala drone strike killed at least 43, incl. 10 children, and wounded 150+. HRW says SPLM-N holds Otoro civilians in the Nuba Mountains; SPLM-N denies targeting civilians."
  },
  "summary": [
   {

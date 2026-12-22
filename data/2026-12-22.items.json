@@ -1,0 +1,76 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.87,
+   "lat": 23.71,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 72.835,
+   "lat": 18.947,
+   "sev": "grey",
+   "label": "Mumbai"
+  },
+  {
+   "n": 3,
+   "lon": 75.42,
+   "lat": 29.87,
+   "sev": "orange",
+   "label": "Mansa"
+  },
+  {
+   "n": 4,
+   "lon": 77.41,
+   "lat": 23.23,
+   "sev": "grey",
+   "label": "Bhopal"
+  }
+ ],
+ "world": [
+  {
+   "n": 5,
+   "lon": 24.88,
+   "lat": 12.05,
+   "sev": "orange",
+   "label": "Nyala"
+  },
+  {
+   "n": 6,
+   "lon": 35.9,
+   "lat": 15.0,
+   "sev": "orange",
+   "label": "Kassala"
+  },
+  {
+   "n": 7,
+   "lon": 29.72,
+   "lat": 11.01,
+   "sev": "grey",
+   "label": "Nuba Mts"
+  },
+  {
+   "n": 8,
+   "lon": 34.47,
+   "lat": 31.51,
+   "sev": "orange",
+   "label": "Gaza City"
+  },
+  {
+   "n": 9,
+   "lon": 37.61,
+   "lat": 48.85,
+   "sev": "orange",
+   "label": "Sloviansk"
+  },
+  {
+   "n": 10,
+   "lon": 51.39,
+   "lat": 35.69,
+   "sev": "grey",
+   "label": "Tehran"
+  }
+ ]
+}
