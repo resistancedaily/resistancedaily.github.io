@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Asansol, West Bengal",
+   "16–20 miners still missing"
+  ],
+  [
+   "Nyala, South Darfur",
+   "Market strike toll rises to 43"
+  ],
+  [
+   "Kassala, Sudan",
+   "Gold mine collapse kills 35"
+  ],
+  [
+   "Gaza City",
+   "Shells hit UN warehouse shelter"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "Chinakuri mine blast",
+   "fig": "16–20",
+   "figlab": "miners still missing",
+   "place": "Asansol, West Bengal",
+   "head": "Families push past barricades",
+   "bullets": [
+    "Relatives sought news of the missing on 21 Dec.",
+    "36 bodies out; families want jobs for kin.",
+    "ECL: power partly restored to pump water."
+   ],
+   "src": "The Tribune (PTI) · The Federal"
+  },
+  {
+   "n": 5,
+   "label": "Sudan's war",
+   "fig": "43",
+   "figlab": "killed, incl. 10 children",
+   "place": "Nyala, South Darfur",
+   "head": "MSF counts Nyala strike dead",
+   "bullets": [
+    "Drone hit a market and football field, 19 Dec.",
+    "More than 150 wounded, MSF says.",
+    "Military source denies hitting civilians."
+   ],
+   "src": "MSF · Morung Express (IANS)"
+  },
+  {
+   "n": 6,
+   "label": "Life & safety",
+   "fig": "35",
+   "figlab": "artisanal miners killed",
+   "place": "Kassala, Sudan",
+   "head": "Gold mine shaft collapses",
+   "bullets": [
+    "Karkara mine; nine more injured.",
+    "A broken ladder caused it, company says.",
+    "State mining firm says it is investigating."
+   ],
+   "src": "Dabanga"
+  },
+  {
+   "n": 8,
+   "label": "Palestine",
+   "fig": "3",
+   "figlab": "killed, incl. a child",
+   "place": "Gaza City",
+   "head": "Shells hit UN warehouse shelter",
+   "bullets": [
+    "Disused UNRWA site housed displaced families.",
+    "Civil Defence recovered the bodies, 21 Dec.",
+    "Israeli official: it targeted two militants."
+   ],
+   "src": "Middle East Eye (Reuters)"
+  }
+ ]
+}
