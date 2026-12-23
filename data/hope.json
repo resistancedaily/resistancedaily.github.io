@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2409,6 +2409,56 @@
    "link": [
     "Accountability Watch",
     "accountability/#asansol-chinakuri-blast"
+   ]
+  },
+  {
+   "id": "allahabad-nsa-peaceful-march",
+   "date": "2026-12-22",
+   "edition": "2026-12-23#3",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention",
+    "Assembly"
+   ],
+   "place": "Allahabad High Court, Prayagraj, Uttar Pradesh",
+   "fig": "NSA",
+   "figcap": "detention quashed",
+   "headline": "Court: peaceful march no ground for NSA",
+   "text": "The Allahabad High Court quashed Sandeep Pandey's NSA detention, saying a peaceful march that briefly jammed traffic is a law-and-order issue at most. The state may still prosecute under the BNS.",
+   "slide_head": "NSA detention quashed",
+   "slide": "Court: a peaceful march is not a threat to public order",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-peaceful-protest-traffic-disruption-nsa-detention-563613"
+    ]
+   ]
+  },
+  {
+   "id": "beirut-blast-indictment",
+   "date": "2026-12-21",
+   "edition": "2026-12-23#11",
+   "kind": "Accountability",
+   "rights": [
+    "Accountability Watch",
+    "Life & safety"
+   ],
+   "place": "Beirut, Lebanon",
+   "fig": "50+",
+   "figcap": "ex-officials charged",
+   "headline": "Beirut blast indictment after six years",
+   "text": "A judge charged over 50 former officials, including an ex-PM, over the 2020 port blast that killed 220+. Parliament must decide whether immune top officials can be tried; all deny responsibility.",
+   "slide_head": "Beirut blast: 50+ charged",
+   "slide": "Indictment six years after the port blast that killed 220+",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/#beirut-port-blast"
    ]
   }
  ]

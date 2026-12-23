@@ -1,0 +1,83 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 86.87,
+   "lat": 23.71,
+   "sev": "orange",
+   "label": "Asansol"
+  },
+  {
+   "n": 2,
+   "lon": 87.32,
+   "lat": 23.52,
+   "sev": "orange",
+   "label": "Durgapur"
+  },
+  {
+   "n": 3,
+   "lon": 81.84,
+   "lat": 25.45,
+   "sev": "grey",
+   "label": "Prayagraj"
+  },
+  {
+   "n": 4,
+   "lon": 77.21,
+   "lat": 28.61,
+   "sev": "grey",
+   "label": "Delhi"
+  },
+  {
+   "n": 5,
+   "lon": 95.05,
+   "lat": 28.48,
+   "sev": "grey",
+   "label": "Siang"
+  },
+  {
+   "n": 6,
+   "lon": 84.03,
+   "lat": 22.12,
+   "sev": "grey",
+   "label": "Odisha"
+  }
+ ],
+ "world": [
+  {
+   "n": 7,
+   "lon": 44.25,
+   "lat": 15.43,
+   "sev": "orange",
+   "label": "Sanaa"
+  },
+  {
+   "n": 8,
+   "lon": 12.61,
+   "lat": 13.32,
+   "sev": "grey",
+   "label": "Diffa"
+  },
+  {
+   "n": 9,
+   "lon": 34.38,
+   "lat": 11.85,
+   "sev": "grey",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 10,
+   "lon": 34.47,
+   "lat": 31.5,
+   "sev": "grey",
+   "label": "Gaza"
+  },
+  {
+   "n": 11,
+   "lon": 35.51,
+   "lat": 33.9,
+   "sev": "grey",
+   "label": "Beirut"
+  }
+ ]
+}

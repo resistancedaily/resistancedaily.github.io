@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-23",
+ "date_long": "Wed 23 Dec 2026",
+ "date_short": "Wed 23 Dec",
+ "window": "Tue 09:00 → Wed 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Workplace safety",
+   "Report unsafe mines to the Directorate General of Mines Safety: dgms.gov.in"
+  ],
+  [
+   "Support displaced families",
+   "UNHCR · IOM · ICRC"
+  ],
+  [
+   "Support aid",
+   "MSF · WFP · UNICEF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-23",
+ "focus": [
+  {
+   "slug": "siang",
+   "kicker": "Focus · Siang",
+   "title": "The fight over the Siang dam",
+   "dek": "A central team told Adi villagers the pre-feasibility report is not a decision to build; the dam would affect 27 villages.",
+   "src": "images/focus/siang/siang-river-2019.webp",
+   "alt": "A wide, calm river between forested hills, with tall grass in the foreground.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti (Asansol), West Bengal",
+   "short": "Asansol",
+   "lon": 86.87,
+   "lat": 23.71,
+   "thread": "asansol-mine",
+   "rights": [
+    "Life & safety",
+    "Labour"
+   ],
+   "sev": "orange",
+   "fig": "20",
+   "figcap": "still feared trapped",
+   "headline": "Six miners' bodies returned after job pledge",
+   "text": "Six bodies were handed to families on 22 Dec after ECL promised a permanent job to one dependant of each. 36 of 42 located bodies are out; ECL says pumps are nearly ready.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-rescue-continues-six-bodies-handed-over-to-families/article71846112.ece"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operations-day-11-updates/article71847620.ece"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "Bartaman",
+     "https://bartamanpatrika.com/news/chinakuri-mine-disaster-process-of-handing-over-bodies-of-deceased-workers-begins"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-14/wb-coal-mine.webp",
+    "alt": "A wide open-cast pit of grey and tan earth, with heaps of spoil and a haul road under a hazy sky.",
+    "caption": "An open-cast coal mine in West Bengal, in 2017. File photo of the state's coal belt; Chinakuri is an underground mine.",
+    "credit": "Choti hussain / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Angadpur industrial area, Durgapur, Paschim Bardhaman, West Bengal",
+   "short": "Durgapur",
+   "lon": 87.32,
+   "lat": 23.52,
+   "rights": [
+    "Life & safety",
+    "Labour"
+   ],
+   "sev": "orange",
+   "fig": "4",
+   "figcap": "workers dead",
+   "headline": "Four workers die in Durgapur gas leak",
+   "text": "Four workers died of suspected carbon monoxide poisoning while cleaning a gas chamber at a private steel plant in Durgapur on the night of 22 Dec, police said. The company has not commented.",
+   "src": [
+    [
+     "Moneycontrol (PTI)",
+     "https://www.moneycontrol.com/city/days-after-bengal-coal-mine-tragedy-4-workers-die-after-inhaling-carbon-monoxide-at-durgapur-steel-plant-article-14109757.html"
+    ],
+    [
+     "TV9 Bangla (Bengali)",
+     "https://tv9bangla.com/west-bengal/paschim-bardhaman/durgapur-gas-leak-four-workers-die-at-angadpur-factory-several-critical-1370445.html"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "TV9 Bangla",
+     "https://tv9bangla.com/west-bengal/paschim-bardhaman/durgapur-gas-leak-four-workers-die-at-angadpur-factory-several-critical-1370445.html"
+    ]
+   ],
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Allahabad High Court, Prayagraj (detention ordered in Kasganj), Uttar Pradesh",
+   "short": "Prayagraj",
+   "lon": 81.84,
+   "lat": 25.45,
+   "rights": [
+    "Due process & detention",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "2 hrs",
+   "figcap": "highway blocked",
+   "headline": "Court: peaceful march no ground for NSA",
+   "text": "The Allahabad High Court quashed Sandeep Pandey's NSA detention and ordered his release. The state cited a march that blocked a highway for two hours; the court called it a law-and-order issue at most.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-peaceful-protest-traffic-disruption-nsa-detention-563613"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court building in Prayagraj, in 2009.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Ministry of Home Affairs, New Delhi",
+   "short": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61,
+   "rights": [
+    "Assembly",
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "All",
+   "figcap": "foreigners and OCI holders",
+   "headline": "India bars foreigners from anti-government protests",
+   "text": "A Home Ministry order bars foreigners and OCI cardholders from protests or strikes against the state or its projects; violators may be refused entry or stay. A Union minister says foreigners cannot interfere.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-25/delhi-airport-t3.webp",
+    "alt": "A long glass-and-steel terminal building labelled Terminal 3 in English and Hindi, with palms and parked cars in front.",
+    "caption": "Terminal 3 at Delhi's Indira Gandhi International Airport, in 2023. File photo; the order lets officials refuse entry or stay.",
+    "credit": "Ravi Dwivedi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Delhi_airport_terminal_3.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "india",
+   "place": "Geku, Upper Siang district, Arunachal Pradesh",
+   "short": "Siang",
+   "lon": 95.05,
+   "lat": 28.48,
+   "thread": "siang",
+   "focus": "siang",
+   "rights": [
+    "Land & livelihood",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "4",
+   "figcap": "villages consulted",
+   "headline": "Centre: Siang dam survey is not a decision",
+   "text": "A central team consulted residents at Geku, Komkar, Riga and Riew from 17–21 Dec. The Home Ministry says the pre-feasibility report is not a decision to build; Adi groups raised displacement and seismic risks.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/no-decision-yet-to-build-siang-dam-inter-ministerial-team-tells-arunachal-pradesh-locals/article71845578.ece"
+    ],
+    [
+     "Lokmat Times (ANI)",
+     "https://www.lokmattimes.com/national/central-inter-ministerial-team-wraps-up-arunachal-visit-on-siang-multipurpose-project-a001-w01/"
+    ]
+   ],
+   "photo": {
+    "src": "images/focus/siang/nugong-bridge-2023.webp",
+    "alt": "A cable bridge with a white tower stretching towards green hills under a blue sky.",
+    "caption": "Nugong Bridge, where the Siang meets the Siyom river, in 2023. File photo of the Siang valley.",
+    "credit": "Rashid Jorvee / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nugong_Bridge_Siang_Arunachal_Pradesh.jpg",
+    "kind": "file",
+    "year": "2023",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "india",
+   "place": "Statewide, Odisha (guard killed at Jhirpani, Sundargarh)",
+   "short": "Odisha",
+   "lon": 84.03,
+   "lat": 22.12,
+   "rights": [
+    "Labour",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "8,000",
+   "figcap": "forest staff on strike",
+   "headline": "Odisha forest staff strike after guard's death",
+   "text": "About 8,000 Odisha forest staff are striking for safety gear and higher ex gratia after a guard was trampled by an elephant on 27 Nov. The forest chief urged the state to meet several demands.",
+   "src": [
+    [
+     "Indian Express",
+     "https://indianexpress.com/article/india/colleague-killed-by-elephant-8000-forest-staff-in-odisha-strike-to-demand-safety-on-job-11017204/"
+    ]
+   ],
+   "local": [
+    [
+     "or",
+     "ETV Bharat Odia",
+     "https://www.etvbharat.com/or/state/kalahandi-forest-department-restricted-tourists-at-popular-tourism-spots-employees-agitation-ors26122206025"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-20/sundargarh.webp",
+    "alt": "A straight paved road under tall shady trees, with dry ground and a small building to one side.",
+    "caption": "A road in Sundargarh, Odisha, in 2013. File photo of the district where the forest guard was killed.",
+    "credit": "Bikash Lakra / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sundargarh,_Odisha,_India_-_panoramio_(13).jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Ahfad Bilal camp, Bani al-Harith, Sanaa, Yemen",
+   "short": "Sanaa",
+   "lon": 44.25,
+   "lat": 15.43,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "17",
+   "figcap": "killed, incl. children",
+   "headline": "Strike on Sanaa camp of marginalised kills 17",
+   "text": "A strike on Ahfad Bilal camp, home to Muhamasheen families near Sanaa, killed 17 and wounded 30, Houthi health officials say, blaming Saudi aircraft. The Yemeni government says a Houthi missile hit it.",
+   "src": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "North Press Agency (Arabic)",
+     "https://www.npa-ar.com/news/world/311528/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-08/sanaa.webp",
+    "alt": "A narrow lane between tall brick tower houses with decorated windows, a parked motorbike and a water tank.",
+    "caption": "A lane in Sanaa's old city in 2013. File photo; the camp is in Bani al-Harith, on the capital's northern edge.",
+    "credit": "Rod Waddington / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Streets_of_Sanaa,_Yemen_(10732822016).jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Diffa region, Niger",
+   "short": "Diffa",
+   "lon": 12.61,
+   "lat": 13.32,
+   "rights": [
+    "Due process & detention",
+    "Migration"
+   ],
+   "sev": "grey",
+   "fig": "14,000–20,000",
+   "figcap": "have fled Niger",
+   "headline": "Niger expelling Mahamid Arabs, HRW says",
+   "text": "HRW says Niger is unlawfully expelling the Mahamid community, ordered out by 31 Dec; up to 14,000 have fled, and Nigeria counts 20,000+ arrivals. Niger accuses some of fraud and arms supply.",
+   "src": [
+    [
+     "Human Rights Watch",
+     "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion"
+    ],
+    [
+     "Outlook",
+     "https://www.outlookindia.com/international/nigeria-niger-border-closure-mahamid-arabs-expulsion-crisis"
+    ]
+   ],
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "El Roseires, Blue Nile state, Sudan",
+   "short": "Blue Nile",
+   "lon": 34.38,
+   "lat": 11.85,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "84,971",
+   "figcap": "newly displaced in Nov",
+   "headline": "IOM: November third-worst month for displacement",
+   "text": "IOM counted 84,971 people newly displaced in Sudan in November, the war's third-highest month, mostly by attacks or fear of them. Blue Nile's displaced rose about 25%. No response from the warring sides was reported.",
+   "src": [
+    [
+     "Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Dabanga (Arabic)",
+     "https://www.dabangasudan.org/ar/all-news/article/44-%d8%ad%d8%a7%d8%af%d8%ab%d8%a9-%d9%86%d8%b2%d9%88%d8%ad-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%ae%d9%84%d8%a7%d9%84-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1-%d8%ab%d8%a7%d9%84"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-27/roseires-dam.webp",
+    "alt": "A long concrete dam with many spillway gates and construction cranes, beside a brown river and green trees.",
+    "caption": "The Roseires Dam on the Blue Nile at El Roseires, in 2012. File photo; El Roseires saw some of November's largest rises in displacement.",
+    "credit": "SimonChilly / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roseires_Dam.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "cropped"
+   },
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Gaza and the West Bank",
+   "short": "Gaza",
+   "lon": 34.47,
+   "lat": 31.5,
+   "thread": "palestine",
+   "rights": [
+    "Life & safety",
+    "Shelter"
+   ],
+   "sev": "grey",
+   "fig": "1.4M",
+   "figcap": "Gazans still in tents",
+   "headline": "UN seeks $4.6bn, citing Israeli access limits",
+   "text": "The UN raised its 2027 Palestinian appeal by over 10% to $4.6bn, saying Israeli access barriers drive up costs; 1.4 million Gazans still live in tents. Israel says it has facilitated large-scale aid.",
+   "src": [
+    [
+     "Al-Monitor (Reuters)",
+     "https://www.al-monitor.com/originals/2026/12/un-raises-gaza-appeal-citing-immense-needs-and-costly-restrictions"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs"
+    ]
+   ],
+   "photo": {
+    "src": "images/focus/palestine/tent.webp",
+    "alt": "A canvas tent with a mattress and plastic chairs in front, pitched among the concrete rubble of collapsed buildings.",
+    "caption": "A tent among the rubble of a destroyed house in Gaza, January 2025.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_tent_set_up_by_the_homeowner_among_the_rubble_of_his_house_after_an_Israeli_airstrike_in_Gaza_war.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 10
+  },
+  {
+   "region": "world",
+   "place": "Beirut, Lebanon",
+   "short": "Beirut",
+   "lon": 35.51,
+   "lat": 33.9,
+   "rights": [
+    "Accountability Watch",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "50+",
+   "figcap": "ex-officials charged",
+   "headline": "Ex-PM among 50+ charged over Beirut blast",
+   "text": "Judge Tarek Bitar's indictment charges over 50 former officials, including ex-PM Hassan Diab, with murder over the 2020 port blast that killed 220+. All have denied responsibility; ex-president Aoun calls it a cover-up.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
+    ],
+    [
+     "ABC News (Australia)",
+     "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-01/beirut.webp",
+    "alt": "A wide multi-lane road with traffic running between tall city buildings and palm trees.",
+    "caption": "Central Beirut, seen from the port area, in 2008. File photo.",
+    "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "resized"
+   },
+   "n": 11
+  }
+ ]
+}

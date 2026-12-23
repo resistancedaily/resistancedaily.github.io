@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "figures": [
   {
    "fig": "170",
@@ -1457,9 +1457,9 @@
    "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
    "date": "2026-12-13",
    "power": "Mine operator (private contractor of ECL)",
-   "head": "Mine blast kills 42–50; eight arrested, incl. operator's MD",
+   "head": "Mine blast kills 42; contractor surrenders, 8 held",
    "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed 42–50 miners by different official counts; up to 20 are still missing. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
-   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 20 Dec eight were arrested, including the managing director and two accused of destroying CCTV and records. The Centre's probe team must report within 15 days; the cause is not confirmed.",
+   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 20 Dec eight were arrested, including the managing director and two accused of destroying CCTV and records. The Centre's probe team must report within 15 days; the cause is not confirmed. On 22 Dec labour contractor Wajed Ali surrendered in an Asansol court; ECL promised a job to a dependant of each of the dead, and the Chief Minister ordered safety audits of all mines in the state.",
    "steps": [
     {
      "step": "FIR",
@@ -1471,7 +1471,7 @@
      "step": "Arrests",
      "status": "done",
      "date": "2026-12-20",
-     "note": "8 held, incl. the MD; 2 for destroying evidence"
+     "note": "8 held, incl. the MD; labour contractor surrendered 22 Dec"
     },
     {
      "step": "Inquiry into cause",
@@ -1523,9 +1523,13 @@
     [
      "ETV Bharat",
      "https://www.etvbharat.com/en/bharat/day-8-chinakuri-coal-mine-blast-rescue-operation-latest-update-asansol-west-bengal-enn26122001678"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-rescue-continues-six-bodies-handed-over-to-families/article71846112.ece"
     ]
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-23"
   },
   {
    "id": "minneapolis-pretti-shooting",
@@ -1614,6 +1618,55 @@
     ]
    ],
    "checked": "2026-12-19"
+  },
+  {
+   "id": "beirut-port-blast",
+   "region": "world",
+   "kind": "Political power",
+   "state": "Lebanon",
+   "place": "Port of Beirut, Lebanon",
+   "date": "2020-08-04",
+   "power": "Senior officials (ministers, army and security chiefs)",
+   "head": "Ex-PM, 50+ ex-officials charged over port blast",
+   "text": "The 4 Aug 2020 blast of poorly stored ammonium nitrate killed more than 220 people. Judge Tarek Bitar's indictment accuses over 50 former officials, including ex-PM Hassan Diab and ex-army chief Jean Kahwaji, of murder and inflicting harm.",
+   "official": "All have previously denied personal responsibility; ex-president Michel Aoun called the decision a cover-up. Cases against officials with immunity were referred to parliament, which decides whether a special court can try them.",
+   "steps": [
+    {
+     "step": "Investigation",
+     "status": "done",
+     "note": "stalled for years"
+    },
+    {
+     "step": "Indictment",
+     "status": "done",
+     "date": "2026-12-21",
+     "note": "50+ ex-officials; arrest warrants issued"
+    },
+    {
+     "step": "Arrests",
+     "status": "open"
+    },
+    {
+     "step": "Trial",
+     "status": "open",
+     "note": "immune officials referred to parliament"
+    },
+    {
+     "step": "Verdict",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
+    ],
+    [
+     "ABC News (Australia)",
+     "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478"
+    ]
+   ],
+   "checked": "2026-12-23"
   }
  ]
 }
