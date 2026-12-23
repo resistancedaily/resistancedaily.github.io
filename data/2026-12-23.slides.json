@@ -1,0 +1,18 @@
+{
+ "cover": [
+  ["Asansol, West Bengal", "20 miners still feared trapped"],
+  ["Prayagraj, Uttar Pradesh", "Court: peaceful march is no NSA ground"],
+  ["Sanaa, Yemen", "Strike on camp of marginalised kills 17"],
+  ["Diffa, Niger", "Mahamid Arabs forced out, HRW says"]
+ ],
+ "stories": [
+  {"n": 1, "label": "Chinakuri mine blast", "fig": "20", "figlab": "miners still feared trapped", "place": "Asansol, West Bengal", "head": "Six bodies returned to families",
+   "bullets": ["Handed over on 22 Dec after DNA matches.", "36 of 42 located bodies are out.", "ECL promised a job to a dependant of each."], "src": "The Hindu"},
+  {"n": 3, "label": "Due process", "fig": "2 hrs", "figlab": "highway blocked by a peaceful march", "place": "Prayagraj, Uttar Pradesh", "head": "Court quashes NSA detention",
+   "bullets": ["Sandeep Pandey to be released.", "Traffic jam is law and order, not public order.", "State had cited the highway blockade."], "src": "LiveLaw"},
+  {"n": 7, "label": "Yemen", "fig": "17", "figlab": "killed, incl. children; 30 wounded", "place": "Sanaa, Yemen", "head": "Strike hits Muhamasheen camp",
+   "bullets": ["Ahfad Bilal camp, Bani al-Harith.", "Houthi officials blame Saudi aircraft.", "Yemeni govt says a Houthi missile hit it."], "src": "BBC"},
+  {"n": 8, "label": "Niger", "fig": "14,000–20,000", "figlab": "Mahamid who have fled Niger", "place": "Diffa, Niger", "head": "Community ordered out by 31 Dec",
+   "bullets": ["HRW calls the expulsion unlawful.", "Nigeria has shut some border crossings.", "Niger accuses some of fraud and arms supply."], "src": "Human Rights Watch · Outlook"}
+ ]
+}
