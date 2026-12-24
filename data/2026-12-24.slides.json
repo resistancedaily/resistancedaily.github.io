@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Bengaluru, Karnataka",
+   "Anganwadi sit-in enters day 8"
+  ],
+  [
+   "Noida, Uttar Pradesh",
+   "Journalist, activist among 7 bailed"
+  ],
+  [
+   "Blue Nile, Sudan",
+   "378,000+ displaced this year, UN says"
+  ],
+  [
+   "Kyiv and Zaporizhzhia, Ukraine",
+   "Strikes kill 17–19 before truce"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "Workers' rights",
+   "fig": "₹23,000",
+   "figlab": "monthly wage sought",
+   "place": "Bengaluru, Karnataka",
+   "head": "Anganwadi sit-in enters day 8",
+   "bullets": [
+    "Freedom Park sit-in since 16 Dec.",
+    "A worker who joined it died; cause not established.",
+    "CM Shivakumar has called talks for Friday."
+   ],
+   "src": "ETV Bharat · The Hans India"
+  },
+  {
+   "n": 2,
+   "label": "Due process",
+   "fig": "7",
+   "figlab": "granted bail in Noida protest cases",
+   "place": "Noida, Uttar Pradesh",
+   "head": "Journalist and activist bailed",
+   "bullets": [
+    "Satyam Verma and Akriti Choudhary among them.",
+    "FIRs over April's wage protest.",
+    "State alleges the protest turned violent."
+   ],
+   "src": "LiveLaw"
+  },
+  {
+   "n": 4,
+   "label": "Sudan's war",
+   "fig": "378,000+",
+   "figlab": "displaced in Blue Nile this year",
+   "place": "Blue Nile, Sudan",
+   "head": "Displacement up 50% since late Nov",
+   "bullets": [
+    "Damazine camp took ~150,000 in six weeks.",
+    "98% stay inside the state.",
+    "No response from the army or RSF reported."
+   ],
+   "src": "UN News"
+  },
+  {
+   "n": 5,
+   "label": "Ukraine",
+   "fig": "17–19",
+   "figlab": "killed in strikes on 23 Dec",
+   "place": "Kyiv and Zaporizhzhia, Ukraine",
+   "head": "Strikes hours before Christmas truce",
+   "bullets": [
+    "A mother and two daughters among the dead.",
+    "ICRC's Kyiv office was hit.",
+    "Russia says it struck military and energy targets."
+   ],
+   "src": "CBS News · ABC News · Radio Svoboda"
+  }
+ ]
+}
