@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2459,6 +2459,29 @@
    "link": [
     "Accountability Watch",
     "accountability/#beirut-port-blast"
+   ]
+  },
+  {
+   "id": "noida-protest-bail",
+   "date": "2026-12-22",
+   "edition": "2026-12-24#2",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention",
+    "Press freedom"
+   ],
+   "place": "Allahabad High Court, Uttar Pradesh",
+   "fig": "7",
+   "figcap": "granted bail",
+   "headline": "Seven bailed in Noida protest cases",
+   "text": "The Allahabad High Court bailed journalist Satyam Verma, activist Akriti Choudhary and five others in FIRs over April's Noida wage protest. Detailed orders are awaited; the cases themselves continue.",
+   "slide_head": "Noida protest: 7 bailed",
+   "slide": "Journalist and student activist among those granted bail",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/noida-workers-protest-allahabad-high-court-bail-satyam-verma-akriti-chaudhary-563798"
+    ]
    ]
   }
  ]

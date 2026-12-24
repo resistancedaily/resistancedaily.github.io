@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-24",
+ "date_long": "Thu 24 Dec 2026",
+ "date_short": "Thu 24 Dec",
+ "window": "Wed 09:00 → Thu 09:00 IST",
+ "acts": [
+  [
+   "Check your voter entry",
+   "Search your name and file a claim: voters.eci.gov.in"
+  ],
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Support displaced families",
+   "UNHCR · IOM · ICRC"
+  ],
+  [
+   "Support aid",
+   "MSF · WFP · UNICEF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-24",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "UN agencies say 378,000+ people have been displaced in Blue Nile state this year, half of them since late November. The warring sides have not responded.",
+   "src": "images/2026-10-19/darfur-camp.webp",
+   "alt": "Makeshift shelters of sticks, cloth and plastic on dry red ground under a blue sky.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "lon": 77.5806,
+   "lat": 12.9767,
+   "rights": [
+    "Labour",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "₹23,000",
+   "figcap": "monthly wage sought",
+   "headline": "Anganwadi sit-in enters day 8; worker dies",
+   "text": "Anganwadi workers' Freedom Park sit-in for a ₹23,000 monthly wage entered day 8; Lakshmi, 30, who had joined it, died, cause not yet established. CM Shivakumar has called talks for Friday.",
+   "src": [
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/state/karnataka-anganwadi-workers-protest-enters-8th-day-several-fall-ill-enn26122303237"
+    ],
+    [
+     "The Hans India (IANS)",
+     "https://www.thehansindia.com/news/national/ktaka-anganwadi-workers-protest-enters-eighth-day-cm-calls-for-talks-1154925"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "TV9 Kannada",
+     "https://tv9kannada.com/karnataka/bengaluru/bengaluru-anganwadi-worker-lakshmi-dies-amidst-protest-for-minimum-wage-1276613.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-26/freedom-park-trees.webp",
+    "alt": "A curved wooden-slat path between low plants and tall trees in a green park.",
+    "caption": "A path among the trees at Freedom Park, Bengaluru, the city's designated protest site, in 2024. File photo; Anganwadi workers have held a sit-in here since 16 Dec.",
+    "credit": "Gpkp / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_31.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Allahabad High Court (Noida workers' protest cases), Uttar Pradesh",
+   "short": "Noida",
+   "lon": 77.39,
+   "lat": 28.54,
+   "rights": [
+    "Due process & detention",
+    "Press freedom"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "7",
+   "figcap": "granted bail",
+   "headline": "Journalist, activist among seven bailed in Noida cases",
+   "text": "The Allahabad High Court bailed journalist Satyam Verma, activist Akriti Choudhary and five others in FIRs over April's Noida wage protest. The state alleges the protest turned violent; detailed orders are awaited.",
+   "src": [
+    [
+     "LiveLaw",
+     "https://www.livelaw.in/high-court/allahabad-high-court/noida-workers-protest-allahabad-high-court-bail-satyam-verma-akriti-chaudhary-563798"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Satya Hindi",
+     "https://www.satyahindi.com/uttar-pradesh/allahabad-high-court-grants-bail-satyam-verma-akriti-chaudhary-noida-workers-protest-multiple-firs-158623.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-06/allahabad-high-court.webp",
+    "alt": "A large cream stone court building with a pediment, red-tiled roofs and an Indian flag, behind lawns and potted plants.",
+    "caption": "The Allahabad High Court building in Prayagraj, in 2009. File photo; the court heard the Noida protest bail pleas.",
+    "credit": "Vroomtrapit / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Hyderabad district, Telangana",
+   "short": "Hyderabad",
+   "lon": 78.47,
+   "lat": 17.36,
+   "rights": [
+    "Vote"
+   ],
+   "sev": "grey",
+   "fig": "37%",
+   "figcap": "names dropped",
+   "headline": "Hyderabad electoral roll shrinks 37% after revision",
+   "text": "Hyderabad's final electoral roll, published 22 Dec, has about 30 lakh names, down 37% from 47.37 lakh; a voter-rights group's audit found 42 of 95 dropped Bholakpur voters wrongly deleted. No Election Commission response reported.",
+   "src": [
+    [
+     "The News Minute",
+     "https://www.thenewsminute.com/telangana/hyderabad-sees-37-names-dropped-after-sir-most-electors-removed-in-musheerabad"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-17/hyderabad-old-city.webp",
+    "alt": "An old stone fountain at a junction, with a tall arched gateway and shopfronts on a street behind.",
+    "caption": "A street in Hyderabad's Old City leading to Charminar, in 2020. File photo of the city.",
+    "credit": "Ashok Vootla / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Road_leading_to_Charminar.jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Damazine, Blue Nile state, Sudan",
+   "short": "Blue Nile",
+   "lon": 34.36,
+   "lat": 11.79,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "378,000+",
+   "figcap": "displaced in Blue Nile in 2026",
+   "headline": "Blue Nile displacement passes 378,000, UN says",
+   "text": "UN agencies say 378,000+ people have fled fighting in Blue Nile state this year, up over 50% since 25 Nov; Damazine camp took about 150,000 in six weeks. Neither army nor RSF has responded.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169061"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al Ghad (Anadolu)",
+     "https://alghad.com/Section-106/%D8%B9%D8%B1%D8%A8%D9%8A/%D9%86%D8%B2%D9%88%D8%AD-378-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%86%D8%B9%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%86-2108558"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-23/damazin.webp",
+    "alt": "Rooftops and a tall beige building seen through the branches of a leafy tree under a hazy sky.",
+    "caption": "A street view in Damazin (Ed Damazin), capital of Blue Nile state, in 2019. File photo; a camp here has taken in about 150,000 people in six weeks.",
+    "credit": "Ola.mahadi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damazin_City.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "cropped"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Kyiv, Zaporizhzhia and Dnipropetrovsk region, Ukraine",
+   "short": "Ukraine",
+   "lon": 35.14,
+   "lat": 47.84,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "17–19",
+   "figcap": "killed",
+   "headline": "Strikes kill 17–19 before Christmas truce",
+   "text": "Russian strikes on Kyiv, Zaporizhzhia and Dnipropetrovsk killed 17–19 people on 23 Dec, including a mother and two daughters, and hit the ICRC's Kyiv office. Russia says it struck military and energy targets.",
+   "src": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+    ],
+    [
+     "ABC News (Australia)",
+     "https://abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+    ],
+    [
+     "Radio Svoboda (Ukrainian)",
+     "https://www.radiosvoboda.org/a/news-zaporizhzhia-ataka/33926362.html"
+    ]
+   ],
+   "local": [
+    [
+     "uk",
+     "Radio Svoboda",
+     "https://www.radiosvoboda.org/a/news-zaporizhzhia-ataka/33926362.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-12/zaporizhzhia-trolleybus.webp",
+    "alt": "A white articulated trolleybus marked as municipal transport drives along a sunny avenue under overhead wires.",
+    "caption": "A municipal trolleybus on Soborny Avenue, Zaporizhzhia, in 2026. File photo of the city, where a mother and her two daughters were killed on 23 Dec.",
+    "credit": "Wlados1991 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Van_Hool_AG_300T_(%E2%84%96_123).jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Gaza City and central Gaza",
+   "short": "Gaza",
+   "lon": 34.45,
+   "lat": 31.52,
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "5",
+   "figcap": "killed on 23 Dec",
+   "headline": "Israeli strikes kill five across Gaza",
+   "text": "Israeli strikes killed five people in Gaza on 23 Dec, the health ministry said; at least 49 have been killed since 10 Dec. Israel's military says it struck militants.",
+   "src": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/gaza/israeli-strikes-kill-5-gaza-health-ministry-says-trump-warns-hamas-dis-rcna616107"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-23/gaza-sheikh-radwan.webp",
+    "alt": "A dirt road between collapsed and badly damaged multi-storey buildings and piles of rubble.",
+    "caption": "Destroyed buildings in the Sheikh Radwan district of Gaza City, February 2025. File photo.",
+    "credit": "Jaber Jehad Badwan / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_5923.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Tehran, Iran",
+   "short": "Iran",
+   "lon": 51.39,
+   "lat": 35.69,
+   "rights": [
+    "Due process & detention",
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "130+",
+   "figcap": "protesters on death row",
+   "headline": "UN mission: Iran deepening crackdown a year on",
+   "text": "A UN fact-finding mission says Iran is using hostilities with the US and Israel to justify harsher laws and death sentences; 130+ are reportedly on death row over the protests. No Iranian response was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169062"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-01/tehran.webp",
+    "alt": "Tehran's buildings and a highway below snow-capped mountains under clouds.",
+    "caption": "Tehran with the Alborz mountains behind, in 2015. File photo of the city.",
+    "credit": "Mhsheikholeslami / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Barmal district, Paktika, Afghanistan",
+   "short": "Paktika",
+   "lon": 69.16,
+   "lat": 32.63,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "8–12",
+   "figcap": "civilians killed",
+   "headline": "Pakistani strikes in Paktika kill civilians, UN says",
+   "text": "UNAMA says Pakistani strikes in Barmal, Paktika, killed at least eight civilians on 23 Dec, including children; Afghan officials say 12. Pakistan says it killed 21+ militants and calls the claims fabricated.",
+   "src": [
+    [
+     "NBC News (AP)",
+     "https://www.nbcnews.com/world/afghanistan/pakistan-carries-airstrikes-eastern-afghanistan-causing-multiple-casua-rcna616186"
+    ]
+   ],
+   "n": 8
+  }
+ ]
+}

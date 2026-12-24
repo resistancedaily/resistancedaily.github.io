@@ -1,0 +1,62 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.5806,
+   "lat": 12.9767,
+   "sev": "grey",
+   "label": "Bengaluru"
+  },
+  {
+   "n": 2,
+   "lon": 77.39,
+   "lat": 28.54,
+   "sev": "grey",
+   "label": "Noida"
+  },
+  {
+   "n": 3,
+   "lon": 78.47,
+   "lat": 17.36,
+   "sev": "grey",
+   "label": "Hyderabad"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 34.36,
+   "lat": 11.79,
+   "sev": "grey",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 5,
+   "lon": 35.14,
+   "lat": 47.84,
+   "sev": "orange",
+   "label": "Ukraine"
+  },
+  {
+   "n": 6,
+   "lon": 34.45,
+   "lat": 31.52,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 7,
+   "lon": 51.39,
+   "lat": 35.69,
+   "sev": "grey",
+   "label": "Iran"
+  },
+  {
+   "n": 8,
+   "lon": 69.16,
+   "lat": 32.63,
+   "sev": "orange",
+   "label": "Paktika"
+  }
+ ]
+}

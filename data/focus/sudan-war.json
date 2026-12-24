@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "MSF says the 19 Dec drone strike on a Nyala market and football field killed at least 43, incl. 10 children. A military source denies hitting civilians.",
- "updated": "2026-12-22",
+ "dek": "UN agencies say 378,000+ people have been displaced in Blue Nile state this year, half of them since late November. The warring sides have not responded.",
+ "updated": "2026-12-24",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -907,6 +907,16 @@
      "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains"
     ]
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "UN agencies said on 23 December that escalating fighting has displaced more than 378,000 people in Blue Nile state since the start of 2026, up more than 50% from about 251,000 on 25 November, with 98% still inside the state; Damazine camp has taken in about 150,000 people in six weeks. No response from the army or the RSF was reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169061"
+    ]
+   ]
   }
  ],
  "official": {
@@ -1037,7 +1047,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-24"
  ],
  "instagram": {
   "caption": "",
@@ -1054,8 +1065,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-22",
-  "text": "MSF: the 19 Dec Nyala drone strike killed at least 43, incl. 10 children, and wounded 150+. HRW says SPLM-N holds Otoro civilians in the Nuba Mountains; SPLM-N denies targeting civilians."
+  "date": "2026-12-24",
+  "text": "UN agencies say 378,000+ people have been displaced in Blue Nile state this year, up 50%+ since 25 Nov; Damazine camp took about 150,000 in six weeks. No response from the army or RSF was reported."
  },
  "summary": [
   {

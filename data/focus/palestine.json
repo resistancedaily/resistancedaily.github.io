@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "A strike on a Maghazi camp home killed parents and their daughter, 14, on 19 Dec; Israel's military said it targeted a Hamas operative. 1,750–1,788 killed since the ceasefire.",
- "updated": "2026-12-20",
+ "dek": "Israeli strikes killed five in Gaza on 23 Dec, the health ministry said, and at least 49 since 10 Dec; Israel's military says it targeted militants.",
+ "updated": "2026-12-24",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -864,6 +864,16 @@
      "https://www.timesofisrael.com/liveblog-december-19-2026/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Israeli strikes killed five people in Gaza on 23 December, the health ministry said, bringing the number killed since 10 December to at least 49, including at least six children and four women. Israel's military said it had carried out several strikes targeting militants.",
+   "src": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/gaza/israeli-strikes-kill-5-gaza-health-ministry-says-trump-warns-hamas-dis-rcna616107"
+    ]
+   ]
   }
  ],
  "official": {
@@ -995,11 +1005,12 @@
   "2026-12-16",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-24"
  ],
  "whats_new": {
-  "date": "2026-12-20",
-  "text": "A strike on a Maghazi camp home killed parents and their daughter, 14, on 19 Dec, Al-Aqsa hospital said. Israel's military said it struck a Hamas operative."
+  "date": "2026-12-24",
+  "text": "Israeli strikes killed five people in Gaza on 23 Dec, the health ministry said; at least 49 killed since 10 Dec. Israel's military says it targeted militants."
  },
  "instagram": {
   "hashtags": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "figures": [
   {
    "fig": "170",
@@ -1140,11 +1140,12 @@
     {
      "step": "SIT probe",
      "status": "open",
-     "note": "Formed by the SP, led by Sadar SDPO"
+     "note": "Formed by the SP, led by Sadar SDPO; no findings reported as of 24 Dec"
     },
     {
      "step": "Post-mortem report",
-     "status": "open"
+     "status": "unknown",
+     "note": "none reported as of 24 Dec"
     },
     {
      "step": "Chargesheet or closure",
@@ -1157,7 +1158,7 @@
      "https://english.punjabkesari.com/india/five-police-personnel-including-the-sho-were-suspended-after-an-accused-died-in-custody-in-saharsa/"
     ]
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-12-24"
   },
   {
    "id": "ramdurg-nurse-detention",
