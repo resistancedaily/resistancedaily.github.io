@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Bengaluru, Karnataka",
+   "Anganwadi sit-in day 9; 40+ fell ill"
+  ],
+  [
+   "Barpeta, Assam",
+   "157 families evicted from grazing land"
+  ],
+  [
+   "North Darfur, Sudan",
+   "Drone strike on vehicles kills 16"
+  ],
+  [
+   "West Bank",
+   "Settler attacks at 20-year high"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "Workers' rights",
+   "fig": "40+",
+   "figlab": "protesters fell ill",
+   "place": "Bengaluru, Karnataka",
+   "head": "Anganwadi sit-in enters day 9",
+   "bullets": [
+    "Workers want a written order for ₹23,000 a month.",
+    "Talks with the CM set for Friday evening.",
+    "CM says the Centre must raise its share."
+   ],
+   "src": "The Hans India (IANS)"
+  },
+  {
+   "n": 3,
+   "label": "Land and homes",
+   "fig": "157",
+   "figlab": "families evicted",
+   "place": "Barpeta, Assam",
+   "head": "Eviction drive at Kapla Beel",
+   "bullets": [
+    "3,200–3,500 bighas of grazing reserve cleared.",
+    "600–700 security personnel; journalists kept out.",
+    "Officials call it encroachment; no rehabilitation reported."
+   ],
+   "src": "The Hans India · The Assam Tribune"
+  },
+  {
+   "n": 4,
+   "label": "Sudan's war",
+   "fig": "16",
+   "figlab": "civilians killed",
+   "place": "Um Kaddada, North Darfur",
+   "head": "Drone hits two commercial vehicles",
+   "bullets": [
+    "Women and children among the dead, 23 Dec.",
+    "Toll from the RSF-run health ministry.",
+    "The army has not responded."
+   ],
+   "src": "The Sudan Times"
+  },
+  {
+   "n": 5,
+   "label": "Palestine",
+   "fig": "2,650+",
+   "figlab": "settler attacks in 2026",
+   "place": "West Bank",
+   "head": "Most in 20 years of UN records",
+   "bullets": [
+    "Nearly 3,000 Palestinians displaced, OCHA says.",
+    "Army commander told court he is \"ashamed\".",
+    "PM's office pledges to \"act decisively\"."
+   ],
+   "src": "UN News · Jerusalem Post · Arab News"
+  }
+ ]
+}
