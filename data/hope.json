@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2483,6 +2483,55 @@
      "https://www.livelaw.in/high-court/allahabad-high-court/noida-workers-protest-allahabad-high-court-bail-satyam-verma-akriti-chaudhary-563798"
     ]
    ]
+  },
+  {
+   "id": "mansa-asi-booked",
+   "date": "2026-12-24",
+   "edition": "2026-12-25#2",
+   "kind": "Accountability",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Mansa, Punjab",
+   "fig": "1",
+   "figcap": "officer booked",
+   "headline": "Officer booked after Mansa custody death",
+   "text": "Police booked an ASI for negligence after Jagdeep Singh died in custody in Mansa. A booking is not a charge; his father's torture allegation awaits the post-mortem, and no arrest is reported.",
+   "slide_head": "Mansa: officer booked",
+   "slide": "FIR over a death in police custody; torture claim pending",
+   "src": [
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/bathinda/asi-booked-for-negligence-in-mansa-custodial-death-case"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ]
+  },
+  {
+   "id": "somali-refugees-paused",
+   "date": "2026-12-23",
+   "kind": "Courts",
+   "rights": [
+    "Migration",
+    "Due process & detention"
+   ],
+   "place": "United States",
+   "fig": "4,400",
+   "figcap": "refugees given reprieve",
+   "headline": "Judge pauses US order to remove Somali refugees",
+   "text": "A US federal judge temporarily suspended an order for about 4,400 Somali refugees to leave by 15 Feb, until a hearing on 8 Jan. The pause is not a final ruling.",
+   "slide_head": "Somali refugees: reprieve",
+   "slide": "Judge pauses US removal order for about 4,400 until 8 Jan",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169073"
+    ]
+   ],
+   "edition": "2026-12-25#8"
   }
  ]
 }

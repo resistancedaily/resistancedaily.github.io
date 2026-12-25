@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "figures": [
   {
    "fig": "170",
@@ -1668,6 +1668,58 @@
     ]
    ],
    "checked": "2026-12-23"
+  },
+  {
+   "id": "mansa-bareta-custody",
+   "region": "india",
+   "kind": "Custody",
+   "state": "Punjab",
+   "place": "Bareta, Mansa district, Punjab",
+   "date": "2026-12-21",
+   "power": "Police",
+   "head": "Murder accused dies in Mansa police custody",
+   "text": "Jagdeep Singh, arrested on 20 Dec over his live-in partner's killing, died in police custody a day later. His father alleges torture and that police delayed medical help.",
+   "official": "Police say he had taken poison earlier; an ASI was booked under BNS s.106 for negligence in arranging treatment, and action on the torture allegation will follow the post-mortem and investigation. The state human rights commission has sought reports.",
+   "steps": [
+    {
+     "step": "Complaint",
+     "status": "done",
+     "note": "father's complaint"
+    },
+    {
+     "step": "FIR",
+     "status": "done",
+     "date": "2026-12-24",
+     "note": "ASI booked for negligence"
+    },
+    {
+     "step": "Judicial inquiry",
+     "status": "open"
+    },
+    {
+     "step": "Arrest",
+     "status": "open"
+    },
+    {
+     "step": "Chargesheet",
+     "status": "open"
+    },
+    {
+     "step": "Verdict",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/punjab/man-accused-of-killing-live-in-partner-dies-in-mansa-police-custody"
+    ],
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/bathinda/asi-booked-for-negligence-in-mansa-custodial-death-case"
+    ]
+   ],
+   "checked": "2026-12-25"
   }
  ]
 }

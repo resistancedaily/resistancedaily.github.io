@@ -3,9 +3,9 @@
  "kicker": "Focus · Palestine: Gaza and the occupied West Bank",
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
- "seo_title": "Palestine: Gaza ceasefire deaths, winter floods, West Bank raids",
- "dek": "Israeli strikes killed five in Gaza on 23 Dec, the health ministry said, and at least 49 since 10 Dec; Israel's military says it targeted militants.",
- "updated": "2026-12-24",
+ "seo_title": "Palestine: Gaza deaths, record West Bank settler attacks",
+ "dek": "OCHA counts 2,650+ settler attacks in 2026, a 20-year high; Israel's West Bank commander told the High Court he is \"ashamed\" of failing to curb them.",
+ "updated": "2026-12-25",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -112,11 +112,11 @@
  ],
  "figs": [
   {
-   "fig": "1,788",
-   "figcap": "killed since the Oct 2025 ceasefire (to 18 Dec), Gaza health ministry",
+   "fig": "1,833",
+   "figcap": "killed since the Oct 2025 ceasefire, Gaza health ministry",
    "src": [
-    "AP (Arab News)",
-    "https://www.arabnews.pk/middle-east/israeli-strike-kills-2-teenagers-in-gaza-3010441"
+    "Al Jazeera",
+    "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
    ]
   },
   {
@@ -128,11 +128,11 @@
    ]
   },
   {
-   "fig": "397",
-   "figcap": "settler attacks in 26 days of October, an OCHA record",
+   "fig": "2,650+",
+   "figcap": "settler attacks in 2026, an OCHA record",
    "src": [
-    "Al Jazeera",
-    "https://aljazeera.com/news/2026/11/3/palestine-weekly-election-deadlock-meets-west-bank-sieges-gaza-killings"
+    "UN News",
+    "https://news.un.org/en/story/2026/12/1169066"
    ]
   },
   {
@@ -157,7 +157,7 @@
   },
   {
    "label": "Why it matters",
-   "text": "About 950,000 displaced Gazans live in tents at flood risk; West Bank settler attacks hit a record in October.",
+   "text": "About 950,000 displaced Gazans live in flood-prone tents; West Bank settler attacks are at a 20-year high.",
    "src": [
     [
      "UN News",
@@ -166,6 +166,10 @@
     [
      "Al Jazeera",
      "https://aljazeera.com/news/2026/11/3/palestine-weekly-election-deadlock-meets-west-bank-sieges-gaza-killings"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169066"
     ]
    ]
   },
@@ -874,10 +878,28 @@
      "https://www.nbcnews.com/world/gaza/israeli-strikes-kill-5-gaza-health-ministry-says-trump-warns-hamas-dis-rcna616107"
     ]
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "OCHA said settler attacks in the West Bank passed 2,650 this year, the most since it began recording 20 years ago, and displaced nearly 3,000 Palestinians, up 79%; 15 communities have been fully displaced. On 24 December the army's West Bank commander, Brig.-Gen. Kobi Heller, told Israel's High Court \"I am ashamed\" that residents of three Jalud homes, ordered returned in September, could not go back; he said none of more than 200 rioters at the first incidents was arrested. In Gaza, strikes killed three people on 24 December, and al-Rantisi children's hospital lost its second main generator, which the health ministry blamed on shortages of oil and filters.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169066"
+    ],
+    [
+     "Jerusalem Post",
+     "https://jpost.com/israel-news/article-919233"
+    ],
+    [
+     "Al Jazeera",
+     "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    ]
+   ]
   }
  ],
  "official": {
-  "text": "Israel's military says its strikes in Gaza target Hamas fighters or \"terrorists\"; in many cases it gave no details. Israel rejects accusations that it restricts aid: security officials say 91,000 tents and tarps and 9,000 truckloads of winter supplies have entered, and that reconstruction equipment and mobile homes will not be allowed in while Hamas refuses to disarm. In Hebron, the military says it is dismantling \"terrorist infrastructure\", and the defence minister said residents cannot return until operations end. The military called the attack on diplomats in Taybeh \"severe\". No Israeli response to the UN rights chief's warning, WHO's meningitis figures or the reported custody death was reported. On the Nasser Hospital strike of 12 November, the military said it targeted Muhammad Abu Ismail, whom it called the commander of Hamas's Khan Younis Brigade, alleging militants were hiding inside; Hamas denied using the hospital. The military says AFP contributor Mohammad Ateeq, detained on 15 November, is suspected of ties to Hamas. Asked about the Guardian's facial-recognition report, the IDF said it \"does not intend to comment on engagements or services related to operational needs\". On the 21 November Gaza City van strike, the military said it hit Islamic Jihad operatives posing as aid workers. On the 22 November settler attacks near Ramallah, Foreign Minister Gideon Saar condemned a \"handful of extremists\" and police opened an investigation; no Israeli comment on the al-Mawasi strike was reported. On the 25 November Shati camp strike, Israel's military said it had eliminated a \"terrorist\" to \"remove the threat he posed\". On the 1 December church arsons in Taybeh and Aboud, the IDF said it \"strongly condemns such acts\" and that security forces were working to locate those involved.",
+  "text": "Israel's military says its strikes in Gaza target Hamas fighters or \"terrorists\"; in many cases it gave no details. Israel rejects accusations that it restricts aid: security officials say 91,000 tents and tarps and 9,000 truckloads of winter supplies have entered, and that reconstruction equipment and mobile homes will not be allowed in while Hamas refuses to disarm. In Hebron, the military says it is dismantling \"terrorist infrastructure\", and the defence minister said residents cannot return until operations end. The military called the attack on diplomats in Taybeh \"severe\". No Israeli response to the UN rights chief's warning, WHO's meningitis figures or the reported custody death was reported. On the Nasser Hospital strike of 12 November, the military said it targeted Muhammad Abu Ismail, whom it called the commander of Hamas's Khan Younis Brigade, alleging militants were hiding inside; Hamas denied using the hospital. The military says AFP contributor Mohammad Ateeq, detained on 15 November, is suspected of ties to Hamas. Asked about the Guardian's facial-recognition report, the IDF said it \"does not intend to comment on engagements or services related to operational needs\". On the 21 November Gaza City van strike, the military said it hit Islamic Jihad operatives posing as aid workers. On the 22 November settler attacks near Ramallah, Foreign Minister Gideon Saar condemned a \"handful of extremists\" and police opened an investigation; no Israeli comment on the al-Mawasi strike was reported. On the 25 November Shati camp strike, Israel's military said it had eliminated a \"terrorist\" to \"remove the threat he posed\". On the 1 December church arsons in Taybeh and Aboud, the IDF said it \"strongly condemns such acts\" and that security forces were working to locate those involved. On settler violence, PM Eisenkot's office said the government would \"act decisively to eradicate\" nationalist crime.",
   "src": [
    [
     "Arab News (AFP)",
@@ -930,6 +952,10 @@
    [
     "BBC",
     "https://www.bbc.co.uk/news/articles/cmn907005893o"
+   ],
+   [
+    "Arab News",
+    "https://www.arabnews.com/middle-east/west-bank-settler-attacks-hit-20-year-high-un-says-3017638"
    ]
   ],
   "points": [
@@ -945,7 +971,8 @@
    "On the 25 November Shati strike, Israel's military said Mohammed Abu al-Ouf was a \"terrorist\" eliminated \"to remove the threat he posed\".",
    "No Israeli response was reported to WHO's 4 Dec meningitis figures or to the reported death of a detainee in the Negev prison.",
    "On the 9 December Jabalia drone strike, Israel's military said it was unaware of the incident.",
-   "No Israeli military comment was reported on the 11 December strikes in Gaza or the killing near Ramallah."
+   "No Israeli military comment was reported on the 11 December strikes in Gaza or the killing near Ramallah.",
+   "On settler violence, PM Gadi Eisenkot's office said the government would \"act decisively to eradicate\" nationalist crime; the West Bank commander told the High Court \"we are all failing\"."
   ]
  },
  "editions": [
@@ -1006,11 +1033,12 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "whats_new": {
   "date": "2026-12-24",
-  "text": "Israeli strikes killed five people in Gaza on 23 Dec, the health ministry said; at least 49 killed since 10 Dec. Israel's military says it targeted militants."
+  "text": "OCHA: 2,650+ settler attacks in 2026, a 20-year high. Israel's West Bank commander told the High Court \"I am ashamed\" over Jalud. Israel says it will act decisively."
  },
  "instagram": {
   "hashtags": [

@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-25",
+ "date_long": "Fri 25 Dec 2026",
+ "date_short": "Fri 25 Dec",
+ "window": "Thu 09:00 → Fri 09:00 IST",
+ "acts": [
+  [
+   "Check your voter entry",
+   "Search your name and file a claim: voters.eci.gov.in"
+  ],
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Support displaced families",
+   "UNHCR · IOM · ICRC"
+  ],
+  [
+   "Support aid",
+   "MSF · WFP · UNICEF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-25",
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "OCHA counts 2,650+ settler attacks in 2026, a 20-year high; Israel's West Bank commander told the High Court he is \"ashamed\" of failing to curb them.",
+   "src": "images/2026-11-27/jalud-village.webp",
+   "alt": "Low houses spread over rocky green hills, with a road and rubble in the foreground.",
+   "photos": 5
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "lon": 77.5806,
+   "lat": 12.9767,
+   "rights": [
+    "Labour",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "40+",
+   "figcap": "protesters fell ill",
+   "headline": "Anganwadi sit-in day 9; CM talks Friday",
+   "text": "Anganwadi workers' Freedom Park sit-in entered day 9, with 40+ fallen ill; they want a written order for ₹23,000 a month. CM Shivakumar meets them Friday and says the Centre must raise its share.",
+   "src": [
+    [
+     "The Hans India (IANS)",
+     "https://www.thehansindia.com/amp/news/cities/bengaluru/karnataka-anganwadi-workers-protest-enters-9th-day-cm-to-meet-representatives-tomorrow-1155224"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-22/freedom-park-sign.webp",
+    "alt": "A tall blue wall with the words Freedom Park in green letters in Kannada and English, beside trees.",
+    "caption": "The entrance sign at Freedom Park, Bengaluru, in 2009. File photo; Anganwadi workers have held a sit-in here since 16 Dec.",
+    "credit": "Diham / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park_Entrance.jpeg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Bareta, Mansa district, Punjab",
+   "short": "Mansa",
+   "lon": 75.42,
+   "lat": 29.87,
+   "thread": "accountability",
+   "rights": [
+    "Due process & detention",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "1",
+   "figcap": "officer booked",
+   "headline": "Officer booked over Mansa custody death",
+   "text": "Police booked an ASI for negligence in Jagdeep Singh's Mansa custody death; his father alleges torture and delayed treatment. Police say torture claims await the post-mortem; the rights commission has sought reports.",
+   "src": [
+    [
+     "The Tribune",
+     "https://www.tribuneindia.com/news/bathinda/asi-booked-for-negligence-in-mansa-custodial-death-case"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-22/mansa-bus-stand.webp",
+    "alt": "A bus stand under a Punjabi-script arch sign, with buses, a cycle cart and people on a dusty forecourt.",
+    "caption": "The bus stand in Mansa, Punjab, in 2007. File photo of the district town; the death was in Bareta, in Mansa district.",
+    "credit": "Tari Buttar / Wikimedia Commons",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Bus_stand,_Mansa,_Punjab.jpg",
+    "kind": "file",
+    "year": "2007",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Kapla Beel, Sarthebari, Barpeta district, Assam",
+   "short": "Barpeta",
+   "lon": 91.27,
+   "lat": 26.33,
+   "rights": [
+    "Land & livelihood",
+    "Housing"
+   ],
+   "sev": "grey",
+   "fig": "157",
+   "figcap": "families evicted",
+   "headline": "Assam evicts 157 families from Barpeta grazing land",
+   "text": "Assam began evicting at least 157 families from 3,200–3,500 bighas of grazing reserve near Kapla Beel, Barpeta, with 600–700 security personnel; journalists were kept out. Officials call it encroachment; no rehabilitation was reported.",
+   "src": [
+    [
+     "The Hans India (IANS)",
+     "https://www.thehansindia.com/news/national/massive-eviction-drive-in-assams-barpeta-to-clear-encroachments-on-over-1150-acres-1155337"
+    ],
+    [
+     "The Assam Tribune",
+     "https://assamtribune.com/assam/bulldozers-roll-into-barpeta-as-assam-targets-3200-bighas-of-encroached-land-1624332"
+    ]
+   ],
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Um Kaddada locality, North Darfur, Sudan",
+   "short": "North Darfur",
+   "lon": 26.69,
+   "lat": 13.6,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "16",
+   "figcap": "killed",
+   "headline": "Drone strike on vehicles kills 16, North Darfur",
+   "text": "A drone strike on two commercial vehicles in Um Kaddada, North Darfur, killed at least 16 civilians, including women and children, on 23 Dec, the RSF-run health ministry said. The army has not responded.",
+   "src": [
+    [
+     "The Sudan Times",
+     "https://thesudantimes.com/sudan/saf-drone-strike-um-kaddada-north-darfur/"
+    ]
+   ],
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Jalud, near Nablus, West Bank",
+   "short": "West Bank",
+   "lon": 35.37,
+   "lat": 32.12,
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "2,650+",
+   "figcap": "settler attacks in 2026",
+   "headline": "Settler attacks hit record; commander says 'ashamed'",
+   "text": "OCHA counted 2,650+ settler attacks this year, a 20-year high, displacing nearly 3,000. Israel's West Bank commander told the High Court he is \"ashamed\" over Jalud; PM Eisenkot's office pledges decisive action.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169066"
+    ],
+    [
+     "Jerusalem Post",
+     "https://jpost.com/israel-news/article-919233"
+    ],
+    [
+     "Arab News",
+     "https://www.arabnews.com/middle-east/west-bank-settler-attacks-hit-20-year-high-un-says-3017638"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-27/jalud-village.webp",
+    "alt": "Low houses spread over rocky green hills, with a road and rubble in the foreground.",
+    "caption": "Jalud village, south of Nablus, in 2018. File photo; residents of three homes here petitioned Israel's High Court.",
+    "credit": "יעקב / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jalud9670.JPG",
+    "kind": "file",
+    "year": "2018",
+    "changes": "cropped"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Khan Younis and Gaza City, Gaza",
+   "short": "Gaza",
+   "lon": 34.3,
+   "lat": 31.35,
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Health"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "killed",
+   "headline": "Strikes kill three; children's hospital generator fails",
+   "text": "Israeli strikes killed three in Gaza on 24 Dec, including a Khan Younis couple. Al-Rantisi children's hospital lost its second generator; the ministry blames oil and parts shortages. Israel says it struck a Hamas fighter.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-13/khanyounis.webp",
+    "alt": "A wide field of rubble and collapsed buildings under a low sun, with a few people walking through.",
+    "caption": "Ruins in Khan Younis in December 2024. File photo of the city, where a couple were killed on 24 Dec.",
+    "credit": "Felton Davis / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:24-12-07_03_Khan_Younis_Ruins.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Front line, Donetsk region, Ukraine",
+   "short": "Ukraine",
+   "lon": 37.6,
+   "lat": 48.86,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "grey",
+   "fig": "100+",
+   "figcap": "violations alleged",
+   "headline": "Christmas truce mostly holds; both sides allege breaches",
+   "text": "The US-brokered truce from 23 Dec broadly held, with no Russian missile strikes, Zelensky said; Ukraine alleged 100+ front-line violations, Russia cited 337 Ukrainian drone launches. Neither claim could be verified.",
+   "src": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-22/sloviansk-station.webp",
+    "alt": "A long grey station building with white-columned arches, overhead wires and cars parked in front, under a blue sky.",
+    "caption": "Sloviansk railway station, Donetsk region, in 2008, before the war. File photo of a front-line city.",
+    "credit": "Dmytro Petishkin / Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sloviansk_Railway_Station_01.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "resized"
+   },
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "United States",
+   "short": "US",
+   "lon": -77.04,
+   "lat": 38.9,
+   "rights": [
+    "Migration",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "4,400",
+   "figcap": "refugees told to leave",
+   "headline": "UN rights chief 'appalled' by Somali refugee removals",
+   "text": "The US ordered about 4,400 Somali refugees without permanent residency to leave by 15 Feb or face removal; a judge paused it until 8 Jan. UN rights chief Türk is \"appalled\". No US comment reported.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169073"
+    ]
+   ],
+   "n": 8
+  }
+ ]
+}
