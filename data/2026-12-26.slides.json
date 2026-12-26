@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Kulti, West Bengal", "36 mine dead identified; six still inside"],
+  ["Gedaref, Sudan", "Thousands flee border fighting"],
+  ["Yemen", "72% of women's safe spaces shut"],
+  ["Bengaluru, Karnataka", "Anganwadi sit-in goes on after CM talks"]
+ ],
+ "stories": [
+  {"n": 2, "label": "Chinakuri mine blast", "fig": "36", "figlab": "bodies identified by DNA", "place": "Kulti, West Bengal",
+   "head": "Recovered miners returned to families",
+   "bullets": ["Six more bodies remain in flooded workings.", "20+ workers still feared trapped.", "DM: all 36 matched and handed over; state's ₹20 lakh paid."],
+   "src": "The Federal (PTI) · The Wall"},
+  {"n": 4, "label": "Sudan's war", "fig": "1,000s", "figlab": "fled Gallabat", "place": "Gedaref, Sudan",
+   "head": "Fighting on the Ethiopian border",
+   "bullets": ["Clashes began at dawn on 25 Dec.", "Civilians headed for Gedaref city.", "Army says it repelled RSF fighters from Ethiopia; Ethiopia denies backing the RSF."],
+   "src": "Sudan Tribune · Al Jazeera"},
+  {"n": 7, "label": "Women's rights", "fig": "72%", "figlab": "of women's safe spaces shut", "place": "Yemen",
+   "head": "Funding cuts hit women and girls",
+   "bullets": ["400,000+ displaced since August.", "Some women give birth by roadsides.", "UNFPA seeks $6 million to keep services open."],
+   "src": "UN News"},
+  {"n": 1, "label": "Anganwadi sit-in", "fig": "11", "figlab": "days of sit-in", "place": "Bengaluru, Karnataka",
+   "head": "Talks end without a written order",
+   "bullets": ["Workers seek ₹23,000 a month in writing.", "They say the sit-in continues.", "CM promises Budget consideration, warns of legal action."],
+   "src": "Vartha Bharati · Public TV"}
+ ]
+}
