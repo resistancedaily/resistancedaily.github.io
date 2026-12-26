@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "figures": [
   {
    "fig": "170",
@@ -1235,7 +1235,8 @@
     },
     {
      "step": "Outcome",
-     "status": "open"
+     "status": "unknown",
+     "note": "no inquiry result reported by 26 Dec"
     }
    ],
    "src": [
@@ -1248,7 +1249,7 @@
      "https://www.aajtak.in/madhya-pradesh/story/gwalior-ssp-faces-court-proceedings-after-police-fail-to-provide-security-for-cancer-patient-transfer-lcln-strc-2708083-2026-11-27"
     ]
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-26"
   },
   {
    "id": "guatemala-noack-ixil",
@@ -1460,7 +1461,7 @@
    "power": "Mine operator (private contractor of ECL)",
    "head": "Mine blast kills 42; contractor surrenders, 8 held",
    "text": "A blast at ECL's Chinakuri colliery on 13 Dec killed 42–50 miners by different official counts; up to 20 are still missing. Workers and a union allege safety rules were ignored; a union letter on 11 Dec warned of 'grave danger'.",
-   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 20 Dec eight were arrested, including the managing director and two accused of destroying CCTV and records. The Centre's probe team must report within 15 days; the cause is not confirmed. On 22 Dec labour contractor Wajed Ali surrendered in an Asansol court; ECL promised a job to a dependant of each of the dead, and the Chief Minister ordered safety audits of all mines in the state.",
+   "official": "Police filed an FIR on 14 Dec against people of operator IMPPL; by 20 Dec eight were arrested, including the managing director and two accused of destroying CCTV and records. The Centre's probe team must report within 15 days; the cause is not confirmed. On 22 Dec labour contractor Wajed Ali surrendered in an Asansol court; ECL promised a job to a dependant of each of the dead, and the Chief Minister ordered safety audits of all mines in the state. On 25 Dec the district magistrate said all 36 recovered bodies were identified by DNA and handed to families, with the state's ₹20 lakh paid to each; six bodies remain inside.",
    "steps": [
     {
      "step": "FIR",
@@ -1528,9 +1529,13 @@
     [
      "The Hindu",
      "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-rescue-continues-six-bodies-handed-over-to-families/article71846112.ece"
+    ],
+    [
+     "The Federal (PTI)",
+     "https://thefederal.com/category/states/east/west-bengal/chinakuri-mine-blast-all-36-bodies-recovered-so-far-identified-267465"
     ]
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "id": "minneapolis-pretti-shooting",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2532,6 +2532,57 @@
     ]
    ],
    "edition": "2026-12-25#8"
+  },
+  {
+   "id": "tantash-selfie-inquiry",
+   "date": "2026-12-25",
+   "kind": "Accountability",
+   "rights": [
+    "Dignity"
+   ],
+   "place": "Beit Hanina, East Jerusalem",
+   "fig": "1",
+   "figcap": "officer out of unit",
+   "headline": "Inquiry opened over officers' selfie with unconscious woman",
+   "text": "Israeli police opened an inquiry and say one officer no longer serves in the Border Police after a selfie beside Siham Tantash, 70, unconscious. Her assault allegation has not been addressed.",
+   "slide_head": "Selfie officers: inquiry",
+   "slide": "Israeli police open inquiry; one officer out of the unit",
+   "src": [
+    [
+     "Middle East Eye",
+     "https://www.middleeasteye.net/news/palestinian-shocked-photo-israeli-officers-smiling-unconscious-body"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian"
+    ]
+   ],
+   "edition": "2026-12-26#5"
+  },
+  {
+   "id": "chinakuri-compensation-paid",
+   "date": "2026-12-25",
+   "kind": "Accountability",
+   "rights": [
+    "Labour"
+   ],
+   "place": "Kulti, Paschim Bardhaman, West Bengal",
+   "fig": "₹20 lakh",
+   "figcap": "paid to each family",
+   "headline": "Mine families paid state compensation; 36 identified",
+   "text": "West Bengal has paid ₹20 lakh to each family of the 36 identified Chinakuri miners, the district magistrate said. Six bodies are still inside and 20+ workers are feared trapped.",
+   "slide_head": "Mine families paid",
+   "slide": "₹20 lakh each paid; six bodies still in the mine",
+   "src": [
+    [
+     "The Federal (PTI)",
+     "https://thefederal.com/category/states/east/west-bengal/chinakuri-mine-blast-all-36-bodies-recovered-so-far-identified-267465"
+    ]
+   ],
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ]
   }
  ]
 }

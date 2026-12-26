@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-26",
+ "date_long": "Sat 26 Dec 2026",
+ "date_short": "Sat 26 Dec",
+ "window": "Fri 09:00 → Sat 09:00 IST",
+ "acts": [
+  [
+   "Check your voter entry",
+   "Search your name and file a claim: voters.eci.gov.in"
+  ],
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Support displaced families",
+   "UNHCR · IOM · ICRC"
+  ],
+  [
+   "Support aid",
+   "MSF · WFP · UNICEF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-26",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "Fighting on the Ethiopian border sent thousands fleeing Gallabat on 25 Dec; Sudan blames Ethiopia, which denies backing the RSF.",
+   "src": "images/2026-10-19/darfur-camp.webp",
+   "alt": "Makeshift shelters of sticks, cloth and plastic on dry red ground under a blue sky.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "lon": 77.5806,
+   "lat": 12.9767,
+   "thread": "anganwadi-karnataka",
+   "rights": [
+    "Labour",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "11",
+   "figcap": "days of sit-in",
+   "headline": "Anganwadi talks end without written order; sit-in continues",
+   "text": "After meeting CM Shivakumar on 25 Dec, Anganwadi workers said their 11-day sit-in goes on until a written pay order. He promised Budget consideration and warned of legal action if it continues.",
+   "src": [
+    [
+     "Vartha Bharati",
+     "https://english.varthabharati.in/karnataka/d-k-shivakumar-warns-of-legal-action-if-anganwadi-workers-continue-strike-2301451"
+    ],
+    [
+     "Public TV (Kannada)",
+     "https://publictv.in/anganwadi-workers-protest-continue-bengaluru/"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "Public TV",
+     "https://publictv.in/anganwadi-workers-protest-continue-bengaluru/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-23/freedom-park-path.webp",
+    "alt": "A paved path under green trees leading to low white and tiled-roof buildings.",
+    "caption": "A path inside Freedom Park, Bengaluru, the city's protest site, in 2024. File photo; Anganwadi workers have held a sit-in here since 16 Dec.",
+    "credit": "Gpkp / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_23.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Chinakuri No 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Kulti",
+   "lon": 86.85,
+   "lat": 23.73,
+   "thread": "asansol-mine",
+   "rights": [
+    "Labour",
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "36",
+   "figcap": "bodies identified",
+   "headline": "36 recovered miners identified; six still inside",
+   "text": "DNA tests identified all 36 bodies recovered from the Chinakuri mine and returned them to families, the district magistrate said; six more remain in flooded workings and 20+ are feared trapped.",
+   "src": [
+    [
+     "The Federal (PTI)",
+     "https://thefederal.com/category/states/east/west-bengal/chinakuri-mine-blast-all-36-bodies-recovered-so-far-identified-267465"
+    ],
+    [
+     "The Wall (Bengali)",
+     "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "The Wall",
+     "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-17/kulti-station.webp",
+    "alt": "A long blue and white passenger train at a station platform shaded by large trees, with people standing at the doors.",
+    "caption": "Kulti railway station, Asansol, in 2015. File photo of the town where the Chinakuri mine lies.",
+    "credit": "Anup Sadi / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulti_railway_station.JPG",
+    "kind": "file",
+    "year": "2015",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Keshpur, Paschim Medinipur, West Bengal",
+   "short": "West Bengal",
+   "lon": 87.45,
+   "lat": 22.55,
+   "rights": [
+    "Religion",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "35",
+   "figcap": "churches cancelled",
+   "headline": "Christmas services disrupted in Bengal; 35 churches cancel",
+   "text": "Groups disrupted Christmas prayers in Hooghly and Paschim Medinipur; a Keshpur pastor suspended celebrations at 35 churches. Police removed protesters from a Dhaniakhali church on 24 Dec; no wider police statement reported.",
+   "src": [
+    [
+     "National Herald",
+     "https://nationalheraldindia.com/national/christmas-2026-church-disruptions-bengal-indore-hanuman-santa"
+    ],
+    [
+     "The Quint",
+     "https://www.thequint.com/news/politics/dare-you-to-celebrate-jesus-another-year-of-hindu-right-disrupting-christmas-2026"
+    ]
+   ],
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Gallabat, Gedaref state, Sudan",
+   "short": "Gedaref",
+   "lon": 36.36,
+   "lat": 12.96,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Displacement"
+   ],
+   "sev": "grey",
+   "fig": "1,000s",
+   "figcap": "fled Gallabat",
+   "headline": "Border fighting in Gedaref; thousands flee Gallabat",
+   "text": "Fighting near the Ethiopian border on 25 Dec sent thousands fleeing Gallabat for Gedaref city. The army says it repelled RSF fighters who crossed from Ethiopia; Ethiopia denies backing the RSF.",
+   "src": [
+    [
+     "Sudan Tribune (Arabic)",
+     "https://sudantribune.net/article/322723"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/322723"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-26/gedaref-city.webp",
+    "alt": "Low rooftops and trees of a town under a blue sky with white clouds, with a few taller buildings in the distance.",
+    "caption": "Gedaref city, eastern Sudan, in 2016. File photo; people fleeing Gallabat headed for Gedaref on 25 Dec.",
+    "credit": "Mussapedia / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cityscape.gedarif.jpg",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Beit Hanina, East Jerusalem",
+   "short": "East Jerusalem",
+   "lon": 35.22,
+   "lat": 31.83,
+   "thread": "palestine",
+   "rights": [
+    "Dignity",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "70",
+   "figcap": "year-old woman",
+   "headline": "Police inquiry over officers' selfie with unconscious woman",
+   "text": "Israeli police opened an inquiry after Border Police officers posed smiling beside Siham Tantash, 70, unconscious in her home; one officer no longer serves. Her family alleges assault, which police dispute.",
+   "src": [
+    [
+     "Middle East Eye",
+     "https://www.middleeasteye.net/news/palestinian-shocked-photo-israeli-officers-smiling-unconscious-body"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-26/beit-hanina.webp",
+    "alt": "An aerial view of dense pale apartment blocks and streets on a hillside, with hills beyond.",
+    "caption": "Beit Hanina, East Jerusalem, in December 2022. File photo of the neighbourhood where Siham Tantash lives.",
+    "credit": "Hagai Agmon-Snir / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BeitHaninaDec032022_04.jpg",
+    "kind": "file",
+    "year": "2022",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Islamabad, Pakistan",
+   "short": "Islamabad",
+   "lon": 73.05,
+   "lat": 33.69,
+   "rights": [
+    "Press freedom"
+   ],
+   "sev": "grey",
+   "fig": "1",
+   "figcap": "bureau closed",
+   "headline": "Pakistan closes Al Jazeera's Islamabad bureau",
+   "text": "Pakistan closed Al Jazeera's Islamabad office on 25 Dec, saying its permits had expired. The network called it \"a serious escalation that undermines press freedom\"; its broadcasts were disrupted from 5 Dec.",
+   "src": [
+    [
+     "ETV Bharat (AP)",
+     "https://www.etvbharat.com/en/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues-enn26122600455"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-26/islamabad-blue-area.webp",
+    "alt": "A wide avenue lined with trees and street lamps leading to office towers and a building under construction with cranes.",
+    "caption": "An avenue in Islamabad's Blue Area business district in 2021. File photo of the city where Al Jazeera's bureau was closed.",
+    "credit": "Ahabb / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Area_Skyline.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Taiz, Yemen",
+   "short": "Yemen",
+   "lon": 44.02,
+   "lat": 13.58,
+   "rights": [
+    "Health",
+    "Women's rights"
+   ],
+   "sev": "grey",
+   "fig": "72%",
+   "figcap": "safe spaces shut",
+   "headline": "Funding cuts close 72% of women's safe spaces",
+   "text": "Funding cuts have closed 72% of safe spaces for women and girls in Yemen, UNFPA says; 400,000+ were displaced since August and some women give birth by roadsides. UNFPA seeks $6 million.",
+   "src": [
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/12/1169056"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-24/taiz-city.webp",
+    "alt": "A hillside city of pale buildings and minarets below hazy mountains.",
+    "caption": "Taiz city, seen from a hillside, in 2013. File photo; UNFPA's Yemen representative spoke from Taiz.",
+    "credit": "Rod Waddington / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_of_Taiz,_Yemen.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "cropped"
+   },
+   "n": 7
+  }
+ ]
+}

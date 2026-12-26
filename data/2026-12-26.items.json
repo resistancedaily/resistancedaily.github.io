@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 77.5806,
+   "lat": 12.9767,
+   "sev": "grey",
+   "label": "Bengaluru"
+  },
+  {
+   "n": 2,
+   "lon": 86.85,
+   "lat": 23.73,
+   "sev": "orange",
+   "label": "Kulti"
+  },
+  {
+   "n": 3,
+   "lon": 87.45,
+   "lat": 22.55,
+   "sev": "grey",
+   "label": "West Bengal"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 36.36,
+   "lat": 12.96,
+   "sev": "grey",
+   "label": "Gedaref"
+  },
+  {
+   "n": 5,
+   "lon": 35.22,
+   "lat": 31.83,
+   "sev": "grey",
+   "label": "East Jerusalem"
+  },
+  {
+   "n": 6,
+   "lon": 73.05,
+   "lat": 33.69,
+   "sev": "grey",
+   "label": "Islamabad"
+  },
+  {
+   "n": 7,
+   "lon": 44.02,
+   "lat": 13.58,
+   "sev": "grey",
+   "label": "Yemen"
+  }
+ ]
+}

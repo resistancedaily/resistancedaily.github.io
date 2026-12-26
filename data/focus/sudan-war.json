@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "UN agencies say 378,000+ people have been displaced in Blue Nile state this year, half of them since late November. The warring sides have not responded.",
- "updated": "2026-12-24",
+ "dek": "Fighting on the Ethiopian border sent thousands fleeing Gallabat on 25 Dec; Sudan blames Ethiopia, which denies backing the RSF.",
+ "updated": "2026-12-26",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -917,6 +917,20 @@
      "https://news.un.org/en/story/2026/12/1169061"
     ]
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Fighting broke out at dawn on 25 December near Gallabat in Gedaref state, on the Ethiopian border, and thousands of civilians fled towards Gedaref city, Sudan Tribune reported. The army said it repelled RSF fighters who had crossed from Ethiopia; Gedaref's governor said more than 20 drones struck the state. Sudan's foreign ministry holds Ethiopia responsible and has sought an emergency UN Security Council meeting; Ethiopia denies backing the RSF, and the RSF has not commented.",
+   "src": [
+    [
+     "Sudan Tribune (Arabic)",
+     "https://sudantribune.net/article/322723"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    ]
+   ]
   }
  ],
  "official": {
@@ -1048,7 +1062,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-26"
  ],
  "instagram": {
   "caption": "",
@@ -1065,8 +1080,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-24",
-  "text": "UN agencies say 378,000+ people have been displaced in Blue Nile state this year, up 50%+ since 25 Nov; Damazine camp took about 150,000 in six weeks. No response from the army or RSF was reported."
+  "date": "2026-12-26",
+  "text": "Border fighting near Gallabat, Gedaref, on 25 Dec sent thousands fleeing. The army says it repelled RSF fighters who crossed from Ethiopia; Ethiopia denies backing the RSF."
  },
  "summary": [
   {
