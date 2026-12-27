@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "figures": [
   {
    "fig": "170",
@@ -145,6 +145,14 @@
    "src": [
     "Outlook",
     "https://www.outlookindia.com/national/suvendu-adhikari-sworn-in-as-west-bengals-first-bjp-chief-minister"
+   ]
+  },
+  "Gujarat": {
+   "cm": "Bhupendra Patel",
+   "party": "BJP",
+   "src": [
+    "Indian Masterminds (Dec 2026)",
+    "https://indianmasterminds.com/news/gujarat-ai-summit-2026-bhupendra-patel-5-lakh-ai-training-258971/"
    ]
   }
  },
@@ -663,7 +671,7 @@
    "power": "State prison and police authorities",
    "head": "Man kept in jail weeks after Supreme Court bail",
    "text": "The Supreme Court granted a Baghpat man bail on 28 September, but he was still in jail in November. The court called it \"very disturbing\" and ordered his immediate release.",
-   "official": "No explanation from the Uttar Pradesh government was reported; the court asked the state to show cause why he should not be compensated.",
+   "official": "No explanation from the Uttar Pradesh government was reported; the court asked the state to show cause why he should not be compensated. On 3 Dec it suspended his five-year sentence and ordered release on a personal bond.",
    "steps": [
     {
      "step": "Court show-cause notice",
@@ -672,14 +680,15 @@
      "note": "LiveLaw"
     },
     {
-     "step": "Release",
-     "status": "unknown",
-     "note": "ordered immediately; not yet reported"
+     "step": "Sentence suspended, release ordered",
+     "status": "done",
+     "date": "2026-12-03",
+     "note": "Supreme Court; actual release not independently reported"
     },
     {
-     "step": "State's reply",
-     "status": "open",
-     "note": "hearing on 3 Dec 2026"
+     "step": "Trial court report sought",
+     "status": "unknown",
+     "note": "listed 14 Dec; outcome not reported"
     },
     {
      "step": "Compensation decision",
@@ -690,9 +699,17 @@
     [
      "LiveLaw",
      "https://www.livelaw.in/top-stories/disturbing-supreme-court-rebukes-up-govt-for-detaining-man-for-15-months-after-bail-asks-why-compensation-be-not-ordered-557341"
+    ],
+    [
+     "LawChakra (3 Dec)",
+     "https://lawchakra.in/supreme-court/suspends-sentence-saddam/"
+    ],
+    [
+     "Bar & Bench (3 Dec)",
+     "https://www.barandbench.com/news/litigation/supreme-court-suspends-trial-court-sentence-even-without-appeal-heres-why"
     ]
    ],
-   "checked": "2026-11-05"
+   "checked": "2026-12-27"
   },
   {
    "id": "farrukhabad-arrest-papers",
@@ -1271,7 +1288,8 @@
     },
     {
      "step": "First court hearing",
-     "status": "open"
+     "status": "open",
+     "note": "no hearing date reported by 27 Dec"
     },
     {
      "step": "Outcome",
@@ -1288,7 +1306,7 @@
      "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war"
     ]
    ],
-   "checked": "2026-11-30"
+   "checked": "2026-12-27"
   },
   {
    "id": "bidar-rti-activist-shooting",
@@ -1725,6 +1743,97 @@
     ]
    ],
    "checked": "2026-12-25"
+  },
+  {
+   "id": "nadia-custody-shooting",
+   "region": "india",
+   "kind": "Custody",
+   "state": "West Bengal",
+   "place": "Kaliganj, Nadia district",
+   "date": "2026-12-25",
+   "power": "Police",
+   "head": "Accused shot dead in police custody; family alleges staged killing",
+   "text": "Truck driver Rubel Sheikh, held after a school-van crash, was shot dead in police custody on 25 Dec. His family alleges the shooting was staged and has asked the Calcutta High Court for an FIR against police and an independent probe.",
+   "official": "Police say he snatched a revolver and fired; the Nadia SP called it self-defence and police registered a case. No officer has been reported suspended.",
+   "steps": [
+    {
+     "step": "Police case registered",
+     "status": "done",
+     "date": "2026-12-25",
+     "note": "suo motu, per police"
+    },
+    {
+     "step": "High Court plea admitted",
+     "status": "done",
+     "date": "2026-12-26",
+     "note": "hearing 28 Dec"
+    },
+    {
+     "step": "Independent probe",
+     "status": "open"
+    },
+    {
+     "step": "Action against officers",
+     "status": "open"
+    }
+   ],
+   "src": [
+    [
+     "NationPress",
+     "https://www.nationpress.com/all/calcutta-hc-to-hear-nadia-encounter-plea"
+    ],
+    [
+     "State Mirror",
+     "https://statemirror.com/india/rubel-sheikh-custodial-death-police-encounter-nadia-school-van-accident-calcutta-high-court-family-allegation-top-updates-180109"
+    ]
+   ],
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "chhota-udepur-remand-death",
+   "region": "india",
+   "kind": "Custody",
+   "state": "Gujarat",
+   "place": "Kawant court, Chhota Udepur district",
+   "date": "2026-12-25",
+   "power": "District police (accused in police remand)",
+   "head": "Accused dies during police remand; family alleges beating",
+   "text": "Ustadbhai (Tiniabhai) Rathwa, arrested in a robbery-murder case, fell from a court's second floor during remand proceedings on 24 Dec and died on 25 Dec. His family alleges police beat him.",
+   "official": "Police say he broke away and jumped while trying to escape; the SP called the allegations baseless and said a custodial-death inquiry has begun.",
+   "steps": [
+    {
+     "step": "Custodial death case registered",
+     "status": "done",
+     "date": "2026-12-25",
+     "note": "GSTV, Gujarat Samachar"
+    },
+    {
+     "step": "Post-mortem",
+     "status": "done",
+     "date": "2026-12-25",
+     "note": "body sent for post-mortem; findings not reported"
+    },
+    {
+     "step": "Inquiry outcome",
+     "status": "open"
+    },
+    {
+     "step": "Action against officers",
+     "status": "open",
+     "note": "family demanded complaint against police"
+    }
+   ],
+   "src": [
+    [
+     "Gujarat Samachar",
+     "https://english.gujaratsamachar.com/news/chhota-udaipur/murder-robbery-accused-dies-after-allegedly-jumping-from-second-floor-of-court-in-chhotaudepur-district-family-claims-police-torture-69953901578"
+    ],
+    [
+     "Times Now Hindi",
+     "https://www.timesnowhindi.com/cities/gujarat-news-accused-of-murder-and-robbery-dies-in-police-custody-in-chhota-udepur-family-alleges-of-beaten-article-156727438"
+    ]
+   ],
+   "checked": "2026-12-27"
   }
  ]
 }

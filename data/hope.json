@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2583,6 +2583,44 @@
     "Accountability Watch",
     "accountability/"
    ]
+  },
+  {
+   "id": "mp-hc-night-demolitions",
+   "date": "2026-12-26",
+   "kind": "Courts",
+   "rights": [
+    "Housing"
+   ],
+   "place": "Indore bench, Madhya Pradesh High Court (case from Ujjain)",
+   "fig": "6pm–11am",
+   "figcap": "no demolitions",
+   "headline": "MP High Court bars night-time demolitions statewide",
+   "text": "The High Court barred demolitions and evictions statewide from 6 pm to 11 am and fined an Ujjain official Rs 10,000 for razing a house before an appeal hearing. Next hearing in January.",
+   "slide_head": "No night bulldozers in MP",
+   "slide": "Court bars demolitions 6pm–11am; fines official Rs 10,000",
+   "src": [
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/indore/madhya-pradesh-high-court-bars-demolition-eviction-from-6-pm-to-11-am-issues-statewide-guidelines"
+    ],
+    [
+     "Amar Ujala (Hindi)",
+     "https://www.amarujala.com/madhya-pradesh/ujjain/mp-high-court-reins-in-bulldozer-action-no-demolitions-from-6-pm-to-11-am-10000-fine-on-uda-official-ujjain-news-c-1-1-noi1228-5073921-2026-12-26"
+    ]
+   ],
+   "edition": "2026-12-27#5",
+   "photo": {
+    "src": "images/2026-11-02/ujjain.webp",
+    "alt": "A busy street junction with barricades, people sitting by the roadside, shops and billboards under a hazy sky.",
+    "caption": "A street in front of the Mahakaleshwar Temple in Ujjain, in 2013. File photo of the city where the house was razed.",
+    "credit": "Bernard Gagnon / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ujjain_01.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   }
   }
  ]
 }

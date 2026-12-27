@@ -1,0 +1,522 @@
+{
+ "date": "2026-12-27",
+ "date_long": "Sun 27 Dec 2026",
+ "date_short": "Sun 27 Dec",
+ "window": "Sat 09:00 → Sun 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Support displaced families",
+   "UNHCR · IOM · ICRC"
+  ],
+  [
+   "Support aid",
+   "MSF · WFP · UNICEF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-27",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan",
+   "title": "Sudan's long war",
+   "dek": "A drone hit a Blue Nile displacement camp on 25 Dec, killing three; in Gedaref, homes were burned and 4,975 fled Gallabat in a day.",
+   "src": "images/2026-10-19/darfur-camp.webp",
+   "alt": "Makeshift shelters of sticks, cloth and plastic on dry red ground under a blue sky.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Kaliganj, Nadia district, West Bengal",
+   "short": "Nadia",
+   "lon": 88.234,
+   "lat": 23.736,
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "orange",
+   "fig": "28 Dec",
+   "figcap": "HC hearing",
+   "headline": "High Court admits plea over Nadia custody shooting",
+   "text": "Truck driver Rubel Sheikh, held after a school-van crash, was shot dead in police custody on 25 Dec; family alleges a staged killing. Police say he snatched a revolver and fired. Hearing 28 Dec.",
+   "src": [
+    [
+     "NationPress",
+     "https://www.nationpress.com/all/calcutta-hc-to-hear-nadia-encounter-plea"
+    ],
+    [
+     "State Mirror",
+     "https://statemirror.com/india/rubel-sheikh-custodial-death-police-encounter-nadia-school-van-accident-calcutta-high-court-family-allegation-top-updates-180109"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "ETV Bharat Bangla",
+     "https://www.etvbharat.com/bn/state/rubel-sheikh-encounter-plea-in-calcutta-high-court-seeks-an-fir-disciplinary-action-and-an-independent-probe-wbs26122604861"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-24/calcutta-high-court.webp",
+    "alt": "A red and cream Gothic-style court building with a central tower, a statue and gardens in front, under a cloudy sky.",
+    "caption": "The Calcutta High Court in Kolkata, in 2018. File photo; the court hears the Rubel Sheikh plea on 28 Dec.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_Calcutta_High_Court_02.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Baikunth Bihar colony, Pakhikheda, Mathura, Uttar Pradesh",
+   "short": "Mathura",
+   "lon": 77.67,
+   "lat": 27.49,
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "orange",
+   "fig": "75",
+   "figcap": "years old",
+   "headline": "Elderly man dies after police questioning in Mathura",
+   "text": "Ramgopal, about 75, died Friday night after police questioned him over a silver robbery; family alleges torture and a ransacked home. Police say he died at home, no serious injuries seen; videographed panel post-mortem.",
+   "src": [
+    [
+     "Amar Ujala",
+     "https://www.amarujala.com/uttar-pradesh/mathura/elderly-man-dies-under-suspicious-circumstances-after-police-raid-in-mathura-family-alleges-torture-2026-12-26"
+    ],
+    [
+     "The JBT",
+     "https://www.thejbt.com/india/uttar-pradesh/elderly-man-dies-following-questioning-in-65-kg-silver-theft-case-police-accused-of-harassment-news-324640"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Amar Ujala",
+     "https://www.amarujala.com/uttar-pradesh/mathura/elderly-man-dies-under-suspicious-circumstances-after-police-raid-in-mathura-family-alleges-torture-2026-12-26"
+    ]
+   ],
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "Chinakuri No. 3 Colliery, Kulti, Paschim Bardhaman, West Bengal",
+   "short": "Kulti",
+   "lon": 86.86,
+   "lat": 23.7,
+   "thread": "asansol-mine",
+   "rights": [
+    "Life & safety",
+    "Labour"
+   ],
+   "sev": "orange",
+   "fig": "~20",
+   "figcap": "still missing",
+   "headline": "Chinakuri families confront ECL over slow pumping",
+   "text": "Families confronted ECL over slow pumping on 26 Dec; six bodies remain submerged, about 20 missing. ECL says a second pump is nearly ready; it has paid Rs 25 lakh to 10 families.",
+   "src": [
+    [
+     "Millennium Post",
+     "https://www.millenniumpost.in/bengal/chinakuri-rescue-families-confront-ecl-over-slow-pace-of-dewatering-about-700-imppl-miners-across-4-mines-seek-ecl-jobs-688474"
+    ],
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/bharat/west-bengal-mine-tragedy-one-pump-becomes-operational-rescue-teams-check-rise-in-water-level-inside-shaft-enn26122604955"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "ETV Bharat Bangla",
+     "https://www.etvbharat.com/bn/state/logged-water-is-a-problem-in-chinakuri-colliery-now-rescue-operation-stopped-wbs26122602191"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-14/wb-coal-mine.webp",
+    "alt": "A wide open-cast pit of grey and tan earth, with heaps of spoil and a haul road under a hazy sky.",
+    "caption": "An open-cast coal mine in West Bengal, in 2017. File photo of the state's coal belt; Chinakuri is an underground mine.",
+    "credit": "Choti hussain / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "india",
+   "place": "Freedom Park, Bengaluru, Karnataka",
+   "short": "Bengaluru",
+   "lon": 77.581,
+   "lat": 12.979,
+   "thread": "anganwadi-karnataka",
+   "rights": [
+    "Labour",
+    "Assembly"
+   ],
+   "sev": "grey",
+   "fig": "11",
+   "figcap": "days, then ended",
+   "headline": "Anganwadi workers end sit-in on verbal assurance",
+   "text": "Anganwadi workers ended their 11-day Freedom Park sit-in on Saturday after the CM promised a higher honorarium in the Budget; no written order reported. Earlier, officials ordered centres reopened with GPS-tagged photos.",
+   "src": [
+    [
+     "Deccan Chronicle",
+     "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-anganwadi-workers-call-off-11-day-strike-after-government-assurance-2017756"
+    ],
+    [
+     "Udayavani",
+     "https://udayavani.com/karnataka/anganwadi-workers-end-11-day-protest-after-assurance-of-higher-honorarium-in-budget-813929?lang=en"
+    ]
+   ],
+   "local": [
+    [
+     "kn",
+     "Kannada Prabha (Asianet Suvarna)",
+     "https://kannada.asianetnews.com/karnataka-districts/anganwadi-workers-protest-ends-11-days-honorarium-hike-kvn/articleshow-wf5b4t4"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-24/bengaluru-freedom-park.webp",
+    "alt": "Large green letters reading Freedom Park in English and Kannada on a blue wall, with trees below.",
+    "caption": "The entrance sign at Freedom Park, Bengaluru's designated protest venue. File photo; Anganwadi workers ended their sit-in here on 26 Dec.",
+    "credit": "Diham / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park_Entrance.jpeg",
+    "kind": "file",
+    "year": "2009",
+    "changes": "cropped"
+   },
+   "n": 4
+  },
+  {
+   "region": "india",
+   "place": "Madhya Pradesh High Court, Indore bench (case from Ujjain)",
+   "short": "Madhya Pradesh",
+   "lon": 75.86,
+   "lat": 22.72,
+   "rights": [
+    "Housing",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "upheld": true,
+   "fig": "6pm–11am",
+   "figcap": "no demolitions",
+   "headline": "MP High Court bars night-time demolitions statewide",
+   "text": "The High Court barred demolitions and evictions statewide from 6 pm to 11 am and fined an Ujjain official Rs 10,000 for razing a house before an appeal hearing. No state response reported.",
+   "src": [
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/indore/madhya-pradesh-high-court-bars-demolition-eviction-from-6-pm-to-11-am-issues-statewide-guidelines"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Amar Ujala",
+     "https://www.amarujala.com/madhya-pradesh/ujjain/mp-high-court-reins-in-bulldozer-action-no-demolitions-from-6-pm-to-11-am-10000-fine-on-uda-official-ujjain-news-c-1-1-noi1228-5073921-2026-12-26"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-02/ujjain.webp",
+    "alt": "A busy street junction with barricades, people sitting by the roadside, shops and billboards under a hazy sky.",
+    "caption": "A street in front of the Mahakaleshwar Temple in Ujjain, in 2013. File photo of the city where the house was razed.",
+    "credit": "Bernard Gagnon / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ujjain_01.jpg",
+    "kind": "file",
+    "year": "2013",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Al-Salam 2 displacement camp, Baw locality, Blue Nile, Sudan",
+   "short": "Blue Nile",
+   "lon": 33.95,
+   "lat": 11.4,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Displacement"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "killed, 25–50 hurt",
+   "headline": "Drone hits displacement camp in Blue Nile",
+   "text": "A drone struck a camp for displaced people late on 25 Dec, killing three and injuring 25–50, medical sources and a rights monitor say. Blue Nile's governor blamed the RSF; no RSF response was reported.",
+   "src": [
+    [
+     "Sudan Tribune",
+     "https://sudantribune.com/article/322741"
+    ],
+    [
+     "Ultra Sudan (Arabic)",
+     "https://ultrasudan.ultrasawt.com/%D9%85%D8%B1%D8%B5%D8%AF-%D8%AD%D9%82%D9%88%D9%82%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AA%D9%82%D8%AA%D9%84-3-%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%88%D8%AA%D8%B5%D9%8A%D8%A8-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-25-%D8%A8%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD-%D9%85%D8%AD%D9%85%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/322730"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-27/roseires-dam.webp",
+    "alt": "A long concrete dam with many spillway gates and construction cranes, beside a brown river and green trees.",
+    "caption": "The Roseires Dam on the Blue Nile at El Roseires, in 2012. File photo; El Roseires saw some of November's largest rises in displacement.",
+    "credit": "SimonChilly / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roseires_Dam.jpg",
+    "kind": "file",
+    "year": "2012",
+    "changes": "cropped"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Kunaina, Basunda locality, Gedaref state, Sudan",
+   "short": "Gedaref",
+   "lon": 36.15,
+   "lat": 13.17,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Displacement",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "4,975",
+   "figcap": "fled in one day",
+   "headline": "Homes burned as Gedaref border fighting spreads",
+   "text": "Witnesses say RSF fighters burned dozens of homes and looted Kunaina before being pushed back on 26 Dec; IOM says 4,975 fled Gallabat on 25 Dec. The RSF claims gains; Ethiopia denies involvement.",
+   "src": [
+    [
+     "Sudan Tribune",
+     "https://sudantribune.com/article/322764"
+    ],
+    [
+     "Anadolu Agency",
+     "https://aa.com.tr/en/africa/nearly-5-000-flee-sudanese-town-on-ethiopian-border-in-1-day-un/4172022"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Sudan Tribune",
+     "https://sudantribune.net/article/322760"
+    ]
+   ],
+   "n": 7
+  },
+  {
+   "region": "world",
+   "place": "Gaza City (al-Shati camp), Beit Lahia and Jabalia, Gaza Strip",
+   "short": "Gaza",
+   "lon": 34.45,
+   "lat": 31.53,
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Children"
+   ],
+   "sev": "orange",
+   "fig": "8–11",
+   "figcap": "killed in a day",
+   "headline": "Strikes and gunfire kill 8–11 in Gaza",
+   "text": "Israeli strikes and fire killed 8–11 Palestinians on 26 Dec, including a 12-year-old in Jabalia, Gaza officials and medics say. Israel's military says it struck militants, including a senior Hamas official.",
+   "src": [
+    [
+     "RTÉ (AFP)",
+     "https://www.rte.ie/news/world/2026/1226/1604065-gaza-deaths/"
+    ],
+    [
+     "Al-Monitor (Reuters)",
+     "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "An-Najah News",
+     "https://nn.najah.edu/news/Gaza/2026/12/26/578693/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-26/beach-camp-aerial.webp",
+    "alt": "Aerial view of a coastal camp reduced to rubble and gutted buildings, with the sea on the right.",
+    "caption": "Destruction in Beach (Shati) refugee camp, Gaza City, seen from the air in July 2024. File photo.",
+    "credit": "Abedallah Alhaj, UNRWA / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_destruction_in_Beach_refugee_camp,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 8
+  },
+  {
+   "region": "world",
+   "place": "Kamal Adwan Hospital director held in Israeli detention (detained in Beit Lahia, northern Gaza)",
+   "short": "Gaza doctor",
+   "lon": 34.5,
+   "lat": 31.54,
+   "thread": "palestine",
+   "rights": [
+    "Due process & detention",
+    "Health"
+   ],
+   "sev": "grey",
+   "fig": "2",
+   "figcap": "years, no charge",
+   "headline": "Gaza hospital director marks two years uncharged",
+   "text": "Dr Hussam Abu Safiya, detained 27 Dec 2024, is still held without charge; his lawyer reports worsening health. Israel says he was a Hamas officer, cites undisclosed evidence, denies mistreatment. Appeal heard 23 Dec.",
+   "src": [
+    [
+     "PBS NewsHour",
+     "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al Jazeera Net",
+     "https://www.aljazeera.net/news/2026/12/24/%D8%B9%D8%A7%D9%85%D8%A7%D9%86-%D8%A8%D9%84%D8%A7-%D8%AA%D9%87%D9%85%D8%A9-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%AD%D8%B3%D8%A7%D9%85-%D8%A3%D8%A8%D9%88-%D8%B5%D9%81%D9%8A%D8%A9"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-15/jabalia.webp",
+    "alt": "Flattened concrete buildings and heaps of rubble under a blue sky, with damaged tower blocks behind.",
+    "caption": "Destroyed buildings in Jabaliya camp, northern Gaza, near Kamal Adwan Hospital, in October 2024. File photo.",
+    "credit": "Hussein Jaber / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:Destruction_caused_by_Israeli_bombing_of_Jabalia_camp,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 9
+  },
+  {
+   "region": "world",
+   "place": "Dniprovskyi district, Kyiv, and Zaporizhzhia, Ukraine",
+   "short": "Kyiv",
+   "lon": 30.62,
+   "lat": 50.45,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "13–14",
+   "figcap": "injured in Kyiv",
+   "headline": "Strikes resume on Kyiv as Christmas truce ends",
+   "text": "Missiles and drones hit Kyiv hours after the truce ended on 26 Dec, killing one and injuring 13–14; one man died in Zaporizhzhia. Russia says Ukraine broke the truce thousands of times.",
+   "src": [
+    [
+     "RFE/RL",
+     "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+    ],
+    [
+     "ABC News (Australia)",
+     "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+    ]
+   ],
+   "local": [
+    [
+     "uk",
+     "Hromadske Radio",
+     "https://hromadske.radio/news/2026/12/26/u-kyievi-zahynula-liudyna-shche-13-postrazhdaly-vnaslidok-nichnoi-rosiyskoi-ataky"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-27/kyiv-rusanivka.webp",
+    "alt": "An aerial view of a river bank lined with trees and rows of tall apartment blocks, with a bridge in the distance.",
+    "caption": "Rusanivka, on Kyiv's left bank in the Dniprovskyi district, from the air in 2019. File photo of the district hit on 26 Dec.",
+    "credit": "Maksym Kozlenko / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:2019-07-23_Rusanivka,_Kyiv.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 10
+  },
+  {
+   "region": "world",
+   "place": "Kaplan Junction and Ayalon Highway, Tel Aviv, Israel",
+   "short": "Tel Aviv",
+   "lon": 34.79,
+   "lat": 32.07,
+   "rights": [
+    "Assembly",
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "29–100",
+   "figcap": "arrested",
+   "headline": "Arrests and injuries as Tel Aviv protest clashes",
+   "text": "Thousands rallied against the government on 26 Dec; some blocked Ayalon, set fires and chanted anti-Arab slogans. Police used water cannon; 31 officers hurt, 74–123 treated. Police say the authorised rally was peaceful.",
+   "src": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/26/right-wing-protests-netanyahu-eisenkot/3181798334645/"
+    ],
+    [
+     "Times of Israel",
+     "https://www.timesofisrael.com/liveblog-december-26-2026/"
+    ]
+   ],
+   "local": [
+    [
+     "he",
+     "Ynet",
+     "https://ynet.co.il/news/blogs/article/sybvqspwql"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-13/ayalon-highway.webp",
+    "alt": "Cars drive on a multi-lane highway past roadworks barriers, with a bridge and pylons under a clear sky.",
+    "caption": "The Ayalon Highway in Tel Aviv in May 2024. File photo; protesters blocked it on 26 Dec.",
+    "credit": "Chenspec / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway,_May_2024_04.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 11
+  }
+ ]
+}

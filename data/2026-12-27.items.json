@@ -1,0 +1,83 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 88.234,
+   "lat": 23.736,
+   "sev": "orange",
+   "label": "Nadia"
+  },
+  {
+   "n": 2,
+   "lon": 77.67,
+   "lat": 27.49,
+   "sev": "orange",
+   "label": "Mathura"
+  },
+  {
+   "n": 3,
+   "lon": 86.86,
+   "lat": 23.7,
+   "sev": "orange",
+   "label": "Kulti"
+  },
+  {
+   "n": 4,
+   "lon": 77.581,
+   "lat": 12.979,
+   "sev": "grey",
+   "label": "Bengaluru"
+  },
+  {
+   "n": 5,
+   "lon": 75.86,
+   "lat": 22.72,
+   "sev": "grey",
+   "label": "Madhya Pradesh"
+  }
+ ],
+ "world": [
+  {
+   "n": 6,
+   "lon": 33.95,
+   "lat": 11.4,
+   "sev": "orange",
+   "label": "Blue Nile"
+  },
+  {
+   "n": 7,
+   "lon": 36.15,
+   "lat": 13.17,
+   "sev": "grey",
+   "label": "Gedaref"
+  },
+  {
+   "n": 8,
+   "lon": 34.45,
+   "lat": 31.53,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 9,
+   "lon": 34.5,
+   "lat": 31.54,
+   "sev": "grey",
+   "label": "Gaza doctor"
+  },
+  {
+   "n": 10,
+   "lon": 30.62,
+   "lat": 50.45,
+   "sev": "orange",
+   "label": "Kyiv"
+  },
+  {
+   "n": 11,
+   "lon": 34.79,
+   "lat": 32.07,
+   "sev": "grey",
+   "label": "Tel Aviv"
+  }
+ ]
+}

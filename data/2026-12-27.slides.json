@@ -1,0 +1,124 @@
+{
+ "cover": [
+  [
+   "Delhi",
+   "Umar Khalid back in Tihar after bail"
+  ],
+  [
+   "Hong Kong",
+   "Jimmy Lai reported in hospital"
+  ],
+  [
+   "Gaza / Israel",
+   "Abu Safiya: two years, no charge"
+  ],
+  [
+   "Darfur, Sudan",
+   "RSF detainees describe torture"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 101,
+   "label": "Still waiting · India · Due process",
+   "fig": "2,296",
+   "figlab": "days held, trial not begun",
+   "place": "Delhi",
+   "head": "Umar Khalid",
+   "bullets": [
+    "Jailed under UAPA since Sept 2020; returned to Tihar on 26 Dec.",
+    "4 days' interim bail ended; Supreme Court hears bail from 11 Jan.",
+    "Govt: case is 'an offence against the sovereignty of the country'."
+   ],
+   "src": "Siasat · Free Press Journal · LiveLaw",
+   "photo": {
+    "src": "images/2026-11-22/tihar-gate.webp",
+    "alt": "A closed blue and white iron gate under a blue canopy with a Hindi sign reading Central Jail Tihar.",
+    "caption": "The entry gate of Tihar Jail, Delhi, where Umar Khalid returned on 26 Dec, in 2024. File photo.",
+    "credit": "Zuck28 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tihar_Jail,_Delhi.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   }
+  },
+  {
+   "n": 102,
+   "label": "Still waiting · World · Press freedom",
+   "fig": "2,187",
+   "figlab": "days held",
+   "place": "Hong Kong",
+   "head": "Jimmy Lai",
+   "bullets": [
+    "Apple Daily founder, 79, serving 20 years under the security law.",
+    "Hong Kong media report him in hospital since about 22 Dec.",
+    "Authorities decline to confirm, citing privacy; say inmates get timely care."
+   ],
+   "src": "EWTN (Ming Pao) · Focus Taiwan · IBTimes",
+   "photo": {
+    "src": "images/2026-11-05/hk-high-court.webp",
+    "alt": "A white concrete court building signed 'The High Court' at the foot of tall glass towers, beside a road.",
+    "caption": "The High Court Building in Admiralty, Hong Kong, in April 2026. File photo.",
+    "credit": "LN9267 / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_High_Court_14-04-2026.jpg",
+    "kind": "file",
+    "year": "2026"
+   }
+  },
+  {
+   "n": 103,
+   "label": "Still waiting · World · Due process",
+   "fig": "730",
+   "figlab": "days held without charge",
+   "place": "Gaza / Israel",
+   "head": "Dr Hussam Abu Safiya",
+   "bullets": [
+    "Kamal Adwan Hospital director, held since 27 Dec 2024.",
+    "Appeal heard behind closed doors on 23 Dec; lawyers cite failing health.",
+    "Israel says he was a Hamas officer and denies mistreating him."
+   ],
+   "src": "PBS NewsHour · Roya · JNS",
+   "photo": {
+    "src": "images/2026-11-15/jabalia.webp",
+    "alt": "Flattened concrete buildings and heaps of rubble under a blue sky, with damaged tower blocks behind.",
+    "caption": "Destroyed buildings in Jabaliya camp, northern Gaza, near Kamal Adwan Hospital, in October 2024. File photo.",
+    "credit": "Hussein Jaber / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:Destruction_caused_by_Israeli_bombing_of_Jabalia_camp,_Gaza_Strip.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   }
+  },
+  {
+   "n": 104,
+   "label": "Still waiting · World · Life & safety",
+   "fig": "10,000+",
+   "figlab": "detained, a Darfur rights network says",
+   "place": "Darfur, Sudan",
+   "head": "Detainees held by the RSF",
+   "bullets": [
+    "Freed detainees told AP of torture, starvation and daily deaths.",
+    "UN experts: Shala prison grew from 3,500 to 9,000 held.",
+    "RSF denies mass detention; says Shala holds 186 in stable conditions."
+   ],
+   "src": "AP · Radio Tamazuj · Amnesty",
+   "photo": {
+    "src": "images/2026-10-27/el-fasher-aerial.webp",
+    "alt": "Rows of low houses and walled compounds on sandy ground, seen from the air.",
+    "caption": "El Fasher, capital of North Darfur, seen from the air in 2010. File photo.",
+    "credit": "Fraktion DIE LINKE. im Bundestag / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Fasher_in_Darfur_(5412964762).jpg",
+    "kind": "file",
+    "year": "2010"
+   }
+  }
+ ]
+}
