@@ -1,0 +1,41 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 88.3476,
+   "lat": 22.5697,
+   "sev": "orange",
+   "label": "Kolkata"
+  },
+  {
+   "n": 2,
+   "lon": 91.53,
+   "lat": 26.245,
+   "sev": "grey",
+   "label": "Hajo"
+  }
+ ],
+ "world": [
+  {
+   "n": 3,
+   "lon": 34.35,
+   "lat": 31.418,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 4,
+   "lon": 36.23,
+   "lat": 49.99,
+   "sev": "orange",
+   "label": "Ukraine"
+  },
+  {
+   "n": 5,
+   "lon": 90.432,
+   "lat": 23.705,
+   "sev": "grey",
+   "label": "Dhaka"
+  }
+ ]
+}

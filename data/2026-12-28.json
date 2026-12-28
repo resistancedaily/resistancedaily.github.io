@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-28",
+ "date_long": "Mon 28 Dec 2026",
+ "date_short": "Mon 28 Dec",
+ "window": "Sun 09:00 → Mon 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Defend press freedom",
+   "CPJ · RSF · IFJ track and support detained journalists"
+  ],
+  [
+   "Support aid",
+   "UNHCR · ICRC · MSF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-28",
+ "focus": [
+  {
+   "slug": "palestine",
+   "kicker": "Focus · Palestine",
+   "title": "Palestine: Gaza and the West Bank",
+   "dek": "OCHA counts 2,650+ settler attacks in 2026, a 20-year high; Israel's West Bank commander told the High Court he is \"ashamed\" of failing to curb them.",
+   "src": "images/2026-11-27/jalud-village.webp",
+   "alt": "Low houses spread over rocky green hills, with a road and rubble in the foreground.",
+   "photos": 5
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Calcutta High Court, Kolkata (case from Kaliganj, Nadia)",
+   "short": "Kolkata",
+   "lon": 88.3476,
+   "lat": 22.5697,
+   "thread": "accountability",
+   "rights": [
+    "Life & safety",
+    "Due process & detention",
+    "Accountability Watch"
+   ],
+   "sev": "orange",
+   "fig": "2nd",
+   "figcap": "post-mortem sought",
+   "headline": "Court reserves order on second post-mortem plea",
+   "text": "Rubel Sheikh's brother asked the High Court to exhume him for a second post-mortem, alleging custodial torture. The state says the first was filmed and police fired in self-defence. Order reserved.",
+   "src": [
+    [
+     "The Pioneer (PTI)",
+     "https://dailypioneer.com/india/rubel-sheikh-second-post-mortem-calcutta-high-court"
+    ],
+    [
+     "The Observer Post",
+     "https://theobserverpost.com/calcutta-hc-reserves-order-on-plea-seeking-second-post-mortem-of-rubel-sheikh/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-24/calcutta-high-court.webp",
+    "alt": "A red and cream Gothic-style court building with a central tower, a statue and gardens in front, under a cloudy sky.",
+    "caption": "The Calcutta High Court in Kolkata, in 2018. File photo; the court heard the Rubel Sheikh plea on 27 Dec.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_Calcutta_High_Court_02.jpg",
+    "kind": "file",
+    "year": "2018",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Dokania Grazing Reserve, Hajo, Kamrup district, Assam",
+   "short": "Hajo",
+   "lon": 91.53,
+   "lat": 26.245,
+   "rights": [
+    "Housing",
+    "Land & livelihood"
+   ],
+   "sev": "grey",
+   "fig": "500–1,150",
+   "figcap": "families affected",
+   "headline": "Assam begins eviction on 8,000 bighas in Hajo",
+   "text": "Assam began clearing about 8,000 bighas of the Dokania grazing reserve on 27 Dec with 500+ police; estimates of families affected range from 500 to 1,150. Officials say patta holders are exempt.",
+   "src": [
+    [
+     "The Hans India (PTI)",
+     "https://www.thehansindia.com/news/national/massive-eviction-drive-launched-in-assams-hajo-to-clear-8000-bighas-of-encroachment-1156446"
+    ],
+    [
+     "Sentinel Assam",
+     "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-to-evict-8000-bighas-at-dokaniya-grazing-reserve-in-hajo-on-december-2728"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-28/hajo-sunset.webp",
+    "alt": "Palm trees in silhouette against an orange sunset, reflected in a pond under a cloudy blue sky.",
+    "caption": "Sunset over a pond in Hajo, Kamrup district, in 2020. File photo of the area where the eviction drive began on 27 Dec.",
+    "credit": "PrabalJeetBhagawati / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Hajo.jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "cropped"
+   },
+   "n": 2
+  },
+  {
+   "region": "world",
+   "place": "Deir al-Balah, Gaza City, Jabalia and Khan Younis, Gaza Strip",
+   "short": "Gaza",
+   "lon": 34.35,
+   "lat": 31.418,
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Children"
+   ],
+   "sev": "orange",
+   "fig": "4–5",
+   "figcap": "killed, incl. a girl",
+   "headline": "Israeli fire kills 4–5 in Gaza, including girl",
+   "text": "Israeli fire and drone strikes killed 4–5 Palestinians on 27 Dec, including a girl east of Deir al-Balah, Gaza's civil defence and medics say. Israel's army said it was checking the reports.",
+   "src": [
+    [
+     "Arab News (AFP)",
+     "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962"
+    ],
+    [
+     "Anadolu",
+     "https://www.aa.com.tr/en/world/israeli-fire-kills-5-palestinians-in-gaza-amid-renewed-ceasefire-violations/4172283"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-21/deir-al-balah.webp",
+    "alt": "Palm groves and green fields with low houses, and more buildings on the horizon.",
+    "caption": "Deir al-Balah, central Gaza, in 2008. File photo; a girl was killed east of the town on 27 Dec, the civil defence says.",
+    "credit": "شنكوتي / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deir_al-Balah.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "cropped"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Donetsk, Kharkiv, Kyiv, Mykolaiv and other regions, Ukraine",
+   "short": "Ukraine",
+   "lon": 36.23,
+   "lat": 49.99,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "12",
+   "figcap": "killed in a day",
+   "headline": "Russian strikes kill 12 across Ukraine",
+   "text": "Russian attacks killed 12 people across Ukraine on 27 Dec, four each in Donetsk and Kharkiv regions and a pregnant woman in Mykolaiv, officials said. No Russian comment was reported.",
+   "src": [
+    [
+     "PBS NewsHour (AP)",
+     "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-12/zaporizhzhia-trolleybus.webp",
+    "alt": "A white articulated trolleybus marked as municipal transport drives along a sunny avenue under overhead wires.",
+    "caption": "A municipal trolleybus on Soborny Avenue, Zaporizhzhia, in 2026. File photo; one person was killed in the region on 27 Dec.",
+    "credit": "Wlados1991 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Van_Hool_AG_300T_(%E2%84%96_123).jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Protidin Khobor office, Dholaipar, Dhaka, Bangladesh",
+   "short": "Dhaka",
+   "lon": 90.432,
+   "lat": 23.705,
+   "rights": [
+    "Press freedom",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "8",
+   "figcap": "journalists detained",
+   "headline": "Police detain eight journalists in Dhaka newsroom raid",
+   "text": "Police detained 16 people, eight of them journalists, at the Protidin Khobor office on 26 Dec. Police allege banned Awami League activists met there to plot; journalists to be freed on bonds.",
+   "src": [
+    [
+     "Prothom Alo",
+     "https://en.prothomalo.com/bangladesh/city/t56n7oen6z"
+    ],
+    [
+     "bdnews24",
+     "https://bdnews24.com/media-en/ax0k85r5os"
+    ]
+   ],
+   "n": 5
+  }
+ ]
+}

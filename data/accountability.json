@@ -1753,8 +1753,8 @@
    "date": "2026-12-25",
    "power": "Police",
    "head": "Accused shot dead in police custody; family alleges staged killing",
-   "text": "Truck driver Rubel Sheikh, held after a school-van crash, was shot dead in police custody on 25 Dec. His family alleges the shooting was staged and has asked the Calcutta High Court for an FIR against police and an independent probe.",
-   "official": "Police say he snatched a revolver and fired; the Nadia SP called it self-defence and police registered a case. No officer has been reported suspended.",
+   "text": "Truck driver Rubel Sheikh, held after a school-van crash, was shot dead in police custody on 25 Dec. His family alleges a staged killing and torture; his brother seeks exhumation and a second post-mortem.",
+   "official": "Police say he snatched a revolver and fired; the Nadia SP called it self-defence. The state told the High Court the first post-mortem was filmed with relatives present. No officer has been reported suspended.",
    "steps": [
     {
      "step": "Police case registered",
@@ -1767,6 +1767,12 @@
      "status": "done",
      "date": "2026-12-26",
      "note": "hearing 28 Dec"
+    },
+    {
+     "step": "Second post-mortem plea heard",
+     "status": "done",
+     "date": "2026-12-27",
+     "note": "High Court reserved its order"
     },
     {
      "step": "Independent probe",
@@ -1785,9 +1791,13 @@
     [
      "State Mirror",
      "https://statemirror.com/india/rubel-sheikh-custodial-death-police-encounter-nadia-school-van-accident-calcutta-high-court-family-allegation-top-updates-180109"
+    ],
+    [
+     "The Pioneer (PTI)",
+     "https://dailypioneer.com/india/rubel-sheikh-second-post-mortem-calcutta-high-court"
     ]
    ],
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "chhota-udepur-remand-death",
