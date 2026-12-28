@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Ukraine",
+   "12 killed in a day of strikes"
+  ],
+  [
+   "Gaza",
+   "4–5 killed, including a girl"
+  ],
+  [
+   "Hajo, Assam",
+   "Eviction on 8,000 bighas begins"
+  ],
+  [
+   "Dhaka, Bangladesh",
+   "8 journalists held in newsroom raid"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 4,
+   "label": "Civilian harm",
+   "fig": "12",
+   "figlab": "killed in one day",
+   "place": "Ukraine",
+   "head": "Strikes across six regions",
+   "bullets": [
+    "Four killed each in Donetsk and Kharkiv regions.",
+    "A pregnant woman killed in Mykolaiv.",
+    "No Russian comment was reported."
+   ],
+   "src": "PBS NewsHour (AP)"
+  },
+  {
+   "n": 3,
+   "label": "Palestine",
+   "fig": "4–5",
+   "figlab": "killed, incl. a girl",
+   "place": "Gaza",
+   "head": "Deaths under the ceasefire",
+   "bullets": [
+    "Girl shot east of Deir al-Balah, civil defence says.",
+    "1,800+ killed since the Oct 2025 ceasefire (AFP tally).",
+    "Israel's army said it was checking the reports."
+   ],
+   "src": "Arab News (AFP) · Anadolu"
+  },
+  {
+   "n": 2,
+   "label": "Land & housing",
+   "fig": "500–1,150",
+   "figlab": "families affected",
+   "place": "Hajo, Assam",
+   "head": "Grazing-reserve eviction begins",
+   "bullets": [
+    "About 8,000 bighas to be cleared; 500+ police deployed.",
+    "Estimates of families differ: 500 to 1,150.",
+    "Officials: patta holders exempt; drive peaceful so far."
+   ],
+   "src": "The Hans India (PTI) · Sentinel Assam"
+  },
+  {
+   "n": 5,
+   "label": "Press freedom",
+   "fig": "8",
+   "figlab": "journalists detained",
+   "place": "Dhaka, Bangladesh",
+   "head": "Police raid a newsroom",
+   "bullets": [
+    "16 held at the Protidin Khobor office on 26 Dec.",
+    "Eight others to be formally arrested.",
+    "Police: banned Awami League activists met to plot; journalists to be freed on bonds."
+   ],
+   "src": "Prothom Alo · bdnews24"
+  }
+ ]
+}
