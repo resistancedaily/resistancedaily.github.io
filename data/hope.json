@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2621,6 +2621,32 @@
     "year": "2013",
     "changes": "resized"
    }
+  },
+  {
+   "id": "kolathur-homes-stay",
+   "date": "2026-12-24",
+   "edition": "2026-12-29#4",
+   "kind": "Courts",
+   "rights": [
+    "Housing"
+   ],
+   "place": "Kolathur, Chennai, Tamil Nadu",
+   "fig": "245",
+   "figcap": "homes spared for now",
+   "headline": "Supreme Court halts removal of 245 Chennai homes",
+   "text": "The Supreme Court stayed a High Court order to remove about 245 Kolathur houses by 4 Jan and barred coercive action. It is an interim order; the case returns in January.",
+   "slide_head": "Kolathur homes: stay",
+   "slide": "Supreme Court pauses removal of 245 Chennai homes",
+   "src": [
+    [
+     "LawBeat",
+     "https://lawbeat.in/top-stories/supreme-court-stays-removal-of-245-houses-in-chennais-kolathur-bars-coercive-action-against-residents-1665107"
+    ],
+    [
+     "The News Minute",
+     "https://thenewsminute.com/tamil-nadu/supreme-court-stays-hc-order-to-demolish-245-houses-in-chennais-kolathur"
+    ]
+   ]
   }
  ]
 }

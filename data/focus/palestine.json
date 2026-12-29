@@ -4,8 +4,8 @@
  "title": "Palestine: Gaza and the West Bank",
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza deaths, record West Bank settler attacks",
- "dek": "OCHA counts 2,650+ settler attacks in 2026, a 20-year high; Israel's West Bank commander told the High Court he is \"ashamed\" of failing to curb them.",
- "updated": "2026-12-25",
+ "dek": "Gaza's health ministry says 75,000 have been killed since Oct 2023, 1,849 since the ceasefire; OCHA counts 2,650+ West Bank settler attacks in 2026, a 20-year high.",
+ "updated": "2026-12-29",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -112,19 +112,19 @@
  ],
  "figs": [
   {
-   "fig": "1,833",
+   "fig": "1,849",
    "figcap": "killed since the Oct 2025 ceasefire, Gaza health ministry",
    "src": [
-    "Al Jazeera",
-    "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    "Asharq Al-Awsat (AFP)",
+    "https://english.aawsat.com/arab-world/5357860-gaza-war-death-toll-reaches-75000-says-health-ministry"
    ]
   },
   {
-   "fig": "74,893",
+   "fig": "75,000",
    "figcap": "killed since Oct 2023, Gaza health ministry",
    "src": [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    "Asharq Al-Awsat (AFP)",
+    "https://english.aawsat.com/arab-world/5357860-gaza-war-death-toll-reaches-75000-says-health-ministry"
    ]
   },
   {
@@ -896,6 +896,20 @@
      "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
     ]
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Gaza's health ministry said on 28 December that the toll since October 2023 had reached 75,000, after health worker Anwar Abu Rayala was shot in northern Gaza; at least 1,849 have been killed since the October 2025 ceasefire. A woman was also shot dead in Khan Younis. Israel's army said troops fired at a suspect who crossed the Yellow Line and that it was reviewing the incident, and was \"checking\" the second death. Main generators stopped at Al-Aqsa Martyrs Hospital and Nasser Medical Complex; the ministry asked for generators, parts and oil to be let in.",
+   "src": [
+    [
+     "Asharq Al-Awsat (AFP)",
+     "https://english.aawsat.com/arab-world/5357860-gaza-war-death-toll-reaches-75000-says-health-ministry"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    ]
+   ]
   }
  ],
  "official": {
@@ -1034,11 +1048,12 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-29"
  ],
  "whats_new": {
-  "date": "2026-12-24",
-  "text": "OCHA: 2,650+ settler attacks in 2026, a 20-year high. Israel's West Bank commander told the High Court \"I am ashamed\" over Jalud. Israel says it will act decisively."
+  "date": "2026-12-28",
+  "text": "Gaza's health ministry says the toll has reached 75,000, 1,849 since the ceasefire. Generators failed at two hospitals. Israel's army says it is reviewing the latest deaths."
  },
  "instagram": {
   "hashtags": [

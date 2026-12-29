@@ -1,0 +1,78 @@
+{
+ "cover": [
+  [
+   "Kamjong, Manipur",
+   "Gunmen kill seven Naga men"
+  ],
+  [
+   "Kalna Bridge, Bangladesh",
+   "Killed as forces block march"
+  ],
+  [
+   "Gaza",
+   "Killed since Oct 2023, ministry says"
+  ],
+  [
+   "Ukraine",
+   "Killed in strikes; Kyiv loses power"
+  ]
+ ],
+ "stories": [
+  {
+   "n": 1,
+   "label": "Manipur",
+   "fig": "7",
+   "figlab": "killed",
+   "place": "Kamjong, Manipur",
+   "head": "Vehicles fired on near Chahong Khunou",
+   "bullets": [
+    "Dead include civil society leaders and village guards.",
+    "1–2 injured; no group has claimed it.",
+    "Police: a manhunt for the attackers is on."
+   ],
+   "src": "ETV Bharat (PTI) · Xinhua"
+  },
+  {
+   "n": 5,
+   "label": "Life & safety",
+   "fig": "7–8",
+   "figlab": "killed at the bridge",
+   "place": "Kalna Bridge, Bangladesh",
+   "head": "Gunfire as forces stop Awami League supporters",
+   "bullets": [
+    "17 died across 15 districts on 28 Dec, bdnews24 says.",
+    "Relatives say security forces opened fire.",
+    "Home minister: activists fired on police and BGB first."
+   ],
+   "src": "bdnews24 · Prothom Alo · TBS News"
+  },
+  {
+   "n": 6,
+   "label": "Palestine",
+   "fig": "75,000",
+   "figlab": "killed since Oct 2023",
+   "place": "Gaza",
+   "head": "Toll passes a grim mark",
+   "bullets": [
+    "1,849 killed since the Oct 2025 ceasefire, ministry data show.",
+    "Main generators stopped at two southern hospitals.",
+    "Israel's army says it is reviewing the latest deaths."
+   ],
+   "src": "Asharq Al-Awsat (AFP) · Al Jazeera"
+  },
+  {
+   "n": 7,
+   "label": "Civilian harm",
+   "fig": "8",
+   "figlab": "killed on 28 Dec",
+   "place": "Ukraine",
+   "head": "Strikes before a holiday truce",
+   "bullets": [
+    "Three killed in a Zaporizhzhia house, four in Barvinkove.",
+    "Power cut in Kyiv and the region.",
+    "Russia reported downing 198 Ukrainian drones."
+   ],
+   "src": "PBS NewsHour (AP) · Kyiv Independent"
+  }
+ ]
+}
