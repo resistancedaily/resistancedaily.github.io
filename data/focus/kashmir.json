@@ -4,7 +4,7 @@
  "title": "Preventive detention in Jammu & Kashmir: what the courts are finding",
  "seo_title": "Jammu & Kashmir PSA detentions quashed by High Court, 2026",
  "dek": "A Baramulla court acquitted two men after six years in jail under the UAPA, finding police evidence unreliable; the High Court keeps quashing PSA detentions. The administration cites \"established peace\".",
- "updated": "2026-12-06",
+ "updated": "2026-12-30",
  "published": "2026-11-02",
  "rights": [
   "Due process",
@@ -344,6 +344,20 @@
      "https://kashmirobserver.net/2026/12/05/jk-hc-quashes-psa-detention-order-2/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "text": "The High Court quashed the Public Safety Act detention of Showkat Ahmad Dar of Murran, Pulwama, ordered in May 2025, holding that incidents from 2018 were too remote and other allegations 'bald, vague and without specification', and ordered his release. The same day it quashed the preventive detention of an Udhampur man under the PIT-NDPS Act because the authorities could not explain a delay of about 15 months. No government response was reported.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-high-court-quashes-pulwama-youth-detention-under-psa-as-cm-omar-abdullahs-lawyer-sons-plea-violation-of-liberty/article71869676.ece"
+    ],
+    [
+     "Daily Excelsior",
+     "https://www.dailyexcelsior.com/hc-quashes-preventive-detention-order"
+    ]
+   ]
   }
  ],
  "official": {
@@ -414,8 +428,8 @@
   ]
  },
  "whats_new": {
-  "date": "2026-12-06",
-  "text": "J&K High Court quashed a Srinagar man's June PSA detention, citing vague grounds and intelligence reports missing from the record, and ordered his release. No official response was reported."
+  "date": "2026-12-30",
+  "text": "On 29 Dec the High Court quashed a Pulwama man's PSA detention, finding 2018 grounds too remote, and an Udhampur man's delayed detention. Both were ordered released; no government response was reported."
  },
  "editions": [
   "2026-10-31",
@@ -424,7 +438,8 @@
   "2026-11-10",
   "2026-11-15",
   "2026-11-16",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-30"
  ],
  "instagram": {
   "hashtags": [

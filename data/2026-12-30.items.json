@@ -1,0 +1,48 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 94.3,
+   "lat": 24.86,
+   "sev": "grey",
+   "label": "Kamjong"
+  },
+  {
+   "n": 2,
+   "lon": 74.92,
+   "lat": 33.87,
+   "sev": "grey",
+   "label": "Pulwama"
+  }
+ ],
+ "world": [
+  {
+   "n": 3,
+   "lon": 35.77,
+   "lat": 13.52,
+   "sev": "grey",
+   "label": "Gedaref"
+  },
+  {
+   "n": 4,
+   "lon": 89.63,
+   "lat": 23.08,
+   "sev": "orange",
+   "label": "Kalna Bridge"
+  },
+  {
+   "n": 5,
+   "lon": 35.14,
+   "lat": 47.84,
+   "sev": "orange",
+   "label": "Zaporizhzhia"
+  },
+  {
+   "n": 6,
+   "lon": 69.17,
+   "lat": 34.53,
+   "sev": "grey",
+   "label": "Kabul"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2645,6 +2645,36 @@
     [
      "The News Minute",
      "https://thenewsminute.com/tamil-nadu/supreme-court-stays-hc-order-to-demolish-245-houses-in-chennais-kolathur"
+    ]
+   ]
+  },
+  {
+   "id": "pulwama-psa-quashed",
+   "date": "2026-12-29",
+   "edition": "2026-12-30#2",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Jammu and Kashmir High Court",
+   "fig": "2",
+   "figcap": "detentions quashed",
+   "headline": "J&K High Court quashes two preventive detentions",
+   "text": "The High Court quashed a Pulwama man's PSA detention over 2018 grounds and an Udhampur man's delayed detention, ordering both released. No government response was reported.",
+   "slide_head": "Kashmir: 2 detainees freed",
+   "slide": "Court quashes two preventive detention orders",
+   "link": [
+    "Kashmir Focus",
+    "focus/kashmir.html"
+   ],
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-high-court-quashes-pulwama-youth-detention-under-psa-as-cm-omar-abdullahs-lawyer-sons-plea-violation-of-liberty/article71869676.ece"
+    ],
+    [
+     "Daily Excelsior",
+     "https://www.dailyexcelsior.com/hc-quashes-preventive-detention-order"
     ]
    ]
   }

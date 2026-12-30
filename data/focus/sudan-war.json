@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A drone hit a Blue Nile displacement camp on 25 Dec, killing three; in Gedaref, homes were burned and 4,975 fled Gallabat in a day.",
- "updated": "2026-12-27",
+ "dek": "IOM says 3,550 fled Gedaref's Basunda and Doka on 26–27 Dec; the UN chief urged an immediate end to cross-border attacks.",
+ "updated": "2026-12-30",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -949,6 +949,20 @@
      "https://aa.com.tr/en/africa/nearly-5-000-flee-sudanese-town-on-ethiopian-border-in-1-day-un/4172022"
     ]
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "IOM's field teams recorded 3,550 more people displaced in Gedaref state in two days: about 2,550 from Basunda town and nearby villages on 26 December and about 1,000 from Doka and nearby villages on 27 December, bringing displacement from Basunda since 5 December to 8,300. The army said it repelled an RSF attack in the Gallabat area and the RSF claimed control of it; Ethiopia said its territory would not be used as a launchpad. On 28 December the UN Secretary-General called for an immediate halt to hostilities and cross-border attacks into Gedaref, and the UN humanitarian coordinator said the state's 55,000 refugees and 150,000 displaced people are at risk.",
+   "src": [
+    [
+     "Anadolu Agency",
+     "https://aa.com.tr/en/africa/over-3-500-displaced-in-eastern-sudan-in-2-days-amid-worsening-insecurity-un/4173962"
+    ],
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/uns-guterres-concerned-about-escalation-of-fighting-in-sudans-gedaref"
+    ]
+   ]
   }
  ],
  "official": {
@@ -1082,7 +1096,8 @@
   "2026-12-22",
   "2026-12-24",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-30"
  ],
  "instagram": {
   "caption": "",
@@ -1099,8 +1114,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-27",
-  "text": "A drone hit a displacement camp in Blue Nile on 25 Dec, killing three. In Gedaref, witnesses say RSF fighters burned homes in Kunaina; IOM says 4,975 fled Gallabat in a day. The RSF has not commented on the camp strike."
+  "date": "2026-12-30",
+  "text": "IOM says 3,550 people fled Basunda and Doka in Gedaref on 26–27 Dec. The UN chief urged an end to cross-border attacks; the army says it repelled the RSF, which claims Gallabat."
  },
  "summary": [
   {

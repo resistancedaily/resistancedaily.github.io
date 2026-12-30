@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-30",
+ "date_long": "Wed 30 Dec 2026",
+ "date_short": "Wed 30 Dec",
+ "window": "Tue 09:00 → Wed 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Defend press freedom",
+   "CPJ · RSF · IFJ track and support detained journalists"
+  ],
+  [
+   "Support aid",
+   "UNHCR · ICRC · MSF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-30",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan's war",
+   "title": "Sudan's long war",
+   "dek": "IOM says 3,550 fled Gedaref's Basunda and Doka in two days; the UN chief urged an end to cross-border attacks.",
+   "src": "images/2026-12-26/gedaref-city.webp",
+   "alt": "Low rooftops and trees of a town under a blue sky with white clouds, with a few taller buildings in the distance.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Kamjong district, Manipur (notices to the state government in Imphal)",
+   "short": "Kamjong",
+   "lon": 94.3,
+   "lat": 24.86,
+   "thread": "manipur",
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "grey",
+   "fig": "7",
+   "figcap": "killed",
+   "headline": "NHRC seeks report on Kamjong killings",
+   "text": "The NHRC took suo motu notice of the 28 Dec attack that killed seven Naga men and gave Manipur's chief secretary and police chief two weeks to report. Police say a case is registered.",
+   "src": [
+    [
+     "Northeast Now",
+     "https://nenow.in/north-east-news/manipur/manipur-nhrc-seeks-report-from-state-government-over-kamjong-ambush.html"
+    ],
+    [
+     "Northeast Now (Tangkhul leaders' demand)",
+     "https://nenow.in/north-east-news/manipur/manipur-tangkhul-naga-leaders-demand-independent-probe-into-kamjong-ambush-that-killed-seven.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-10-24/imphal-kangla-gate.webp",
+    "alt": "An ornate wooden gateway with a sign reading Kangla and a welcome banner, behind an iron gate, with trees around it.",
+    "caption": "The western gate of Kangla Fort in central Imphal. File photo of the state capital; the NHRC asked Manipur's government for reports on the Kamjong killings on 29 Dec.",
+    "credit": "Dirklaureyssens / Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kangla_gate_imphal.JPG",
+    "kind": "file",
+    "year": "2007",
+    "changes": "cropped"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Jammu and Kashmir High Court (cases from Murran, Pulwama, and Udhampur)",
+   "short": "Pulwama",
+   "lon": 74.92,
+   "lat": 33.87,
+   "thread": "kashmir",
+   "upheld": true,
+   "rights": [
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "2",
+   "figcap": "detentions quashed",
+   "headline": "J&K High Court quashes two preventive detentions",
+   "text": "On 29 Dec the High Court quashed a Pulwama man's PSA detention, finding 2018 grounds too remote, and an Udhampur man's detention after a 15-month delay. Both were ordered released; no government response was reported.",
+   "src": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-high-court-quashes-pulwama-youth-detention-under-psa-as-cm-omar-abdullahs-lawyer-sons-plea-violation-of-liberty/article71869676.ece"
+    ],
+    [
+     "Daily Excelsior",
+     "https://www.dailyexcelsior.com/hc-quashes-preventive-detention-order"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-07/srinagar-jama-masjid.webp",
+    "alt": "A large brick mosque with a tiered wooden spire behind a lawn, flower beds and a tree trunk.",
+    "caption": "Jama Masjid in Srinagar's old city, in 2014. File photo of the region; the High Court quashed two preventive detentions on 29 Dec.",
+    "credit": "Mike Prince / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid,_Srinagar_(14363005587).jpg",
+    "kind": "file",
+    "year": "2014",
+    "changes": "resized"
+   },
+   "n": 2,
+   "focus": "kashmir"
+  },
+  {
+   "region": "world",
+   "place": "Basunda and Doka, Gedaref state, Sudan",
+   "short": "Gedaref",
+   "lon": 35.77,
+   "lat": 13.52,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Displacement"
+   ],
+   "sev": "grey",
+   "fig": "3,550",
+   "figcap": "fled in 2 days",
+   "headline": "3,550 flee Gedaref fighting; UN urges halt",
+   "text": "IOM says 3,550 people fled Basunda and Doka on 26–27 Dec. The UN chief urged an end to cross-border attacks; the army says it repelled the RSF, which claims Gallabat.",
+   "src": [
+    [
+     "Anadolu Agency",
+     "https://aa.com.tr/en/africa/over-3-500-displaced-in-eastern-sudan-in-2-days-amid-worsening-insecurity-un/4173962"
+    ],
+    [
+     "Radio Tamazuj",
+     "https://www.radiotamazuj.org/en/news/article/uns-guterres-concerned-about-escalation-of-fighting-in-sudans-gedaref"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Radio Tamazuj (Arabic)",
+     "https://www.radiotamazuj.org/ar/news/article/%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%8A%D8%B9%D8%B1%D8%A8-%D8%B9%D9%86-%D9%82%D9%84%D9%82%D9%87-%D8%A5%D8%B2%D8%A7%D8%A1-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%82%D8%AA%D8%A7%D9%84"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-26/gedaref-city.webp",
+    "alt": "Low rooftops and trees of a town under a blue sky with white clouds, with a few taller buildings in the distance.",
+    "caption": "Gedaref city, eastern Sudan, in 2016. File photo; IOM says 3,550 people fled Basunda and Doka in Gedaref state on 26–27 Dec.",
+    "credit": "Mussapedia / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cityscape.gedarif.jpg",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Kalna Bridge, Gopalganj–Narail, Bangladesh",
+   "short": "Kalna Bridge",
+   "lon": 89.63,
+   "lat": 23.08,
+   "rights": [
+    "Life & safety",
+    "Assembly"
+   ],
+   "sev": "orange",
+   "fig": "10",
+   "figcap": "killed",
+   "headline": "Kalna Bridge death toll rises to 10",
+   "text": "Two more injured people died on 29 Dec, one aged 16, raising the toll from the 28 Dec clashes to 10; 76 remain in hospital with gunshot wounds. Official accounts have not been made public.",
+   "src": [
+    [
+     "bdnews24",
+     "https://bdnews24.com/bangladesh/m67ld3snac"
+    ],
+    [
+     "Ajker Patrika (Bangla)",
+     "https://www.ajkerpatrika.com/bangladesh/narail/ajpi1plh8x4za"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "Ajker Patrika",
+     "https://www.ajkerpatrika.com/bangladesh/narail/ajpi1plh8x4za"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-29/madhumati-river.webp",
+    "alt": "A man in a wooden boat sets a fishing net on a wide, calm river, with a tree-lined bank behind.",
+    "caption": "A fisherman on the Madhumati River in Faridpur district, in 2021. File photo of the river that Kalna Bridge crosses downstream; the toll from the 28 Dec clashes rose to 10.",
+    "credit": "Asm Dip / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fisherman_in_Madhumati_river,_Bangladesh.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Zaporizhzhia, Ukraine",
+   "short": "Zaporizhzhia",
+   "lon": 35.14,
+   "lat": 47.84,
+   "rights": [
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "3–5",
+   "figcap": "killed",
+   "headline": "Russian strikes kill 3–5 in Zaporizhzhia",
+   "text": "Strikes on Zaporizhzhia on 29 Dec killed at least five, two of them in a dormitory, the governor said; police counted three dead. No Russian comment was reported.",
+   "src": [
+    [
+     "France 24",
+     "https://france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+    ],
+    [
+     "Ukrinform",
+     "https://www.ukrinform.net/rubric-ato/4200046-russian-strike-on-zaporizhzhia-dormitory-kills-one-injures-nine.html"
+    ]
+   ],
+   "local": [
+    [
+     "uk",
+     "Slovo i Dilo",
+     "https://www.slovoidilo.ua/2026/12/30/novyna/suspilstvo/ataka-hurtozhytok-zaporizhzhi-poshukovi-roboty-zaversheno-kilkist-zhertv-zrosla"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-12/zaporizhzhia-trolleybus.webp",
+    "alt": "A white articulated trolleybus marked as municipal transport drives along a sunny avenue under overhead wires.",
+    "caption": "A municipal trolleybus on Soborny Avenue, Zaporizhzhia, in 2026. File photo of the city, where strikes killed 3–5 people on 29 Dec.",
+    "credit": "Wlados1991 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Van_Hool_AG_300T_(%E2%84%96_123).jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Kabul, Afghanistan (report covers 16 provinces)",
+   "short": "Kabul",
+   "lon": 69.17,
+   "lat": 34.53,
+   "rights": [
+    "Press freedom"
+   ],
+   "sev": "grey",
+   "fig": "82",
+   "figcap": "journalists arrested",
+   "headline": "82 journalists arrested in Afghanistan in 2026",
+   "text": "The Afghanistan Journalists Center counted 82 journalists and media workers arrested this year and at least 14 outlets closed. The Taliban information ministry blames the sector's growth and unqualified managers.",
+   "src": [
+    [
+     "Amu TV",
+     "https://amu.tv/260070"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-30/kabul-skyline.webp",
+    "alt": "A dense city of low brown buildings at the foot of a bare hill, with a sky-blue mosque dome and a minaret near the centre.",
+    "caption": "Central Kabul, with the blue dome of Pul-i-Khishti Mosque, before 2007. File photo; a press-freedom group counted 82 journalists arrested in Afghanistan in 2026.",
+    "credit": "Casimiri / Wikimedia Commons",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Kabul_City.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Kabul_City.JPG",
+    "kind": "file",
+    "year": "2007",
+    "changes": "resized"
+   },
+   "n": 6
+  }
+ ]
+}
