@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Kalna Bridge, Bangladesh", "Toll from clashes rises to 10"],
+  ["Gedaref, Sudan", "Fled fighting in two days, IOM says"],
+  ["Kamjong, Manipur", "NHRC seeks report on killings"],
+  ["Jammu and Kashmir", "High Court quashes two detentions"]
+ ],
+ "stories": [
+  {"n": 4, "label": "Life & safety", "fig": "10", "figlab": "killed", "place": "Kalna Bridge, Bangladesh",
+   "head": "Two more die after the 28 Dec clashes",
+   "bullets": ["One of the two who died on 29 Dec was 16.", "76 remain in hospital with gunshot wounds.", "Official accounts have not been made public."],
+   "src": "bdnews24 · Ajker Patrika"},
+  {"n": 3, "label": "Sudan's war", "fig": "3,550", "figlab": "fled in two days", "place": "Gedaref, Sudan",
+   "head": "Families flee Basunda and Doka",
+   "bullets": ["IOM counts 8,300 displaced from Basunda since 5 Dec.", "UN chief urges an end to cross-border attacks.", "Army says it repelled the RSF; the RSF claims Gallabat."],
+   "src": "Anadolu Agency · Radio Tamazuj"},
+  {"n": 1, "label": "Manipur", "fig": "7", "figlab": "Naga men killed", "place": "Kamjong, Manipur",
+   "head": "Rights commission steps in",
+   "bullets": ["NHRC gives state two weeks to report.", "Tangkhul leaders seek an independent probe.", "Police: a case is registered; no arrests reported."],
+   "src": "Northeast Now"},
+  {"n": 2, "label": "Kashmir detentions", "fig": "2", "figlab": "detentions quashed", "place": "Jammu and Kashmir",
+   "head": "Court orders two men released",
+   "bullets": ["Pulwama PSA order relied on 2018 grounds.", "Udhampur order came after a 15-month delay.", "No government response was reported."],
+   "src": "The Hindu · Daily Excelsior"}
+ ]
+}
