@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "figures": [
   {
    "fig": "170",
@@ -375,7 +375,7 @@
      "https://thesouthfirst.com/telangana/police-register-case-against-nalgonda-congress-leader-for-assaulting-dalit-woman/"
     ]
    ],
-   "checked": "2026-11-03"
+   "checked": "2026-12-31"
   },
   {
    "id": "ranchi-well",
@@ -1754,7 +1754,7 @@
    "power": "Police",
    "head": "Accused shot dead in police custody; family alleges staged killing",
    "text": "Truck driver Rubel Sheikh, held after a school-van crash, was shot dead in police custody on 25 Dec. His family alleges a staged killing and torture; his brother seeks exhumation and a second post-mortem.",
-   "official": "Police say he snatched a revolver and fired; the Nadia SP called it self-defence. The state told the High Court the first post-mortem was filmed with relatives present. No officer has been reported suspended.",
+   "official": "Police say he snatched a revolver and fired; the Nadia SP called it self-defence. The state told the High Court it followed the rules. No officer has been reported suspended.",
    "steps": [
     {
      "step": "Police case registered",
@@ -1781,6 +1781,12 @@
      "note": "first report due sealed by 30 Dec"
     },
     {
+     "step": "Independent medical board ordered",
+     "status": "done",
+     "date": "2026-12-30",
+     "note": "report due 4 Jan"
+    },
+    {
      "step": "Independent probe",
      "status": "open"
     },
@@ -1805,9 +1811,17 @@
     [
      "Bar & Bench",
      "https://www.barandbench.com/news/truck-driver-encounter-killing-calcutta-high-court-stays-single-judge-order-will-examine-plea-for-fresh-post-mortem"
+    ],
+    [
+     "NationPress (30 Dec order)",
+     "https://www.nationpress.com/national/hc-demands-encounter-footage-in-rubel-sheikh-case"
+    ],
+    [
+     "Dainik Statesman (Bengali)",
+     "https://www.dainikstatesmannews.com/kolkata/high-court-raises-questions-regarding-the-post-mortem-of-rubel-sheikh-seeks-a-report-by-january-4/209810"
     ]
    ],
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "id": "chhota-udepur-remand-death",

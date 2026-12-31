@@ -5,7 +5,7 @@
  "short": "Gaza & West Bank",
  "seo_title": "Palestine: Gaza deaths, record West Bank settler attacks",
  "dek": "Gaza's health ministry says 75,000 have been killed since Oct 2023, 1,849 since the ceasefire; OCHA counts 2,650+ West Bank settler attacks in 2026, a 20-year high.",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "published": "2026-11-09",
  "rights": [
   "Life & safety",
@@ -910,6 +910,20 @@
      "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
     ]
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "text": "On the evening of 30 December, medical sources told WAFA that an Israeli helicopter strike on a house in Bureij refugee camp, central Gaza, killed two people and injured nine. Gaza health authorities said the toll since October 2023 had reached 75,004 killed and 176,817 wounded. No Israeli military comment on the strike was reported.",
+   "src": [
+    [
+     "WAFA",
+     "https://english.wafa.ps/Pages/Details/178268"
+    ],
+    [
+     "PBC (Arabic)",
+     "https://www.pbc.ps/65s76/"
+    ]
+   ]
   }
  ],
  "official": {
@@ -1049,11 +1063,12 @@
   "2026-12-20",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-31"
  ],
  "whats_new": {
-  "date": "2026-12-28",
-  "text": "Gaza's health ministry says the toll has reached 75,000, 1,849 since the ceasefire. Generators failed at two hospitals. Israel's army says it is reviewing the latest deaths."
+  "date": "2026-12-30",
+  "text": "A helicopter strike on a Bureij house killed two and injured nine, medical sources told WAFA; Gaza's toll reached 75,004. No Israeli comment was reported."
  },
  "instagram": {
   "hashtags": [

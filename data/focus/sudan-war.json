@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "IOM says 3,550 fled Gedaref's Basunda and Doka on 26–27 Dec; the UN chief urged an immediate end to cross-border attacks.",
- "updated": "2026-12-30",
+ "dek": "A drone strike on a Gedaref hotel killed Al Jazeera cameraman Al-Tayeb Hassan, amid drone attacks on Gedaref and Sennar.",
+ "updated": "2026-12-31",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -963,10 +963,32 @@
      "https://www.radiotamazuj.org/en/news/article/uns-guterres-concerned-about-escalation-of-fighting-in-sudans-gedaref"
     ]
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Before dawn on 30 December, drones attacked Gedaref city and the Wad Zayed airport at El Showak; eyewitnesses told Radio Dabanga more than 10 drones targeted Gedaref, and residents of Sennar reported drone attacks near Singa. No casualties were immediately reported, and neither the army nor the RSF commented. A drone later hit the Al-Rabwa Hotel in Gedaref, killing Al Jazeera cameraman Al-Tayeb Hassan; a security source told AFP several guests were wounded. No side has claimed the hotel strike, and who launched it has not been independently confirmed. Gedaref state's spokesperson said drone attacks on civilians aimed to force people from their homes.",
+   "src": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck"
+    ],
+    [
+     "The National",
+     "https://www.thenationalnews.com/news/mena/2026/12/30/rsf-steps-up-offensive-with-drone-attacks-in-eastern-and-southern-sudan/"
+    ],
+    [
+     "Arab News",
+     "https://www.arabnews.com/media/al-jazeera-says-cameraman-al-tayeb-hassan-killed-in-sudan-hotel-strike-3018362"
+    ],
+    [
+     "France 24 (AFP)",
+     "https://france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
+    ]
+   ]
   }
  ],
  "official": {
-  "text": "Army chief Abdel Fattah al-Burhan rejects negotiations and says the “military option” will continue until the RSF is removed from Sudan. The RSF has repeatedly denied widespread killings in Darfur; its leader, Mohamed Hamdan Dagalo, has acknowledged abuses by his fighters but disputed their scale, and the RSF and its allies have formed a parallel government in areas they hold. The RSF did not respond to AP's request for comment on the UN's El Fasher findings. Asked about the Centre for Information Resilience's findings on sexual violence, neither the RSF nor the army responded to Al Jazeera; both have previously denied such abuses. Sudan's government accuses Ethiopia of involvement in drone attacks on infrastructure; Ethiopia had no immediate comment, and the RSF generally does not comment. The army did not respond to CPJ about the Article 51 amendment. On the Abu Qalb strike of 15 November, a spokesman for the army-allied Special Operations Forces said his troops had \"eliminated\" RSF positions in West Kordofan. Replying to Amnesty International on 24 October, the RSF denied responsibility for nine drone strikes on El Obeid and blamed the army. On the 22 November Khartoum drone strikes, a Sudanese army source said the drones were launched from Ethiopia; Ethiopia has denied allowing such attacks, and no RSF comment was reported. On the 24 November drone strikes on Ed Damazin and El Roseires, Blue Nile's government blamed the RSF and SPLM-N; no response from them was reported. On the 11 December Dilling shelling, no RSF response was reported; Sudan's UN envoy welcomed the sanctions renewal but opposed widening it beyond Darfur. On the 19 December Nyala strike, a Sudanese military source told Xinhua the air operations targeted RSF gatherings and denied hitting civilian objects.",
+  "text": "Army chief Abdel Fattah al-Burhan rejects negotiations and says the “military option” will continue until the RSF is removed from Sudan. The RSF has repeatedly denied widespread killings in Darfur; its leader, Mohamed Hamdan Dagalo, has acknowledged abuses by his fighters but disputed their scale, and the RSF and its allies have formed a parallel government in areas they hold. The RSF did not respond to AP's request for comment on the UN's El Fasher findings. Asked about the Centre for Information Resilience's findings on sexual violence, neither the RSF nor the army responded to Al Jazeera; both have previously denied such abuses. Sudan's government accuses Ethiopia of involvement in drone attacks on infrastructure; Ethiopia had no immediate comment, and the RSF generally does not comment. The army did not respond to CPJ about the Article 51 amendment. On the Abu Qalb strike of 15 November, a spokesman for the army-allied Special Operations Forces said his troops had \"eliminated\" RSF positions in West Kordofan. Replying to Amnesty International on 24 October, the RSF denied responsibility for nine drone strikes on El Obeid and blamed the army. On the 22 November Khartoum drone strikes, a Sudanese army source said the drones were launched from Ethiopia; Ethiopia has denied allowing such attacks, and no RSF comment was reported. On the 24 November drone strikes on Ed Damazin and El Roseires, Blue Nile's government blamed the RSF and SPLM-N; no response from them was reported. On the 11 December Dilling shelling, no RSF response was reported; Sudan's UN envoy welcomed the sanctions renewal but opposed widening it beyond Darfur. On the 19 December Nyala strike, a Sudanese military source told Xinhua the air operations targeted RSF gatherings and denied hitting civilian objects. On the 30 December drone attacks and the Gedaref hotel strike that killed an Al Jazeera cameraman, no army or RSF comment was reported.",
   "src": [
    [
     "Al Jazeera",
@@ -1037,7 +1059,8 @@
    "On the Kutum–Mellit drone strike and the US call for a 90-day ceasefire, no response from the army or the RSF was reported.",
    "On the 11 December Dilling shelling, no RSF, SPLM-N or army response was reported; Sudan's UN envoy welcomed the sanctions renewal but opposed widening the embargo beyond Darfur.",
    "On the 19 December Nyala strike, a military source told Xinhua the air operations targeted RSF gatherings and denied hitting civilian objects.",
-   "SPLM-N says its actions in the Nuba Mountains put down a \"mutiny\" and denies targeting civilians (HRW, 21 Dec)."
+   "SPLM-N says its actions in the Nuba Mountains put down a \"mutiny\" and denies targeting civilians (HRW, 21 Dec).",
+   "On the 30 December drone attacks and the Gedaref hotel strike, no army or RSF comment was reported; Gedaref's state spokesperson said the attacks aimed to force civilians out."
   ]
  },
  "editions": [
@@ -1097,7 +1120,8 @@
   "2026-12-24",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "instagram": {
   "caption": "",
@@ -1114,8 +1138,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-30",
-  "text": "IOM says 3,550 people fled Basunda and Doka in Gedaref on 26–27 Dec. The UN chief urged an end to cross-border attacks; the army says it repelled the RSF, which claims Gallabat."
+  "date": "2026-12-31",
+  "text": "A drone hit a hotel in Gedaref, killing Al Jazeera cameraman Al-Tayeb Hassan and wounding several guests, AFP reports. No side has claimed it; drones also struck Gedaref and Sennar on 30 Dec."
  },
  "summary": [
   {

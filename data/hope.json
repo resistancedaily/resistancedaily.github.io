@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2675,6 +2675,36 @@
     [
      "Daily Excelsior",
      "https://www.dailyexcelsior.com/hc-quashes-preventive-detention-order"
+    ]
+   ]
+  },
+  {
+   "id": "rubel-sheikh-board",
+   "date": "2026-12-30",
+   "edition": "2026-12-31#1",
+   "kind": "Courts",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "Calcutta High Court",
+   "fig": "3",
+   "figcap": "hospitals' experts",
+   "headline": "Court orders independent review of custody-death autopsy",
+   "text": "The High Court sent Rubel Sheikh's post-mortem to an independent board and ordered police to produce CCTV and records. It is not a finding; the next hearing is 4 Jan.",
+   "slide_head": "Nadia death: expert review",
+   "slide": "Court orders experts to recheck the post-mortem",
+   "link": [
+    "Accountability Watch",
+    "accountability/"
+   ],
+   "src": [
+    [
+     "NationPress",
+     "https://www.nationpress.com/national/hc-demands-encounter-footage-in-rubel-sheikh-case"
+    ],
+    [
+     "Dainik Statesman (Bengali)",
+     "https://www.dainikstatesmannews.com/kolkata/high-court-raises-questions-regarding-the-post-mortem-of-rubel-sheikh-seeks-a-report-by-january-4/209810"
     ]
    ]
   }

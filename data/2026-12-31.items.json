@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 88.35,
+   "lat": 22.57,
+   "sev": "grey",
+   "label": "Kolkata"
+  },
+  {
+   "n": 2,
+   "lon": 75.1,
+   "lat": 23.45,
+   "sev": "grey",
+   "label": "Ratlam"
+  },
+  {
+   "n": 3,
+   "lon": 77.21,
+   "lat": 28.61,
+   "sev": "grey",
+   "label": "India"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 35.38,
+   "lat": 14.03,
+   "sev": "orange",
+   "label": "Gedaref"
+  },
+  {
+   "n": 5,
+   "lon": 34.4,
+   "lat": 31.44,
+   "sev": "orange",
+   "label": "Bureij"
+  },
+  {
+   "n": 6,
+   "lon": 30.95,
+   "lat": 50.35,
+   "sev": "orange",
+   "label": "Kyiv · Lgov"
+  },
+  {
+   "n": 7,
+   "lon": -82.38,
+   "lat": 23.13,
+   "sev": "grey",
+   "label": "Havana"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-31",
+ "date_long": "Thu 31 Dec 2026",
+ "date_short": "Thu 31 Dec",
+ "window": "Wed 09:00 → Thu 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Defend press freedom",
+   "CPJ · RSF · IFJ track and support detained journalists"
+  ],
+  [
+   "Support aid",
+   "UNHCR · ICRC · MSF · UNRWA"
+  ]
+ ],
+ "asof": "2026-12-31",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan's war",
+   "title": "Sudan's long war",
+   "dek": "A drone strike on a Gedaref hotel killed Al Jazeera cameraman Al-Tayeb Hassan, amid drone attacks on Gedaref and Sennar.",
+   "src": "images/2026-12-31/gedaref-market.webp",
+   "alt": "A wide dusty street with a yellow auto-rickshaw, parked vans, a few pedestrians and buildings under scaffolding, under a deep blue sky.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Calcutta High Court, Kolkata (case from Kaliganj, Nadia district)",
+   "short": "Kolkata",
+   "lon": 88.35,
+   "lat": 22.57,
+   "thread": "accountability",
+   "upheld": true,
+   "rights": [
+    "Due process & detention",
+    "Accountability Watch"
+   ],
+   "sev": "grey",
+   "fig": "3",
+   "figcap": "hospitals' experts",
+   "headline": "Court orders independent review of custody-death autopsy",
+   "text": "The Calcutta High Court sent Rubel Sheikh's post-mortem to an independent board of experts from three hospitals and sought CCTV and records by 4 Jan. Police say he fired first.",
+   "src": [
+    [
+     "NationPress",
+     "https://www.nationpress.com/national/hc-demands-encounter-footage-in-rubel-sheikh-case"
+    ],
+    [
+     "Dainik Statesman (Bengali)",
+     "https://www.dainikstatesmannews.com/kolkata/high-court-raises-questions-regarding-the-post-mortem-of-rubel-sheikh-seeks-a-report-by-january-4/209810"
+    ]
+   ],
+   "local": [
+    [
+     "bn",
+     "Dainik Statesman",
+     "https://www.dainikstatesmannews.com/kolkata/high-court-raises-questions-regarding-the-post-mortem-of-rubel-sheikh-seeks-a-report-by-january-4/209810"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-31/krishnanagar-rajbari.webp",
+    "alt": "A long red and yellow palace wall with a decorated central gateway, seen across a wide grassy field under a hazy sky.",
+    "caption": "Krishnanagar Rajbari, in the Nadia district headquarters, in 2016. File photo of the district where Rubel Sheikh was shot in police custody on 25 Dec.",
+    "credit": "Pinakpani / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Krishnanagar_Rajbari_at_Krishnanagar,_Nadia_01.jpg",
+    "kind": "file",
+    "year": "2016",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Semlia village, Namli, Ratlam district, Madhya Pradesh",
+   "short": "Ratlam",
+   "lon": 75.1,
+   "lat": 23.45,
+   "rights": [
+    "Life & safety",
+    "Children"
+   ],
+   "sev": "grey",
+   "fig": "2",
+   "figcap": "boys beaten",
+   "headline": "Two boys beaten over soybean theft suspicion",
+   "text": "Two schoolboys were tied to a tree and beaten in a Ratlam village on suspicion of stealing soybean. Police say one man seen in the video is detained and others are being identified.",
+   "src": [
+    [
+     "NationPress",
+     "https://www.nationpress.com/all/ratlam-boys-tied-to-tree-over-soybean-theft"
+    ],
+    [
+     "Deshbandhu (Hindi)",
+     "https://www.deshbandhu.co.in/madhyapardesh/mp-two-minor-boys-tied-to-a-tree-and-beaten-on-suspicion-of-stealing-soybeans-case-registered-338756"
+    ]
+   ],
+   "local": [
+    [
+     "hi",
+     "Deshbandhu",
+     "https://www.deshbandhu.co.in/madhyapardesh/mp-two-minor-boys-tied-to-a-tree-and-beaten-on-suspicion-of-stealing-soybeans-case-registered-338756"
+    ],
+    [
+     "hi",
+     "Aaj Tak",
+     "https://www.aajtak.in/madhya-pradesh/story/ratlam-minors-assault-soybean-theft-suspicion-viral-video-lcldm-smsr-2733971-2026-12-29"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-31/ratlam-gate.webp",
+    "alt": "A large yellow palace gateway with three arches, domed towers and a clock in the centre, under a clear sky.",
+    "caption": "The Ghanta Ghar gateway in Ratlam, in 2026. File photo of the district town; the boys were beaten in a village under Namli police station.",
+    "credit": "Jairajsingh123 / Wikimedia Commons",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:GhantaGhar,ratlam.jpg",
+    "kind": "file",
+    "year": "2026",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "india",
+   "place": "India (national report, New Delhi)",
+   "short": "India",
+   "lon": 77.21,
+   "lat": 28.61,
+   "rights": [
+    "Expression",
+    "Press freedom"
+   ],
+   "sev": "grey",
+   "fig": "3,221",
+   "figcap": "violations",
+   "headline": "3,221 free-speech violations recorded in 2026",
+   "text": "The Free Speech Collective's annual report counts 3,221 violations, 131 arrests, 264 attacks and eight killings, two of them journalists. No government response was reported.",
+   "src": [
+    [
+     "Millat Times",
+     "https://millattimes.com/india-recorded-3221-free-speech-violations-in-2026-131-arrests-study/"
+    ],
+    [
+     "The Hindustan Gazette",
+     "https://thehindustangazette.com/latest-news/india-recorded-3221-free-speech-violations-in-2026-eight-killings-report-50714"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-31/newspaper-stall.webp",
+    "alt": "A man stands at a roadside stall where newspapers are pegged to a green shutter, beside a shop sign reading Rent a bike car.",
+    "caption": "A newspaper and lottery stall in Goa, in 2008. File photo; the report tracks pressure on journalists and speech across India in 2026.",
+    "credit": "Frederick Noronha / Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Newspapers_and_lotteries_stall_in_Goa.jpg",
+    "kind": "file",
+    "year": "2008",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Al-Rabwa Hotel, Gedaref, Sudan",
+   "short": "Gedaref",
+   "lon": 35.38,
+   "lat": 14.03,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Press freedom"
+   ],
+   "sev": "orange",
+   "fig": "1",
+   "figcap": "journalist killed",
+   "headline": "Gedaref hotel drone strike kills Al Jazeera cameraman",
+   "text": "Al Jazeera says cameraman Al-Tayeb Hassan was killed when a drone hit a Gedaref hotel; a security source told AFP several guests were hurt. No side has claimed the strike.",
+   "src": [
+    [
+     "Arab News",
+     "https://www.arabnews.com/media/al-jazeera-says-cameraman-al-tayeb-hassan-killed-in-sudan-hotel-strike-3018362"
+    ],
+    [
+     "France 24 (AFP)",
+     "https://france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
+    ],
+    [
+     "Al-Araby (Arabic)",
+     "https://www.alaraby.com/news/%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D8%B1%D8%A8%D9%88%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%B1%D9%81"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Al-Araby",
+     "https://www.alaraby.com/news/%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D8%B1%D8%A8%D9%88%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%B1%D9%81"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-31/gedaref-market.webp",
+    "alt": "A wide dusty street with a yellow auto-rickshaw, parked vans, a few pedestrians and buildings under scaffolding, under a deep blue sky.",
+    "caption": "A street in Gedaref's main market, in 2019. File photo of the city where a drone hit the Al-Rabwa Hotel.",
+    "credit": "Mussapedia / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:20190815_084323_Al_Qadarif.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Bureij refugee camp, central Gaza",
+   "short": "Bureij",
+   "lon": 34.4,
+   "lat": 31.44,
+   "thread": "palestine",
+   "focus": "palestine",
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "2",
+   "figcap": "killed",
+   "headline": "Strike on Bureij home kills two, injures nine",
+   "text": "Medical sources told WAFA an Israeli helicopter strike on a Bureij house killed two and injured nine on 30 Dec; health authorities put Gaza's toll at 75,004. No Israeli comment was reported.",
+   "src": [
+    [
+     "WAFA",
+     "https://english.wafa.ps/Pages/Details/178268"
+    ],
+    [
+     "PBC (Arabic)",
+     "https://www.pbc.ps/65s76/"
+    ]
+   ],
+   "local": [
+    [
+     "ar",
+     "Palestinian Broadcasting Corporation",
+     "https://www.pbc.ps/65s76/"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-11-19/nuseirat-aerial.webp",
+    "alt": "An aerial view of a dense crowd filling a road junction between sandy ground, trees and a few buildings, with vehicles among the people.",
+    "caption": "Displaced Palestinians gather in northern Nuseirat, next to Bureij in central Gaza, in January 2025. File photo.",
+    "credit": "Ashraf Amra / UNRWA, via Wikimedia Commons",
+    "licence": "CC BY-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "page": "https://commons.wikimedia.org/wiki/File:An_aerial_photo_of_displaced_Palestinians_waiting_in_northern_Nuseirat_to_return_to_their_homes_in_Gaza.jpg",
+    "kind": "file",
+    "year": "2025",
+    "changes": "resized"
+   },
+   "n": 5
+  },
+  {
+   "region": "world",
+   "place": "Boryspil, Kyiv region, Ukraine, and Lgov, Kursk region, Russia",
+   "short": "Kyiv · Lgov",
+   "lon": 30.95,
+   "lat": 50.35,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "11",
+   "figcap": "killed, both sides",
+   "headline": "Strikes kill civilians on both sides before truce",
+   "text": "Kyiv region's chief said a Russian strike killed one person in Boryspil; Russia's Kursk governor said a Ukrainian strike on Lgov killed 10, eight civilians. A 48-hour truce began late on 30 Dec.",
+   "src": [
+    [
+     "The Korea Times (AFP)",
+     "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"
+    ],
+    [
+     "Glavcom (Ukrainian)",
+     "https://glavcom.ua/country/incidents/rosija-atakuvala-kijivshchinu-zahinula-ljudina-poshkodzheno-budinki-1165788.html"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    ]
+   ],
+   "local": [
+    [
+     "uk",
+     "Glavcom",
+     "https://glavcom.ua/country/incidents/rosija-atakuvala-kijivshchinu-zahinula-ljudina-poshkodzheno-budinki-1165788.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-27/kyiv-rusanivka.webp",
+    "alt": "An aerial view of a river bank lined with trees and rows of tall apartment blocks, with a bridge in the distance.",
+    "caption": "Rusanivka, on Kyiv's left bank, from the air in 2019. File photo of the capital; the Russian attack before the truce cut power and water in parts of Kyiv.",
+    "credit": "Maksym Kozlenko / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:2019-07-23_Rusanivka,_Kyiv.jpg",
+    "kind": "file",
+    "year": "2019",
+    "changes": "resized"
+   },
+   "n": 6
+  },
+  {
+   "region": "world",
+   "place": "Havana, Cuba",
+   "short": "Havana",
+   "lon": -82.38,
+   "lat": 23.13,
+   "rights": [
+    "Due process & detention",
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "13",
+   "figcap": "dissidents held",
+   "headline": "Cuba detains dissidents after US strike on Havana",
+   "text": "Justicia 11J says at least seven activists and religious figures were detained and six more held briefly after the 28 Dec US strike. Cuba denies holding political prisoners and did not respond to AP.",
+   "src": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/US/wireStory/cuba-seeks-intimidate-dissenters-wake-us-strike-fueling-139266929"
+    ],
+    [
+     "Euronews (Spanish)",
+     "https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu"
+    ]
+   ],
+   "local": [
+    [
+     "es",
+     "Euronews",
+     "https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-31/havana-malecon.webp",
+    "alt": "A turquoise 1950s car drives along a wide seafront road lined with tall street lamps, with city buildings on the horizon under scattered clouds.",
+    "caption": "Cars on the Malecón seafront avenue in Havana, in 2017. File photo of the city where rights groups report detentions since 28 Dec.",
+    "credit": "Ezarate / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 7
+  }
+ ]
+}
