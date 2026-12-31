@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Gedaref, Sudan", "Hotel drone strike kills a cameraman"],
+  ["Bureij, Gaza", "Strike on a home kills two"],
+  ["India", "Free-speech violations in 2026"],
+  ["Kolkata, West Bengal", "Court orders autopsy review"]
+ ],
+ "stories": [
+  {"n": 4, "label": "Sudan's war", "fig": "1", "figlab": "journalist killed", "place": "Gedaref, Sudan",
+   "head": "Drone hits a hotel in Gedaref",
+   "bullets": ["Al Jazeera says cameraman Al-Tayeb Hassan was killed.", "A security source told AFP several guests were hurt.", "No side has claimed the strike."],
+   "src": "Arab News · France 24 (AFP)"},
+  {"n": 5, "label": "Palestine", "fig": "2", "figlab": "killed, 9 injured", "place": "Bureij, Gaza",
+   "head": "Helicopter strike hits a house",
+   "bullets": ["Medical sources told WAFA it struck on 30 Dec.", "Health authorities put Gaza's toll at 75,004.", "No Israeli comment was reported."],
+   "src": "WAFA · PBC"},
+  {"n": 3, "label": "Free speech", "fig": "3,221", "figlab": "violations in 2026", "place": "India",
+   "head": "Annual free-speech report",
+   "bullets": ["131 arrests and 264 attacks recorded.", "Eight killed, two of them journalists.", "No government response was reported."],
+   "src": "Millat Times · The Hindustan Gazette"},
+  {"n": 1, "label": "Accountability Watch", "fig": "3", "figlab": "hospitals' experts to review", "place": "Kolkata, West Bengal",
+   "head": "Independent review of custody-death autopsy",
+   "bullets": ["Rubel Sheikh was shot in police custody on 25 Dec.", "Court seeks CCTV and records by 4 Jan.", "Police say he fired first."],
+   "src": "NationPress · Dainik Statesman"}
+ ]
+}
