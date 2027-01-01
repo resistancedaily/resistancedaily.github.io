@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Gurez, Kashmir", "Avalanche buries a village"],
+  ["Gedaref, Sudan", "Hotel strike toll rises to three"],
+  ["Kharkiv, Ukraine", "Truce breaches kill civilians"],
+  ["Kamjong, Manipur", "Naga bodies seek a probe"]
+ ],
+ "stories": [
+  {"n": 1, "label": "Kashmir avalanche", "fig": "31–65", "figlab": "dead, by police and official counts", "place": "Gurez, Jammu and Kashmir",
+   "head": "Avalanche buries Gund Gul Sheikh",
+   "bullets": ["Police: 31 bodies recovered, 25 missing.", "Residents allege the rescue was slow.", "Officials say NDRF and the Air Force are deployed."],
+   "src": "Kashmir Images · Al Jazeera"},
+  {"n": 3, "label": "Sudan's war", "fig": "3", "figlab": "killed, dozens injured", "place": "Gedaref, Sudan",
+   "head": "Hotel drone strike toll rises",
+   "bullets": ["Emergency Lawyers give the new toll.", "Al Jazeera's cameraman is among the dead.", "An army source blamed the RSF, which has not commented."],
+   "src": "Arab News (AFP) · 3News"},
+  {"n": 4, "label": "Ukraine", "fig": "3", "figlab": "civilians killed in the truce", "place": "Kharkiv, Ukraine",
+   "head": "New Year truce breached, Kyiv says",
+   "bullets": ["Ukraine reports 3,940 Russian violations.", "A boy, 16, was killed in a car in Kharkiv.", "Russia says it observed the truce and alleges 420 Ukrainian breaches."],
+   "src": "Kyiv Post"},
+  {"n": 2, "label": "Manipur", "fig": "5", "figlab": "demands after 7 killed", "place": "Kamjong, Manipur",
+   "head": "Tangkhul bodies seek a probe",
+   "bullets": ["They want an impartial, time-bound inquiry.", "And Assam Rifles withdrawn within six months.", "No government response was reported."],
+   "src": "NE Now"}
+ ]
+}
