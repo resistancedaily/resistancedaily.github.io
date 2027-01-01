@@ -2,8 +2,8 @@
  "slug": "sudan-war",
  "kicker": "Focus · Sudan",
  "title": "Sudan's long war",
- "dek": "A drone strike on a Gedaref hotel killed Al Jazeera cameraman Al-Tayeb Hassan, amid drone attacks on Gedaref and Sennar.",
- "updated": "2026-12-31",
+ "dek": "A rights group says the Gedaref hotel drone strike killed three people, including an Al Jazeera cameraman, and injured dozens.",
+ "updated": "2027-01-01",
  "rights": [
   "Life & safety",
   "Displacement",
@@ -985,6 +985,20 @@
      "https://france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
     ]
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "text": "The Khartoum-based rights group Emergency Lawyers said the drone strike on the Al-Rabwa Hotel in Gedaref killed three people, including Al Jazeera cameraman Al-Tayeb Hassan, and injured dozens, and blamed the RSF. A Sudanese army source told Al Jazeera the RSF fired nine drones at the city at dawn and that the army is investigating; the RSF had not commented.",
+   "src": [
+    [
+     "Arab News (AFP)",
+     "https://www.arabnews.com/media/sudan-drone-attack-kills-al-jazeera-journalist-two-others-ngo-3018362"
+    ],
+    [
+     "3News (Al Jazeera)",
+     "https://3news.com/news/world/al-jazeera-cameraman-eltayib-hassan-killed-sudan"
+    ]
+   ]
   }
  ],
  "official": {
@@ -1121,7 +1135,8 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "instagram": {
   "caption": "",
@@ -1138,8 +1153,8 @@
  "end_photo": 3,
  "seo_title": "Sudan war: civilian deaths, displacement and the RSF",
  "whats_new": {
-  "date": "2026-12-31",
-  "text": "A drone hit a hotel in Gedaref, killing Al Jazeera cameraman Al-Tayeb Hassan and wounding several guests, AFP reports. No side has claimed it; drones also struck Gedaref and Sennar on 30 Dec."
+  "date": "2027-01-01",
+  "text": "Emergency Lawyers say the Gedaref hotel drone strike killed three people, including Al Jazeera's cameraman, and injured dozens. An army source blamed the RSF, which has not commented."
  },
  "summary": [
   {

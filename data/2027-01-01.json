@@ -1,0 +1,215 @@
+{
+ "date": "2027-01-01",
+ "date_long": "Fri 1 Jan 2027",
+ "date_short": "Fri 1 Jan",
+ "window": "Thu 09:00 → Fri 09:00 IST",
+ "acts": [
+  [
+   "Know your rights",
+   "If detained: ask why, tell family, get a lawyer · NALSA 15100"
+  ],
+  [
+   "Report police abuse",
+   "Write to your State Human Rights Commission or NHRC (hrcnet.nic.in)"
+  ],
+  [
+   "Defend press freedom",
+   "CPJ · RSF · IFJ track and support detained journalists"
+  ],
+  [
+   "Support aid",
+   "UNHCR · ICRC · MSF · UNRWA"
+  ]
+ ],
+ "asof": "2027-01-01",
+ "focus": [
+  {
+   "slug": "sudan-war",
+   "kicker": "Focus · Sudan's war",
+   "title": "Sudan's long war",
+   "dek": "A rights group says the Gedaref hotel drone strike killed three people, including an Al Jazeera cameraman, and injured dozens.",
+   "src": "images/2027-01-01/gedaref.webp",
+   "alt": "A freshly ploughed dark field with young maize plants in front and a green conical hill under a blue sky with white clouds.",
+   "photos": 4
+  }
+ ],
+ "items": [
+  {
+   "region": "india",
+   "place": "Gund Gul Sheikh village, Tulail, Gurez, Bandipora district, Jammu and Kashmir",
+   "short": "Gurez",
+   "lon": 75.05,
+   "lat": 34.66,
+   "rights": [
+    "Life & safety"
+   ],
+   "sev": "orange",
+   "fig": "31–65",
+   "figcap": "dead",
+   "headline": "Avalanche buries Gurez village; dozens dead",
+   "text": "Police say 31 bodies were recovered and 25 people are missing in Gund Gul Sheikh, Bandipora; authorities put the toll at 65. Residents allege slow rescue; officials say NDRF and the Air Force are deployed.",
+   "src": [
+    [
+     "Kashmir Images",
+     "https://thekashmirimages.com/2027/01/01/gurez-avalanche-31-dead-25-missing-as-remote-village-buried-under-snow/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+    ]
+   ],
+   "photo": {
+    "src": "images/2027-01-01/gurez.webp",
+    "alt": "A turquoise river winds through a mountain valley past terraced fields, a fence, a small green bridge and tin-roofed buildings, below pine-covered slopes.",
+    "caption": "The river through the Gurez-Tulail valley, in 2021. File photo of the valley where the avalanche buried Gund Gul Sheikh village.",
+    "credit": "Abhirup Paul / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:A_river_sight_from_Gurez-Tulail_Valley.jpg",
+    "kind": "file",
+    "year": "2021",
+    "changes": "resized"
+   },
+   "n": 1
+  },
+  {
+   "region": "india",
+   "place": "Ukhrul, Manipur (killings near Kamjong)",
+   "short": "Kamjong",
+   "lon": 94.51,
+   "lat": 24.86,
+   "thread": "manipur",
+   "rights": [
+    "Life & safety",
+    "Due process & detention"
+   ],
+   "sev": "grey",
+   "fig": "5",
+   "figcap": "demands",
+   "headline": "Tangkhul bodies seek probe, Assam Rifles pullout",
+   "text": "After seven people were killed near Kamjong, five Tangkhul Naga bodies asked the Chief Minister for an impartial probe and Assam Rifles' withdrawal within six months. No government response was reported.",
+   "src": [
+    [
+     "NE Now",
+     "https://nenow.in/north-east-news/manipur/tangkhul-naga-bodies-submit-five-point-charter-to-manipur-govt-over-kamjong-killings.html"
+    ]
+   ],
+   "photo": {
+    "src": "images/2027-01-01/ukhrul.webp",
+    "alt": "A small hilltop village of scattered houses and a transmission tower, seen from a scrubby hillside, with layers of forested hills fading into haze.",
+    "caption": "A hilltop village seen from Phangrei hill near Ukhrul, in 2020. File photo of the district where the memorandum was submitted.",
+    "credit": "shankar s. / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Descending_was_a_breeze-_there_is_that_hilltop_village_again!_(50016358461).jpg",
+    "kind": "file",
+    "year": "2020",
+    "changes": "resized"
+   },
+   "n": 2
+  },
+  {
+   "region": "world",
+   "place": "Al-Rabwa Hotel, Gedaref, Sudan",
+   "short": "Gedaref",
+   "lon": 35.38,
+   "lat": 14.03,
+   "thread": "sudan-war",
+   "focus": "sudan-war",
+   "rights": [
+    "Life & safety",
+    "Press freedom"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "killed",
+   "headline": "Gedaref hotel strike toll rises to three",
+   "text": "Emergency Lawyers say the drone strike on Gedaref's Al-Rabwa Hotel killed three people, including Al Jazeera's cameraman, and injured dozens. An army source blamed the RSF, which has not commented.",
+   "src": [
+    [
+     "Arab News (AFP)",
+     "https://www.arabnews.com/media/sudan-drone-attack-kills-al-jazeera-journalist-two-others-ngo-3018362"
+    ],
+    [
+     "3News (Al Jazeera)",
+     "https://3news.com/news/world/al-jazeera-cameraman-eltayib-hassan-killed-sudan"
+    ]
+   ],
+   "photo": {
+    "src": "images/2027-01-01/gedaref.webp",
+    "alt": "A freshly ploughed dark field with young maize plants in front and a green conical hill under a blue sky with white clouds.",
+    "caption": "Farmland in Gedaref state, in 2024. File photo of the state whose capital was hit by drones on 31 Dec.",
+    "credit": "Barri zzy / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Agricultural_area_in_%27Al_Gadreef%27_01.jpg",
+    "kind": "file",
+    "year": "2024",
+    "changes": "resized"
+   },
+   "n": 3
+  },
+  {
+   "region": "world",
+   "place": "Nemyshlianskyi district, Kharkiv, Ukraine",
+   "short": "Kharkiv",
+   "lon": 36.23,
+   "lat": 49.99,
+   "rights": [
+    "Life & safety",
+    "Civilian harm"
+   ],
+   "sev": "orange",
+   "fig": "3",
+   "figcap": "civilians killed",
+   "headline": "Truce breaches kill three civilians, Kyiv says",
+   "text": "Ukraine's General Staff reports 3,940 Russian violations of the New Year truce and three civilians killed, including a boy, 16, in Kharkiv. Russia says it observed the truce and alleges 420 Ukrainian violations.",
+   "src": [
+    [
+     "Kyiv Post",
+     "https://www.kyivpost.com/post/94306"
+    ]
+   ],
+   "n": 4
+  },
+  {
+   "region": "world",
+   "place": "Havana, Cuba",
+   "short": "Havana",
+   "lon": -82.38,
+   "lat": 23.13,
+   "rights": [
+    "Due process & detention",
+    "Expression"
+   ],
+   "sev": "grey",
+   "fig": "5+",
+   "figcap": "still held",
+   "headline": "Cuba moves dissident to house arrest; five held",
+   "text": "Manuel Cuesta Morúa was fined and put under house arrest after 57 hours in a cell; Justicia 11J says at least five others remain detained or missing. Authorities did not comment.",
+   "src": [
+    [
+     "AP via WDIV",
+     "https://www.clickondetroit.com/news/world/2026/12/31/cuba-releases-opposition-activist-detained-after-us-strike-but-places-him-under-house-arrest/"
+    ],
+    [
+     "France 24 (AFP)",
+     "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike"
+    ]
+   ],
+   "photo": {
+    "src": "images/2026-12-31/havana-malecon.webp",
+    "alt": "A turquoise 1950s car drives along a wide seafront road lined with tall street lamps, with city buildings on the horizon under scattered clouds.",
+    "caption": "Cars on the Malecón seafront avenue in Havana, in 2017. File photo of the city where dissidents were detained after the 28 Dec strike.",
+    "credit": "Ezarate / Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg",
+    "kind": "file",
+    "year": "2017",
+    "changes": "resized"
+   },
+   "n": 5
+  }
+ ]
+}
