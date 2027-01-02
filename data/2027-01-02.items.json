@@ -1,0 +1,55 @@
+{
+ "india": [
+  {
+   "n": 1,
+   "lon": 75.05,
+   "lat": 34.66,
+   "sev": "orange",
+   "label": "Gurez"
+  },
+  {
+   "n": 2,
+   "lon": 77.69,
+   "lat": 13.0,
+   "sev": "grey",
+   "label": "KR Puram"
+  },
+  {
+   "n": 3,
+   "lon": 75.24,
+   "lat": 30.26,
+   "sev": "grey",
+   "label": "Rampura"
+  }
+ ],
+ "world": [
+  {
+   "n": 4,
+   "lon": 36.05,
+   "lat": 13.3,
+   "sev": "orange",
+   "label": "Basunda"
+  },
+  {
+   "n": 5,
+   "lon": 34.47,
+   "lat": 31.51,
+   "sev": "orange",
+   "label": "Gaza"
+  },
+  {
+   "n": 6,
+   "lon": 51.39,
+   "lat": 35.69,
+   "sev": "orange",
+   "label": "Tehran"
+  },
+  {
+   "n": 7,
+   "lon": 93.65,
+   "lat": 23.37,
+   "sev": "orange",
+   "label": "Tedim"
+  }
+ ]
+}

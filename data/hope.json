@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "budgam-psa-quashed",
@@ -2707,6 +2707,40 @@
      "https://www.dainikstatesmannews.com/kolkata/high-court-raises-questions-regarding-the-post-mortem-of-rubel-sheikh-seeks-a-report-by-january-4/209810"
     ]
    ]
+  },
+  {
+   "id": "kr-puram-police-suspended",
+   "date": "2027-01-01",
+   "edition": "2027-01-02#2",
+   "kind": "Accountability",
+   "rights": [
+    "Due process & detention"
+   ],
+   "place": "KR Puram, Bengaluru",
+   "fig": "4",
+   "figcap": "police suspended",
+   "headline": "Four police suspended after lawyers allege assault",
+   "text": "Bengaluru East's Police Commissioner says four KR Puram personnel are suspended pending a departmental inquiry after advocates alleged assault. Police allege the lawyers attacked an officer; the inquiry is not finished.",
+   "slide_head": "Bengaluru: 4 suspended",
+   "slide": "Inquiry after lawyers allege police assault",
+   "src": [
+    [
+     "Asianet Newsable",
+     "https://newsable.asianetnews.com/karnataka-news/bengaluru-fir-delay-triggers-clash-between-cops-and-advocates-video-viral-articleshow-3bxpifp"
+    ]
+   ],
+   "photo": {
+    "src": "images/2027-01-02/kr-puram.webp",
+    "alt": "A cable-stayed road bridge with two concrete towers crosses railway tracks under a hazy blue sky.",
+    "caption": "The KR Puram cable-stayed bridge, in 2014. File photo.",
+    "credit": "Hayathkhan.h / Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:K.r.puram_hanging_bridge.jpg",
+    "kind": "file",
+    "year": "2014",
+    "changes": "resized"
+   }
   }
  ]
 }
