@@ -1,0 +1,26 @@
+{
+ "cover": [
+  ["Gurez, Kashmir", "Avalanche toll rises to 72"],
+  ["Basunda, Sudan", "Thousands flee the border area"],
+  ["Gaza", "Strikes kill 15 to 18"],
+  ["Tedim, Myanmar", "Airstrike kills six villagers"]
+ ],
+ "stories": [
+  {"n": 1, "label": "Kashmir avalanche", "fig": "72", "figlab": "dead, officials say", "place": "Gurez, Jammu and Kashmir",
+   "head": "Gurez avalanche toll rises to 72",
+   "bullets": ["10 people are still missing.", "120 civilians were rescued on Friday.", "A forest officer is attached pending a negligence inquiry."],
+   "src": "Telangana Today (IANS) · Free Press Journal (IANS)"},
+  {"n": 4, "label": "Sudan's war", "fig": "9,485", "figlab": "displaced from Basunda since 5 Dec", "place": "Gedaref, Sudan",
+   "head": "Families flee the Ethiopian border",
+   "bullets": ["IOM: 960 more fled on Tuesday.", "The state government urged residents to stay.", "The RSF leader denies any Ethiopian role."],
+   "src": "Dabanga (Arabic)"},
+  {"n": 5, "label": "Palestine", "fig": "15–18", "figlab": "killed on 1 Jan", "place": "Gaza",
+   "head": "Strikes kill 15 to 18 in Gaza",
+   "bullets": ["Civil defence counts 15; health officials told AP 18.", "Seven died in one Gaza City house.", "Israel says it targeted militants or immediate threats."],
+   "src": "TheJournal.ie (AFP) · AP"},
+  {"n": 7, "label": "Myanmar", "fig": "6", "figlab": "villagers killed, 3 of them children", "place": "Tedim, Chin State",
+   "head": "Airstrike hits Lai Tui village",
+   "bullets": ["A junta jet dropped two bombs on 30 Dec.", "Mizzima cites military sources and residents.", "The military has not commented."],
+   "src": "Mizzima"}
+ ]
+}
